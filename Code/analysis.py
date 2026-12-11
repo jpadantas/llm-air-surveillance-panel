@@ -225,6 +225,25 @@ for name, cols in [("models", P), ("experts", E)]:
     print(f"  {name:7s}: more severe {up}, less severe {dn}, of {len(cols) * N} judgments; "
           f"binomial p = {binomtest(up, up + dn, 0.5).pvalue:.2g}")
 print("  model outputs on panel-Unknown cases:", Counter(p[c] for p in P for c in range(N) if PANEL[c] == "U"))
+# The judgments above share cases, so they are not independent. Case-level checks:
+# (a) sign test over cases on the net direction of disagreement in each case;
+# (b) case bootstrap of the share of disagreements that are escalations.
+rng_dir = np.random.default_rng(2028)    # separate stream: leaves later bootstraps unchanged
+for name, cols in [("models", P), ("experts", E)]:
+    up_c = np.array([sum(SEV[x[c]] > SEV[PANEL[c]] for x in cols) for c in range(N)])
+    dn_c = np.array([sum(SEV[x[c]] < SEV[PANEL[c]] for x in cols) for c in range(N)])
+    net = up_c - dn_c
+    k_up, k_dn = int((net > 0).sum()), int((net < 0).sum())
+    share = []
+    for _ in range(10000):
+        idx = rng_dir.integers(0, N, N)
+        tot = up_c[idx].sum() + dn_c[idx].sum()
+        if tot:
+            share.append(up_c[idx].sum() / tot)
+    lo, hi = np.percentile(share, [2.5, 97.5])
+    print(f"  {name:7s} by case: {k_up} cases mostly more severe, {k_dn} mostly less severe, "
+          f"{N - k_up - k_dn} tied/no disagreement; sign test p = {binomtest(k_up, k_up + k_dn, 0.5).pvalue:.2g}; "
+          f"share more severe = {up_c.sum() / (up_c.sum() + dn_c.sum()):.2f} [case bootstrap {lo:.2f}-{hi:.2f}]")
 
 # ======================================= 5. identification vs. response (experts)
 lowcls = [(exp_lab[e][c], exp_act[e][c]) for e in EXPERTS for c in range(N) if exp_lab[e][c] in "RU"]

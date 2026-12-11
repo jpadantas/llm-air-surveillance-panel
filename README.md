@@ -1,6 +1,6 @@
-# LLMs as an interpretation layer for air-surveillance data
+# LLMs for air-surveillance interpretation
 
-Data and code for the paper *Large Language Models as an Interpretation Layer for Air-Surveillance Data: An Evaluation Against an Expert Panel* (G. Dietzsch, J. P. A. Dantas, E. H. Shiguemori), submitted to IGARSS 2027.
+Data and code for the paper *Large Language Models for Air-Surveillance Interpretation: An Evaluation Against an Expert Panel* (G. Dietzsch, J. P. A. Dantas, E. H. Shiguemori), submitted to IGARSS 2027.
 
 Seven large language models (three hosted, four run locally with Ollama) and five Brazilian Air Force air-surveillance controllers classified the same 20 surveillance scenarios into five classes: Regular, Unknown, Watch, Suspicious, and Hostile. This repository holds the scenarios, the prompts, every label, and the code that reproduces all numbers, tables, and figures in the paper.
 
@@ -8,10 +8,11 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 
 | Path | What it is |
 |---|---|
-| `Scenarios/cases_pt.txt` | The 20 scenarios in Portuguese, each followed by the answer form, exactly as given to experts and models |
+| `Scenarios/cases_pt.txt` | The 20 scenarios in Portuguese, each followed by the experts' answer form, exactly as given to experts and models (the form text was part of the model input too) |
 | `Scenarios/cases_en.txt` | English translation, for readers |
 | `Prompts/prompt_local_pt.txt` | System prompt sent to the local models, one case per call |
-| `Prompts/prompt_hosted_en.txt` | English translation of the prompt given to the hosted models, all 20 cases in one chat |
+| `Prompts/prompt_hosted_pt.txt` | Prompt given to the hosted models, all 20 cases in one chat |
+| `Prompts/prompt_hosted_en.txt` | English translation of the hosted prompt |
 | `Data/expert_labels.csv` | 100 expert judgments (5 experts x 20 cases), anonymized as E1 to E5 |
 | `Data/model_labels.csv` | 140 model judgments (7 models x 20 cases) |
 | `Code/analysis.py` | Computes every statistic and writes the figures and the per-case table |
@@ -34,7 +35,7 @@ All models were queried on 27 July 2026, with one answer per model and case.
 - **Hosted models** (GPT-5.6 Thinking, Gemini 2.5 Flash, Claude Sonnet 5): web chat interfaces at default settings. The prompt and a file with all 20 cases were sent in a single chat, with an instruction to judge each case on its own.
 - **Local models** (Ollama tags `mistral:7b`, `llama3.1:8b`, `gemma2:9b`, `qwen2.5:14b`): `Code/classificar_casos.py`, one separate call per case with the system prompt and the case text, temperature 0.2, other options at Ollama defaults.
 
-The raw model answers are being recovered from the machine used in July 2026 and will be added to `Outputs/`.
+The two prompts differ only in their last paragraph. The full text of each model answer is being recovered from the machine used in July 2026 and will be added to `Outputs/`. The labels and confidences in `Data/model_labels.csv` were taken from those answers.
 
 ## Reproducing the results
 

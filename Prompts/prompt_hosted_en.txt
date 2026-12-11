@@ -1,8 +1,8 @@
-English translation of the prompt given to the hosted models (GPT-5.6 Thinking,
-Gemini 2.5 Flash, Claude Sonnet 5). The models received the Portuguese original
-in a web chat, together with a file holding all 20 cases (Scenarios/cases_pt.txt).
-The instructions match Prompts/prompt_local_pt.txt except for the last paragraph,
-which here covers 20 cases in one message.
+English translation of Prompts/prompt_hosted_pt.txt, the prompt given to the
+hosted models (GPT-5.6 Thinking, Gemini 2.5 Flash, Claude Sonnet 5) in a web chat,
+together with a file holding all 20 cases (Scenarios/cases_pt.txt). The instructions
+match Prompts/prompt_local_pt.txt except for the last paragraph, which here covers
+20 cases in one message.
 
 ----------------------------------------------------------------------
 

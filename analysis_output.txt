@@ -33,6 +33,8 @@ models : Fleiss kappa = 0.677, Krippendorff alpha = 0.679, pairwise agreement = 
   models : more severe 73, less severe 2, of 140 judgments; binomial p = 1.5e-19
   experts: more severe 13, less severe 5, of 100 judgments; binomial p = 0.096
   model outputs on panel-Unknown cases: Counter({'W': 17, 'S': 16, 'U': 9})
+  models  by case: 14 cases mostly more severe, 1 mostly less severe, 5 tied/no disagreement; sign test p = 0.00098; share more severe = 0.97 [case bootstrap 0.90-1.00]
+  experts by case: 8 cases mostly more severe, 2 mostly less severe, 10 tied/no disagreement; sign test p = 0.11; share more severe = 0.72 [case bootstrap 0.48-0.94]
 
 == Experts: Regular/Unknown judgments with DIVOC or investigation action: 34/68 (50%); judgments with >1 action: 58/100
    Unknown judgments with DIVOC or investigation: 25/30
