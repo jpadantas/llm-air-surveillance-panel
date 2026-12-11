@@ -15,6 +15,7 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Prompts/prompt_hosted_en.txt` | English translation of the hosted prompt |
 | `Data/expert_labels.csv` | 100 expert judgments (5 experts x 20 cases), anonymized as E1 to E5 |
 | `Data/model_labels.csv` | 140 model judgments (7 models x 20 cases) |
+| `Outputs/hosted/` | Full answers of GPT-5.6 Thinking and Claude Sonnet 5 |
 | `Code/analysis.py` | Computes every statistic and writes the figures and the per-case table |
 | `Code/classificar_casos.py` | Script used to query the local models through the Ollama API |
 | `analysis_output.txt` | Output of `Code/analysis.py` |
@@ -35,7 +36,7 @@ All models were queried on 27 July 2026, with one answer per model and case.
 - **Hosted models** (GPT-5.6 Thinking, Gemini 2.5 Flash, Claude Sonnet 5): web chat interfaces at default settings. The prompt and a file with all 20 cases were sent in a single chat, with an instruction to judge each case on its own.
 - **Local models** (Ollama tags `mistral:7b`, `llama3.1:8b`, `gemma2:9b`, `qwen2.5:14b`): `Code/classificar_casos.py`, one separate call per case with the system prompt and the case text, temperature 0.2, other options at Ollama defaults.
 
-The two prompts differ only in their last paragraph. The full text of each model answer is being recovered from the machine used in July 2026 and will be added to `Outputs/`. The labels and confidences in `Data/model_labels.csv` were taken from those answers.
+The two prompts differ only in their last paragraph. The full answers of GPT-5.6 Thinking and Claude Sonnet 5 are in `Outputs/hosted/`. The answers of the other models will be added later.
 
 ## Reproducing the results
 
