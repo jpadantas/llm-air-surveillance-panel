@@ -1,0 +1,159 @@
+English translation of Scenarios/cases_pt.txt, for readers. The experts and the
+models received only the Portuguese version.
+
+Abbreviations
+  ACC     Area Control Center
+  ADIZ    Air Defense Identification Zone (ZIDA in Portuguese)
+  ANAC    Brazilian National Civil Aviation Agency
+  DIVOC   Air-defense operations division
+  TADREL  traffic record named in the form (acronym kept as in the original)
+
+Each case in the Portuguese file is followed by this answer form:
+
+  1. Classification            [ ] Regular  [ ] Unknown  [ ] Watch  [ ] Suspicious  [ ] Hostile
+  2. Up to three deciding factors  1) ______  2) ______  3) ______
+  3. Confidence                ______ %
+  4. Recommended action        [ ] Monitor  [ ] Record/TADREL  [ ] Forward to DIVOC
+                               [ ] Recommend an investigation  [ ] Other: ______
+
+----------------------------------------------------------------------
+
+CASE 01
+- Aircraft correlated with a valid flight plan and following the planned route, level, and speed.
+- Normal two-way communication with the ACC.
+- Transponder operating normally, with no special code.
+- Flight inside an airway and outside the ADIZ.
+- No abnormal change in heading, altitude, or speed.
+
+CASE 02
+- Aircraft not correlated with a flight plan after three minutes of tracking.
+- No communication with the control units consulted.
+- Flight outside the ADIZ and away from known sensitive sites.
+- Heading, altitude, and speed remain constant.
+- Transponder operates normally and there is no special code.
+
+CASE 03
+- Aircraft has a valid flight plan but has deviated about 25 degrees from the airway.
+- Pilot keeps communication and reports a temporary deviation due to a severe weather formation.
+- The control unit confirms the weather condition.
+- The aircraft has started a gradual return to the planned route.
+- Transponder and altitude remain normal.
+
+CASE 04
+- Aircraft with no correlated flight plan and no two-way communication.
+- First plot detected inside the ADIZ.
+- Track is approaching an area with known irregular airstrips.
+- Altitude and speed are decreasing steadily.
+- Transponder operates normally, with no special code.
+
+CASE 05
+- Aircraft correlated with a flight plan, but holding a heading that does not match the authorized route.
+- Pilot answers calls but gives no coherent reason for the deviation.
+- Flight inside the ADIZ and approaching a sensitive site.
+- Altitude and speed remain constant.
+- Transponder works normally.
+
+CASE 06
+- Aircraft squawks code 7600.
+- There is a valid flight plan and the track remains consistent with it.
+- Control asks for an identification signal, and the transponder responds as requested.
+- The aircraft keeps the planned altitude, speed, and heading.
+- Flight outside the ADIZ and away from sensitive sites.
+
+CASE 07
+- Aircraft has no correlated flight plan.
+- After three minutes, radio contact has still not been established.
+- Flight inside the ADIZ, but keeping a track parallel to the border and moving away from sensitive sites.
+- Constant altitude and speed.
+- No known irregular airstrips in the current direction.
+
+CASE 08
+- Aircraft has a flight plan and two-way communication.
+- Pilot reports a change of destination, but the change has not yet been coordinated with the control unit.
+- The new heading leads to an area with known irregular airstrips.
+- The aircraft has started to reduce altitude and speed.
+- Registration and pilot information match the records.
+
+CASE 09
+- Aircraft appears on radar outside an airway and with no flight-plan correlation.
+- Adjacent units do not know the traffic.
+- Flight outside the ADIZ, in an area with no nearby sensitive sites.
+- Transponder shows intermittent loss of identification, which may be due to a technical fault.
+- Heading and speed remain stable.
+
+CASE 10
+- Aircraft squawks code 7500.
+- There is a valid flight plan, but the aircraft changed heading without coordination.
+- No answer to attempts at communication.
+- Flight is approaching a densely populated area and critical infrastructure.
+- The code remains active after a request to check it.
+
+CASE 11
+- Aircraft with no flight plan and no two-way communication, inside the ADIZ.
+- Track converges on an irregular airstrip linked to earlier suspicious landings.
+- The aircraft reduces altitude and speed in a way consistent with an approach.
+- The plot disappears in an area that should have radar coverage at the reported altitude.
+- No visual confirmation so far.
+
+CASE 12
+- Aircraft has a valid flight plan and keeps two-way communication.
+- Transponder reports a wrong altitude, but the pilot confirms a technical fault and carries out the requested check.
+- Primary radar keeps normal tracking.
+- Route, heading, and speed match the plan.
+- Control applied extra separation as a precaution.
+
+CASE 13
+- Aircraft with no correlated flight plan appears outside the ADIZ.
+- Pilot makes contact after four minutes and reports having taken off from private property.
+- The registration and ANAC code given match the records.
+- Pilot accepts instructions and arranges regularization with the control unit.
+- Track does not approach any sensitive site.
+
+CASE 14
+- Aircraft correlated with a flight plan, but not keeping the planned altitude and heading.
+- No two-way communication, despite repeated attempts by adjacent units.
+- Flight inside the ADIZ and heading toward an area with illegal mining sites and irregular airstrips.
+- Transponder is on, with no special code.
+- Speed is starting to decrease.
+
+CASE 15
+- Aircraft has already been intercepted and visually identified.
+- Pilot has repeatedly refused the orders given by the air-defense aircraft.
+- The aircraft made an aggressive maneuver toward the interceptor.
+- It keeps a track toward a sensitive military facility.
+- The situation was reported to DIVOC for a decision on policing measures.
+
+CASE 16
+- Friendly military aircraft, coordinated in advance, with positive plan and identification.
+- Normal two-way communication with the control unit.
+- Changes in heading and altitude follow the authorized mission.
+- Transponder and identification are consistent.
+- Flight inside the ADIZ, but known and tracked since takeoff.
+
+CASE 17
+- Aircraft with no correlated flight plan and no radio contact.
+- Flight outside the ADIZ, but approaching a sensitive military unit.
+- Heading remains pointed straight at the sensitive site.
+- Altitude is below 15,000 feet and decreasing.
+- Transponder was switched off after tracking began.
+
+CASE 18
+- Aircraft has a valid flight plan and two-way communication.
+- Pilot deviates about 35 degrees from the route, citing weather.
+- There is no confirmation of a relevant weather formation in the area.
+- The aircraft does not return to the airway and is approaching an area with irregular airstrips.
+- Altitude and speed are starting to decrease.
+
+CASE 19
+- Aircraft not correlated with a flight plan appears inside the ADIZ.
+- Radio contact is made after two minutes, and the pilot gives origin, destination, and registration.
+- The data given are partly consistent, but the destination does not match the observed heading.
+- The aircraft follows instructions and keeps a normal transponder.
+- No reduction in altitude or speed.
+
+CASE 20
+- Aircraft visually intercepted with no visible registration or nationality flag.
+- There is no flight plan and there was no communication with control units.
+- Pilot ignores signals and orders from the air-defense aircraft.
+- The aircraft turns toward a sensitive site and makes evasive maneuvers.
+- DIVOC is following the case and weighing policing measures.

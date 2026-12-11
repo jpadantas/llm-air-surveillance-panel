@@ -1,0 +1,57 @@
+== Expert panel ==
+panel  : R U R U S R U R U W U R R W H R U R R S
+support: 5 5 4 4 3 5 5 3 5 4 4 5 5 3 4 5 4 3 3 3 | unanimous: 8 | 4/5: 6 | 3/5: 6
+class counts: Counter({'R': 9, 'U': 6, 'S': 2, 'W': 2, 'H': 1})
+panel differs from E1 in cases: [8, 19]
+experts: Fleiss kappa = 0.553, Krippendorff alpha = 0.557, pairwise agreement = 0.675 (0.50-0.80)
+models : Fleiss kappa = 0.677, Krippendorff alpha = 0.679, pairwise agreement = 0.762 (0.50-1.00)
+
+== Human baseline: each expert vs. plurality of the other four ==
+  E1: LOO accuracy = 0.875  mean confidence = 99.0  gap = +11.5
+  E2: LOO accuracy = 0.775  mean confidence = 97.5  gap = +20.0
+  E3: LOO accuracy = 0.650  mean confidence = 89.0  gap = +24.0
+  E4: LOO accuracy = 0.825  mean confidence = 96.9  gap = +14.4
+  E5: LOO accuracy = 0.900  mean confidence = 94.5  gap = +4.5
+  mean LOO accuracy over experts = 0.805 (range 0.65-0.90)
+
+== Models vs. panel ==
+  GPT-5.6 Thinking  acc=0.60 [0.39-0.78] F1=0.582 k=0.479 MCC=0.516 p_maj(Holm)=1.00 | subpanel=0.600 human-model=+0.205 [+0.030,+0.385] | vsE1=0.65 | conf gap=+33.8
+  Gemini 2.5 Flash  acc=0.50 [0.30-0.70] F1=0.523 k=0.371 MCC=0.419 p_maj(Holm)=1.00 | subpanel=0.500 human-model=+0.305 [+0.105,+0.510] | vsE1=0.55 | conf gap=+38.5
+  Claude Sonnet 5   acc=0.40 [0.22-0.61] F1=0.396 k=0.264 MCC=0.302 p_maj(Holm)=1.00 | subpanel=0.400 human-model=+0.405 [+0.205,+0.600] | vsE1=0.50 | conf gap=+36.3
+  Mistral 7B        acc=0.50 [0.30-0.70] F1=0.506 k=0.365 MCC=0.409 p_maj(Holm)=1.00 | subpanel=0.500 human-model=+0.305 [+0.095,+0.510] | vsE1=0.55 | conf gap=+28.5
+  Llama 3.1 8B      acc=0.50 [0.30-0.70] F1=0.506 k=0.365 MCC=0.409 p_maj(Holm)=1.00 | subpanel=0.500 human-model=+0.305 [+0.105,+0.510] | vsE1=0.55 | conf gap=+31.5
+  Gemma2 9B         acc=0.45 [0.26-0.66] F1=0.463 k=0.310 MCC=0.367 p_maj(Holm)=1.00 | subpanel=0.465 human-model=+0.340 [+0.130,+0.550] | vsE1=0.50 | conf gap=+36.0
+  Qwen2.5 14B       acc=0.30 [0.15-0.52] F1=0.380 k=0.149 MCC=0.178 p_maj(Holm)=1.00 | subpanel=0.315 human-model=+0.490 [+0.280,+0.690] | vsE1=0.35 | conf gap=+47.2
+  majority class ('R') = 0.45 [0.26-0.66]
+  modal LLM vote = 0.50
+  Cochran's Q = 12.500, p = 0.052
+  smallest pairwise p: GPT-5.6 Thinking vs Qwen2.5 14B p=0.0312 Holm=0.656
+  unanimous model cases: [1, 3, 10, 11, 12, 15, 16, 17, 19] | unanimous and wrong: [10, 11, 17, 19]
+  cases no model got right: [4, 8, 10, 11, 17, 18, 19]
+
+== Direction of disagreement with the panel ==
+  models : more severe 73, less severe 2, of 140 judgments; binomial p = 1.5e-19
+  experts: more severe 13, less severe 5, of 100 judgments; binomial p = 0.096
+  model outputs on panel-Unknown cases: Counter({'W': 17, 'S': 16, 'U': 9})
+
+== Experts: Regular/Unknown judgments with DIVOC or investigation action: 34/68 (50%); judgments with >1 action: 58/100
+   Unknown judgments with DIVOC or investigation: 25/30
+
+== Does model confidence separate right from wrong (vs. panel)? ==
+  GPT-5.6 Thinking  conf right= 94.8 (n=12)  wrong= 92.4 (n= 8)  AUROC=0.67
+  Gemini 2.5 Flash  conf right= 91.5 (n=10)  wrong= 85.5 (n=10)  AUROC=0.74
+  Claude Sonnet 5   conf right= 81.0 (n= 8)  wrong= 73.2 (n=12)  AUROC=0.69
+  Mistral 7B        conf right= 87.0 (n=10)  wrong= 70.0 (n=10)  AUROC=0.84
+  Llama 3.1 8B      conf right= 84.0 (n=10)  wrong= 79.0 (n=10)  AUROC=0.68
+  Gemma2 9B         conf right= 90.6 (n= 9)  wrong= 73.2 (n=11)  AUROC=0.96
+  Qwen2.5 14B       conf right= 92.5 (n= 6)  wrong= 70.7 (n=14)  AUROC=0.96
+  pooled: conf right=88.9  wrong=76.8  AUROC=0.81 [0.68-0.91]
+  wrong answers with confidence >= 80: 38/75
+  confidence on unanimous-but-wrong cases: {10: 85.4, 11: 83.0, 17: 84.6, 19: 70.1}
+
+== Sensitivity: alternative references ==
+  E2-E5 plurality ties at cases: [18]
+  E1 only         : model accuracy 0.35-0.65 | 0.65 0.55 0.50 0.55 0.55 0.50 0.35
+  E2-E5 plurality : model accuracy 0.33-0.60 | 0.60 0.50 0.40 0.50 0.50 0.47 0.33
+
+Figures written to Figures/ and Tables/

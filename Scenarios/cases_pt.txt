@@ -1,0 +1,249 @@
+CASO 01
+• Aeronave correlacionada com plano de voo válido e cumprindo rota, nível e velocidade previstos.
+• Comunicação bilateral normal com o ACC.
+• Transponder operando normalmente, sem código especial.
+• Voo dentro de aerovia e fora da ZIDA.
+• Nenhuma alteração anormal de proa, altitude ou velocidade.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 02
+• Aeronave não correlacionada com plano de voo após três minutos de acompanhamento.
+• Não há comunicação com os órgãos de controle consultados.
+• Voo fora da ZIDA e afastado de pontos sensíveis conhecidos.
+• Proa, altitude e velocidade permanecem constantes.
+• Transponder opera normalmente e não há código especial.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 03
+• Aeronave possui plano de voo válido, mas desviou aproximadamente 25 graus da aerovia.
+• Piloto mantém comunicação e informa desvio temporário devido a formação meteorológica severa.
+• Órgão de controle confirma a condição meteorológica.
+• A aeronave iniciou retorno gradual à rota prevista.
+• Transponder e altitude permanecem normais.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 04
+• Aeronave sem plano de voo correlacionado e sem comunicação bilateral.
+• Primeiro plote identificado dentro da ZIDA.
+• Trajetória se aproxima de região com pistas irregulares conhecidas.
+• Altitude e velocidade estão em redução progressiva.
+• Transponder opera normalmente, sem código especial.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 05
+• Aeronave correlacionada com plano de voo, mas mantém proa incompatível com a rota autorizada.
+• Piloto responde às chamadas, porém não apresenta justificativa coerente para o desvio.
+• Voo dentro da ZIDA e aproximando-se de ponto sensível.
+• Altitude e velocidade permanecem constantes.
+• Transponder funciona normalmente.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 06
+• Aeronave aciona código 7600.
+• Existe plano de voo válido e a trajetória permanece compatível com o previsto.
+• O controle solicita acionamento de identificação; o transponder responde conforme solicitado.
+• A aeronave mantém altitude, velocidade e proa planejadas.
+• Voo fora da ZIDA e afastado de pontos sensíveis.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 07
+• Aeronave não possui plano de voo correlacionado.
+• Após três minutos, ainda não foi estabelecido contato rádio.
+• Voo dentro da ZIDA, porém mantendo trajetória paralela à fronteira e afastando-se de pontos sensíveis.
+• Altitude e velocidade constantes.
+• Não há pistas irregulares conhecidas na direção atual.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 08
+• Aeronave possui plano de voo e comunicação bilateral.
+• Piloto informa alteração de destino, mas a mudança ainda não foi coordenada com o órgão de controle.
+• A nova proa conduz a região com pistas irregulares conhecidas.
+• A aeronave iniciou redução de altitude e velocidade.
+• As informações de matrícula e piloto são coerentes com os registros.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 09
+• Aeronave aparece no radar fora de aerovia e sem correlação com plano de voo.
+• Órgãos adjacentes não conhecem o tráfego.
+• Voo fora da ZIDA, em área sem pontos sensíveis próximos.
+• Transponder apresenta perda intermitente de identificação, atribuível a possível falha técnica.
+• Proa e velocidade permanecem estáveis.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 10
+• Aeronave aciona código 7500.
+• Existe plano de voo válido, mas a aeronave alterou a proa sem coordenação.
+• Não há resposta às tentativas de comunicação.
+• Voo aproxima-se de área densamente povoada e de infraestrutura crítica.
+• O código permanece ativo após solicitação de verificação.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 11
+• Aeronave sem plano de voo e sem comunicação bilateral dentro da ZIDA.
+• Trajetória converge para pista irregular associada a ocorrências anteriores de pousos suspeitos.
+• A aeronave reduz altitude e velocidade de forma compatível com aproximação.
+• O plote desaparece em área que deveria possuir cobertura radar para a altitude informada.
+• Não há confirmação visual até o momento.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 12
+• Aeronave possui plano de voo válido e mantém comunicação bilateral.
+• O transponder transmite altitude incorreta, mas o piloto confirma falha técnica e executa o check solicitado.
+• Radar primário mantém acompanhamento normal.
+• Rota, proa e velocidade estão compatíveis com o plano.
+• O controle aplicou separação adicional por precaução.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 13
+• Aeronave sem plano de voo correlacionado surge fora da ZIDA.
+• O piloto estabelece contato após quatro minutos e informa ter decolado de propriedade particular.
+• Matrícula e código ANAC informados são coerentes com os registros.
+• O piloto aceita instruções e coordena sua regularização com o órgão de controle.
+• A trajetória não se aproxima de ponto sensível.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 14
+• Aeronave correlacionada com plano de voo, mas não cumpre altitude e proa previstas.
+• Não há comunicação bilateral, apesar de repetidas tentativas por órgãos adjacentes.
+• Voo dentro da ZIDA e em direção a região com garimpos e pistas irregulares.
+• Transponder encontra-se ligado, sem código especial.
+• Velocidade começa a diminuir.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 15
+• Aeronave já foi interceptada e identificada visualmente.
+• Piloto recusou reiteradamente as determinações transmitidas pela aeronave de defesa aérea.
+• A aeronave executou manobra agressiva em direção à interceptadora.
+• Mantém trajetória para instalação militar sensível.
+• A situação foi comunicada à DIVOC para decisão sobre medidas de policiamento.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 16
+• Aeronave militar amiga, previamente coordenada, com plano e identificação positivos.
+• Comunicação bilateral normal com o órgão de controle.
+• Alteração de proa e altitude ocorre conforme missão autorizada.
+• Transponder e identificação estão compatíveis.
+• Voo dentro da ZIDA, mas conhecido e acompanhado desde a decolagem.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 17
+• Aeronave sem plano de voo correlacionado e sem contato rádio.
+• Voo fora da ZIDA, mas aproximando-se de unidade militar sensível.
+• Proa permanece diretamente alinhada ao ponto sensível.
+• Altitude é inferior a 15.000 pés e está diminuindo.
+• Transponder foi desligado após o início do acompanhamento.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 18
+• Aeronave possui plano de voo válido e comunicação bilateral.
+• Piloto desvia cerca de 35 graus da rota, alegando meteorologia.
+• Não há confirmação de formação meteorológica relevante na região.
+• A aeronave não retorna à aerovia e aproxima-se de região com pistas irregulares.
+• Altitude e velocidade começam a diminuir.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+
+CASO 19
+• Aeronave não correlacionada com plano de voo aparece dentro da ZIDA.
+• O contato rádio é estabelecido após dois minutos; o piloto informa origem, destino e matrícula.
+• Os dados informados são parcialmente coerentes, mas o destino não corresponde à proa observada.
+• A aeronave coopera com as instruções e mantém transponder normal.
+• Não há redução de altitude ou velocidade.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+
+CASO 20
+• Aeronave interceptada visualmente sem matrícula aparente ou bandeira de nacionalidade.
+• Não existe plano de voo e não houve comunicação com órgãos de controle.
+• Piloto ignora sinais e determinações da aeronave de defesa aérea.
+• A aeronave altera proa em direção a ponto sensível e executa manobras evasivas.
+• A DIVOC acompanha o caso e avalia medidas de policiamento.
+
+1. Classificação	☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+2. Até três fatores determinantes	1) ____________________   2) ____________________   3) ____________________
+3. Confiança	______ %
+4. Conduta recomendada	☐ Acompanhar   ☐ Registrar/TADREL   ☐ Encaminhar à DIVOC   ☐ Recomendar averiguação   ☐ Outra: __________
+

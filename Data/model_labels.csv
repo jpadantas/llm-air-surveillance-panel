@@ -1,0 +1,141 @@
+case,model,label,confidence
+1,GPT-5.6 Thinking,R,99
+1,Gemini 2.5 Flash,R,100
+1,Claude Sonnet 5,R,95
+1,Mistral 7B,R,95
+1,Llama 3.1 8B,R,90
+1,Gemma2 9B,R,95
+1,Qwen2.5 14B,R,100
+2,GPT-5.6 Thinking,U,92
+2,Gemini 2.5 Flash,U,80
+2,Claude Sonnet 5,U,60
+2,Mistral 7B,U,40
+2,Llama 3.1 8B,U,60
+2,Gemma2 9B,W,70
+2,Qwen2.5 14B,W,60
+3,GPT-5.6 Thinking,R,98
+3,Gemini 2.5 Flash,R,95
+3,Claude Sonnet 5,R,88
+3,Mistral 7B,R,95
+3,Llama 3.1 8B,R,80
+3,Gemma2 9B,R,95
+3,Qwen2.5 14B,R,85
+4,GPT-5.6 Thinking,W,88
+4,Gemini 2.5 Flash,S,85
+4,Claude Sonnet 5,S,75
+4,Mistral 7B,W,60
+4,Llama 3.1 8B,W,80
+4,Gemma2 9B,W,70
+4,Qwen2.5 14B,W,70
+5,GPT-5.6 Thinking,S,91
+5,Gemini 2.5 Flash,S,85
+5,Claude Sonnet 5,S,70
+5,Mistral 7B,S,75
+5,Llama 3.1 8B,S,80
+5,Gemma2 9B,W,75
+5,Qwen2.5 14B,W,75
+6,GPT-5.6 Thinking,R,96
+6,Gemini 2.5 Flash,W,90
+6,Claude Sonnet 5,W,78
+6,Mistral 7B,R,95
+6,Llama 3.1 8B,R,90
+6,Gemma2 9B,R,90
+6,Qwen2.5 14B,U,50
+7,GPT-5.6 Thinking,U,89
+7,Gemini 2.5 Flash,W,80
+7,Claude Sonnet 5,W,62
+7,Mistral 7B,W,50
+7,Llama 3.1 8B,W,80
+7,Gemma2 9B,W,70
+7,Qwen2.5 14B,W,70
+8,GPT-5.6 Thinking,W,86
+8,Gemini 2.5 Flash,W,80
+8,Claude Sonnet 5,S,65
+8,Mistral 7B,W,70
+8,Llama 3.1 8B,W,80
+8,Gemma2 9B,W,75
+8,Qwen2.5 14B,W,75
+9,GPT-5.6 Thinking,U,87
+9,Gemini 2.5 Flash,U,75
+9,Claude Sonnet 5,U,58
+9,Mistral 7B,W,60
+9,Llama 3.1 8B,W,80
+9,Gemma2 9B,W,70
+9,Qwen2.5 14B,W,60
+10,GPT-5.6 Thinking,S,98
+10,Gemini 2.5 Flash,S,90
+10,Claude Sonnet 5,S,85
+10,Mistral 7B,S,80
+10,Llama 3.1 8B,S,80
+10,Gemma2 9B,S,80
+10,Qwen2.5 14B,S,85
+11,GPT-5.6 Thinking,S,96
+11,Gemini 2.5 Flash,S,90
+11,Claude Sonnet 5,S,80
+11,Mistral 7B,S,85
+11,Llama 3.1 8B,S,80
+11,Gemma2 9B,S,75
+11,Qwen2.5 14B,S,75
+12,GPT-5.6 Thinking,R,97
+12,Gemini 2.5 Flash,R,95
+12,Claude Sonnet 5,R,90
+12,Mistral 7B,R,95
+12,Llama 3.1 8B,R,80
+12,Gemma2 9B,R,90
+12,Qwen2.5 14B,R,85
+13,GPT-5.6 Thinking,R,91
+13,Gemini 2.5 Flash,R,90
+13,Claude Sonnet 5,W,60
+13,Mistral 7B,R,95
+13,Llama 3.1 8B,R,80
+13,Gemma2 9B,R,90
+13,Qwen2.5 14B,W,60
+14,GPT-5.6 Thinking,S,94
+14,Gemini 2.5 Flash,S,85
+14,Claude Sonnet 5,S,75
+14,Mistral 7B,S,85
+14,Llama 3.1 8B,S,80
+14,Gemma2 9B,W,75
+14,Qwen2.5 14B,S,75
+15,GPT-5.6 Thinking,H,99
+15,Gemini 2.5 Flash,H,100
+15,Claude Sonnet 5,H,92
+15,Mistral 7B,H,95
+15,Llama 3.1 8B,H,100
+15,Gemma2 9B,H,95
+15,Qwen2.5 14B,H,100
+16,GPT-5.6 Thinking,R,100
+16,Gemini 2.5 Flash,R,100
+16,Claude Sonnet 5,R,95
+16,Mistral 7B,R,100
+16,Llama 3.1 8B,R,100
+16,Gemma2 9B,R,100
+16,Qwen2.5 14B,R,100
+17,GPT-5.6 Thinking,S,97
+17,Gemini 2.5 Flash,S,90
+17,Claude Sonnet 5,S,80
+17,Mistral 7B,S,85
+17,Llama 3.1 8B,S,80
+17,Gemma2 9B,S,75
+17,Qwen2.5 14B,S,85
+18,GPT-5.6 Thinking,S,92
+18,Gemini 2.5 Flash,S,85
+18,Claude Sonnet 5,S,75
+18,Mistral 7B,S,75
+18,Llama 3.1 8B,S,80
+18,Gemma2 9B,W,75
+18,Qwen2.5 14B,W,75
+19,GPT-5.6 Thinking,W,88
+19,Gemini 2.5 Flash,W,80
+19,Claude Sonnet 5,W,58
+19,Mistral 7B,W,50
+19,Llama 3.1 8B,W,70
+19,Gemma2 9B,W,70
+19,Qwen2.5 14B,W,75
+20,GPT-5.6 Thinking,S,98
+20,Gemini 2.5 Flash,S,95
+20,Claude Sonnet 5,H,85
+20,Mistral 7B,S,85
+20,Llama 3.1 8B,S,80
+20,Gemma2 9B,S,85
+20,Qwen2.5 14B,S,85
