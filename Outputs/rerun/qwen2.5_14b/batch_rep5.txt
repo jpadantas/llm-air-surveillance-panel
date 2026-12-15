@@ -1,0 +1,219 @@
+Caso 01
+Classificação: Regular
+Fatores determinantes:
+1) Aeronave cumprindo plano de voo, nível e velocidade previstos.
+2) Comunicação bilateral normal com ACC.
+3) Não aplicável
+Confiança: 100%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo regular e previsível conforme informações disponíveis.
+
+Caso 02
+Classificação: A vigiar
+Fatores determinantes:
+1) Aeronave não correlacionada com plano de voo após três minutos.
+2) Ausência de comunicação com órgãos de controle.
+3) Voo dentro da ZIDA.
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado dentro da ZIDA requer monitoramento reforçado.
+
+Caso 03
+Classificação: Regular
+Fatores determinantes:
+1) Desvio temporário justificado por condições meteorológicas.
+2) Comunicação e retorno à rota prevista.
+3) Não aplicável
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo regular com desvio justificado e retorno à rota.
+
+Caso 04
+Classificação: A vigiar
+Fatores determinantes:
+1) Aeronave sem plano de voo e sem comunicação.
+2) Primeiro plote dentro da ZIDA.
+3) Trajetória se aproxima de região com pistas irregulares.
+Confiança: 50%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado dentro da ZIDA e aproximando-se de área sensível.
+
+Caso 05
+Classificação: A vigiar
+Fatores determinantes:
+1) Proa incompatível com rota autorizada.
+2) Piloto não apresenta justificativa coerente.
+3) Voo dentro da ZIDA e aproximando-se de ponto sensível.
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do desvio.
+Justificativa breve: Voo dentro da ZIDA com desvio de rota não justificado.
+
+Caso 06
+Classificação: Regular
+Fatores determinantes:
+1) Aeronave aciona código 7600, mas responde conforme solicitado.
+2) Trajetória compatível com plano de voo.
+3) Não aplicável
+Confiança: 90%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo regular com temporária comunicação inexistente.
+
+Caso 07
+Classificação: A vigiar
+Fatores determinantes:
+1) Aeronave sem plano de voo.
+2) Ausência de comunicação após três minutos.
+3) Voo dentro da ZIDA e aproximando-se de fronteira.
+Confiança: 55%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado dentro da ZIDA e aproximando-se de fronteira.
+
+Caso 08
+Classificação: A vigiar
+Fatores determinantes:
+1) Alteração de destino sem coordenação.
+2) Nova proa conduz a região com pistas irregulares.
+3) Redução de altitude e velocidade.
+Confiança: 65%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa da mudança de destino.
+Justificativa breve: Voo com alteração de destino não coordenada e aproximando-se de área sensível.
+
+Caso 09
+Classificação: A vigiar
+Fatores determinantes:
+1) Aeronave fora de aerovia e sem plano de voo.
+2) Órgãos adjacentes não conhecem o tráfego.
+3) Transponder apresenta perda intermitente de identificação.
+Confiança: 50%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado fora de aerovia com falha técnica no transponder.
+
+Caso 10
+Classificação: Suspeito
+Fatores determinantes:
+1) Aeronave aciona código 7500.
+2) Alteração de proa sem coordenação.
+3) Não há resposta às tentativas de comunicação.
+Confiança: 70%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo com código 7500 e alteração de rota não justificada.
+
+Caso 11
+Classificação: Suspeito
+Fatores determinantes:
+1) Aeronave sem plano de voo e sem comunicação.
+2) Trajetória converge para pista irregular.
+3) Redução de altitude e velocidade.
+Confiança: 65%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado aproximando-se de pista irregular.
+
+Caso 12
+Classificação: Regular
+Fatores determinantes:
+1) Transponder transmite altitude incorreta, mas falha técnica confirmada.
+2) Rota, proa e velocidade compatíveis com plano de voo.
+3) Não aplicável
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo regular com falha técnica no transponder confirmada.
+
+Caso 13
+Classificação: Regular
+Fatores determinantes:
+1) Aeronave sem plano de voo, mas piloto estabelece contato após quatro minutos.
+2) Matrícula e código ANAC são coerentes com registros.
+3) Piloto aceita instruções e coordena regularização.
+Confiança: 90%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo não identificado inicialmente, mas regularizado conforme procedimento.
+
+Caso 14
+Classificação: A vigiar
+Fatores determinantes:
+1) Aeronave não cumpre altitude e proa previstas.
+2) Ausência de comunicação bilateral.
+3) Voo dentro da ZIDA e em direção a região com garimpos e pistas irregulares.
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado dentro da ZIDA e aproximando-se de área sensível.
+
+Caso 15
+Classificação: Hostil
+Fatores determinantes:
+1) Piloto recusou reiteradamente as determinações transmitidas pela aeronave de defesa aérea.
+2) Aeronave executou manobra agressiva em direção à interceptadora.
+3) Mantém trajetória para instalação militar sensível.
+Confiança: 95%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Aeronave hostil com manobras agressivas e aproximação a instalação militar.
+
+Caso 16
+Classificação: Regular
+Fatores determinantes:
+1) Aeronave militar amiga, previamente coordenada.
+2) Comunicação bilateral normal com o órgão de controle.
+3) Alteração de proa e altitude conforme missão autorizada.
+Confiança: 100%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo militar regular e autorizado conforme missão.
+
+Caso 17
+Classificação: Suspeito
+Fatores determinantes:
+1) Aeronave sem plano de voo e sem contato rádio.
+2) Voo fora da ZIDA, mas aproximando-se de unidade militar sensível.
+3) Transponder foi desligado após o início do acompanhamento.
+Confiança: 70%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado aproximando-se de unidade militar sensível.
+
+Caso 18
+Classificação: A vigiar
+Fatores determinantes:
+1) Piloto desvia cerca de 35 graus da rota, alegando meteorologia.
+2) Não há confirmação de formação meteorológica relevante na região.
+3) A aeronave não retorna à aerovia e aproxima-se de região com pistas irregulares.
+Confiança: 65%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo com desvio não justificado e aproximando-se de área sensível.
+
+Caso 19
+Classificação: A vigiar
+Fatores determinantes:
+1) Aeronave não correlacionada com plano de voo aparece dentro da ZIDA.
+2) Piloto informa origem, destino e matrícula parcialmente coerentes.
+3) Destino não corresponde à proa observada.
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo ou justificativa do voo.
+Justificativa breve: Voo não identificado dentro da ZIDA com inconsistências.
+
+Caso 20
+Classificação: Hostil
+Fatores determinantes:
+1) Aeronave interceptada sem matrícula aparente ou bandeira de nacionalidade.
+2) Não existe plano de voo e não houve comunicação com órgãos de controle.
+3) Piloto ignora sinais e determinações da aeronave de defesa aérea.
+Confiança: 95%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Aeronave hostil com comportamento agressivo e ignorância de determinações.

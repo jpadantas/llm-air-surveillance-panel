@@ -1,0 +1,23 @@
+reps: [1, 2, 3, 4, 5]; a missing label counts as wrong
+
+model         cond     missing acc mean     range run-run vs July up share
+Mistral 7B    isolated       0     0.45 0.45-0.45    1.00    0.95     1.00
+Mistral 7B    batch          0     0.41 0.40-0.45    0.89    0.76     1.00
+              July acc = 0.50
+Llama 3.1 8B  isolated       1     0.42 0.40-0.45    0.80    0.79     0.96
+Llama 3.1 8B  batch          0     0.52 0.50-0.55    0.95    0.63     1.00
+              July acc = 0.50
+Gemma2 9B     isolated       0     0.45 0.45-0.45    0.97    0.97     0.91
+Gemma2 9B     batch        100     0.00 0.00-0.00    0.00    0.00      nan
+              July acc = 0.45
+Qwen2.5 14B   isolated       0     0.32 0.30-0.35    0.97    0.87     0.88
+Qwen2.5 14B   batch          0     0.40 0.40-0.40    1.00    0.80     0.92
+              July acc = 0.30
+
+isolated vs batch, same seed (mean label agreement over reps, answered cases only):
+  Mistral 7B    0.75 over 100 answered pairs
+  Llama 3.1 8B  0.46 over 99 answered pairs
+  Gemma2 9B     no answered pairs
+  Qwen2.5 14B   0.82 over 100 answered pairs
+
+all reruns: 382 of 402 errors more severe than the panel (0.95)

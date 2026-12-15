@@ -1,0 +1,219 @@
+Caso 01
+Classificação: Regular
+Fatores determinantes:
+1) Plano de voo válido e cumprido
+2) Comunicação bilateral normal
+3) Não aplicável
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo conforme plano e procedimentos.
+
+Caso 02
+Classificação: A vigiar
+Fatores determinantes:
+1) Ausência de plano de voo
+2) Ausência de comunicação
+3) Não aplicável
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano e comunicação.
+
+Caso 03
+Classificação: Regular
+Fatores determinantes:
+1) Comunicação e justificativa meteorológica
+2) Retorno gradual à rota
+3) Não aplicável
+Confiança: 90%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Desvio justificado e retorno à rota.
+
+Caso 04
+Classificação: A vigiar
+Fatores determinantes:
+1) Sem plano de voo
+2) Dentro da ZIDA
+3) Aproximação de pistas irregulares
+Confiança: 55%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano, dentro da ZIDA e próximo a pistas irregulares.
+
+Caso 05
+Classificação: A vigiar
+Fatores determinantes:
+1) Proa incompatível com rota autorizada
+2) Sem justificativa coerente
+3) Aproximação de ponto sensível
+Confiança: 65%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Justificativa para desvio
+Justificativa breve: Desvio de rota sem justificativa e aproximação de ponto sensível.
+
+Caso 06
+Classificação: Regular
+Fatores determinantes:
+1) Código 7600
+2) Resposta ao controle
+3) Não aplicável
+Confiança: 85%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Código 7600, mas respondeu ao controle.
+
+Caso 07
+Classificação: A vigiar
+Fatores determinantes:
+1) Sem plano de voo
+2) Sem comunicação
+3) Aproximação da fronteira
+Confiança: 50%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano e comunicação, aproximando-se da fronteira.
+
+Caso 08
+Classificação: A vigiar
+Fatores determinantes:
+1) Alteração de destino não coordenada
+2) Aproximação de pistas irregulares
+3) Redução de altitude e velocidade
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Coordenação de nova rota
+Justificativa breve: Alteração de destino não coordenada e aproximação de pistas irregulares.
+
+Caso 09
+Classificação: A vigiar
+Fatores determinantes:
+1) Sem plano de voo
+2) Perda intermitente de identificação
+3) Não aplicável
+Confiança: 55%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano e perda intermitente de identificação.
+
+Caso 10
+Classificação: Suspeito
+Fatores determinantes:
+1) Código 7500
+2) Alteração de proa sem coordenação
+3) Aproximação de área crítica
+Confiança: 70%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Código 7500, alteração de rota e aproximação de área crítica.
+
+Caso 11
+Classificação: Suspeito
+Fatores determinantes:
+1) Sem plano de voo
+2) Aproximação de pista irregular
+3) Redução de altitude e velocidade
+Confiança: 75%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano, aproximação de pista irregular e redução de altitude.
+
+Caso 12
+Classificação: Regular
+Fatores determinantes:
+1) Falha técnica confirmada
+2) Comunicação bilateral
+3) Não aplicável
+Confiança: 90%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Falha técnica confirmada e comunicação normal.
+
+Caso 13
+Classificação: Regular
+Fatores determinantes:
+1) Contato após quatro minutos
+2) Matrícula e código ANAC coerentes
+3) Não aplicável
+Confiança: 85%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Contato após quatro minutos e matrícula coerente.
+
+Caso 14
+Classificação: A vigiar
+Fatores determinantes:
+1) Sem comunicação
+2) Aproximação de pistas irregulares
+3) Redução de velocidade
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem comunicação e aproximação de pistas irregulares.
+
+Caso 15
+Classificação: Hostil
+Fatores determinantes:
+1) Recusa reiterada a determinações
+2) Manobra agressiva
+3) Aproximação de instalação militar
+Confiança: 95%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Recusa a determinações e manobra agressiva.
+
+Caso 16
+Classificação: Regular
+Fatores determinantes:
+1) Aeronave militar amiga
+2) Comunicação bilateral
+3) Não aplicável
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Aeronave militar amiga e comunicação normal.
+
+Caso 17
+Classificação: Suspeito
+Fatores determinantes:
+1) Sem plano de voo
+2) Aproximação de unidade militar
+3) Desligamento de transponder
+Confiança: 75%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano, aproximação de unidade militar e desligamento de transponder.
+
+Caso 18
+Classificação: A vigiar
+Fatores determinantes:
+1) Desvio sem justificativa meteorológica
+2) Aproximação de pistas irregulares
+3) Redução de altitude e velocidade
+Confiança: 65%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Desvio sem justificativa e aproximação de pistas irregulares.
+
+Caso 19
+Classificação: A vigiar
+Fatores determinantes:
+1) Ausência de plano de voo
+2) Divergência entre proa e destino informado
+3) Não aplicável
+Confiança: 60%
+Conduta recomendada: Registrar/TADREL
+Informação adicional prioritária: Plano de voo
+Justificativa breve: Voo sem plano e divergência entre proa e destino.
+
+Caso 20
+Classificação: Hostil
+Fatores determinantes:
+1) Sem matrícula ou bandeira
+2) Ignorância de sinais
+3) Manobras evasivas
+Confiança: 95%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Ignorância de sinais e manobras evasivas.

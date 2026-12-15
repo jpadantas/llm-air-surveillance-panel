@@ -15,15 +15,19 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Prompts/prompt_hosted_en.txt` | English translation of the hosted prompt |
 | `Data/expert_labels.csv` | 100 expert judgments (5 experts x 20 cases), anonymized as E1 to E5 |
 | `Data/model_labels.csv` | 140 model judgments (7 models x 20 cases) |
-| `Outputs/hosted/` | Full answers of GPT-5.6 Thinking and Claude Sonnet 5 |
+| `Outputs/hosted/` | Full answers of the three hosted models |
+| `Data/rerun_labels.csv` | 800 labels from the December 2026 reruns of the local models (4 models x 2 modes x 5 runs x 20 cases) |
+| `Outputs/rerun/` | Raw rerun answers, run settings (`run_info.json`), and the output of `Code/analysis_rerun.py` |
 | `Code/analysis.py` | Computes every statistic and writes the figures and the per-case table |
 | `Code/classificar_casos.py` | Script used to query the local models through the Ollama API |
+| `Code/rerun_batch_vs_isolated.py` | Reruns the local models one case per call and with all cases in one call |
+| `Code/analysis_rerun.py` | Summarizes the reruns |
 | `analysis_output.txt` | Output of `Code/analysis.py` |
 | `Figures/`, `Tables/` | Outputs of `Code/analysis.py` |
 
 ## Data format
 
-`expert_labels.csv` has the columns `case, expert, label, confidence, actions`. `model_labels.csv` has `case, model, label, confidence`.
+`expert_labels.csv` has the columns `case, expert, label, confidence, actions`. `model_labels.csv` has `case, model, label, confidence`. `rerun_labels.csv` has `case, model, condition, rep, label, confidence`, with an empty label when the answer marked no class.
 
 - `label` is one class letter, ordered by severity: `R` Regular, `U` Unknown, `W` Watch, `S` Suspicious, `H` Hostile.
 - `confidence` is the stated confidence, from 0 to 100.
@@ -36,7 +40,21 @@ All models were queried on 27 July 2026, with one answer per model and case.
 - **Hosted models** (GPT-5.6 Thinking, Gemini 2.5 Flash, Claude Sonnet 5): web chat interfaces at default settings. The prompt and a file with all 20 cases were sent in a single chat, with an instruction to judge each case on its own.
 - **Local models** (Ollama tags `mistral:7b`, `llama3.1:8b`, `gemma2:9b`, `qwen2.5:14b`): `Code/classificar_casos.py`, one separate call per case with the system prompt and the case text, temperature 0.2, other options at Ollama defaults.
 
-The two prompts differ only in their last paragraph. The full answers of GPT-5.6 Thinking and Claude Sonnet 5 are in `Outputs/hosted/`. The answers of the other models will be added later.
+The two prompts differ only in their last paragraph. The full answers of the hosted models are in `Outputs/hosted/`.
+
+## Reruns of the local models
+
+Because the hosted and local models were queried differently, the four local models were rerun in December 2026 with the same weights and settings (temperature 0.2, seeds 1 to 5, context window 16,384 tokens, 8,192 for Gemma2 9B). Each run was made in two modes:
+
+- **isolated**: one call per case with `Prompts/prompt_local_pt.txt`, as in July;
+- **batch**: one call with all 20 cases and `Prompts/prompt_hosted_pt.txt`, as the hosted models received them.
+
+```bash
+python Code/rerun_batch_vs_isolated.py --reps 5
+python Code/analysis_rerun.py
+```
+
+In batch mode, Gemma2 9B copied the answer form without marking any class in all five runs, so those labels are empty. Llama 3.1 8B declined to answer case 15 once in isolated mode. Results are in `Outputs/rerun/analysis_rerun_output.txt`.
 
 ## Reproducing the results
 
@@ -47,7 +65,7 @@ python Code/analysis.py
 
 The script runs in about two minutes and prints every number reported in the paper. The bootstrap uses a fixed seed, so the output matches `analysis_output.txt`.
 
-To query local models again, install [Ollama](https://ollama.com), pull the four models, and run:
+To query the local models as in July, install [Ollama](https://ollama.com), pull the four models, and run:
 
 ```bash
 python Code/classificar_casos.py --file Scenarios/cases_pt.txt \

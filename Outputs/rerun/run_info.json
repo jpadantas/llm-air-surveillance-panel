@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-12-15T00:31:24+00:00",
+  "ollama_version": "0.40.17",
+  "temperature": 0.2,
+  "num_ctx": {
+    "mistral:7b": 16384,
+    "llama3.1:8b": 16384,
+    "gemma2:9b": 8192,
+    "qwen2.5:14b": 16384
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "digests": {
+    "mistral:7b": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+    "llama3.1:8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "gemma2:9b": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+    "qwen2.5:14b": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6"
+  },
+  "notes": []
+}

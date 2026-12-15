@@ -1,0 +1,164 @@
+## Respostas para os Casos de Tráfego Aéreo
+
+**CASO 01**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Comunicação bilateral   3) Transponder operando normalmente
+Confiança: 100%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Aeronave cumpre todas as normas e procedimentos.
+
+**CASO 02**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Sem comunicação   3) Proa e altitude constantes
+Confiança: 70%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Identificação da aeronave.
+Justificativa breve:  Aeronave sem identificação e plano de voo, mas sem comportamento irregular.
+
+**CASO 03**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Comunicação bilateral   3) Justificativa para desvio
+Confiança: 90%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Desvio justificado, aeronave cumpre as normas.
+
+**CASO 04**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Sem comunicação   3) Aproximação a pistas irregulares
+Confiança: 60%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária: Identificação da aeronave.
+Justificativa breve:  Aeronave sem identificação e plano de voo, aproximando-se de área suspeita.
+
+**CASO 05**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Proa incompatível com a rota   3)  Aproximação a ponto sensível
+Confiança: 80%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária: Justificativa para o desvio de proa.
+Justificativa breve:  Desvio de proa sem justificativa, aeronave em área sensível.
+
+**CASO 06**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Aeronave mantém trajetória   3) Código 7600 acionado
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Código 7600 acionado, mas aeronave mantém trajetória normal.
+
+**CASO 07**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Sem comunicação   3) Trajetória paralela à fronteira
+Confiança: 65%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Identificação da aeronave.
+Justificativa breve:  Aeronave sem identificação e plano de voo, trajetória próxima à fronteira.
+
+**CASO 08**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Alteração de destino sem coordenação   3) Aproximação a pistas irregulares
+Confiança: 85%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária: Justificativa para a mudança de destino.
+Justificativa breve:  Alteração de destino sem coordenação, aeronave em área suspeita.
+
+**CASO 09**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Sem comunicação   3) Transponder com perda intermitente
+Confiança: 50%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Identificação da aeronave.
+Justificativa breve:  Aeronave sem identificação e plano de voo, transponder com falha.
+
+**CASO 10**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Alteração de proa sem coordenação   3) Código 7500 ativo
+Confiança: 90%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária:  Contato com a aeronave.
+Justificativa breve:  Código 7500 ativo, aeronave em área densamente povoada.
+
+**CASO 11**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Trajetória para pista irregular   3) Plota desaparece em área com cobertura radar limitada
+Confiança: 85%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária:  Confirmação visual da aeronave.
+Justificativa breve:  Aeronave sem identificação e plano de voo, trajetória para pista irregular.
+
+**CASO 12**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Transponder com altitude incorreta   3) Aeronave acompanhada por radar primário
+Confiança: 90%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Altitude incorreta no transponder, mas aeronave acompanhada por radar primário.
+
+**CASO 13**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Piloto estabeleceu contato   3) Matrícula e código ANAC coerentes
+Confiança: 75%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Aeronave sem plano de voo, mas piloto cooperativo e informações coerentes.
+
+**CASO 14**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Aeronave não cumpre altitude e proa   3) Sem comunicação
+Confiança: 80%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária: Contato com a aeronave.
+Justificativa breve:  Aeronave desviando da rota e sem comunicação, aproximando-se de área suspeita.
+
+**CASO 15**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Aeronave interceptada visualmente   2) Piloto recusou determinações   3) Manobra agressiva em direção à interceptadora
+Confiança: 100%
+Conduta recomendada:  Encaminhar à DIVOC
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Aeronave hostil, agindo de forma ameaçadora.
+
+**CASO 16**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Comunicação bilateral   3) Aeronave identificada
+Confiança: 100%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Aeronave militar amiga, com identificação e plano de voo.
+
+**CASO 17**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Sem comunicação   3) Proa diretamente alinhada a ponto sensível
+Confiança: 85%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária: Identificação da aeronave.
+Justificativa breve:  Aeronave sem identificação e plano de voo, aproximando-se de ponto sensível.
+
+**CASO 18**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Plano de voo válido   2) Desvio de proa sem justificativa   3) Aproximação a pistas irregulares
+Confiança: 80%
+Conduta recomendada: Recomendar averiguação
+Informação adicional prioritária: Justificativa para o desvio de proa.
+Justificativa breve:  Desvio de proa sem justificativa, aeronave em área suspeita.
+
+**CASO 19**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de plano de voo   2) Piloto forneceu informações parcialmente coerentes   3) Aeronave cooperativa
+Confiança: 65%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Confirmação do destino.
+Justificativa breve:  Aeronave sem plano de voo, informações inconsistentes, mas cooperativa.
+
+**CASO 20**
+Classificação:  ☐ Regular   ☐ Desconhecido   ☐ A vigiar   ☐ Suspeito   ☐ Hostil
+Fatores determinantes: 1) Ausência de identificação   2) Sem comunicação   3) Manobras evasivas e desobediência às determinações
+Confiança: 95%
+Conduta recomendada:  Encaminhar à DIVOC
+Informação adicional prioritária: Nenhuma
+Justificativa breve:  Aeronave hostil, agindo de forma ameaçadora.
+
+
+
