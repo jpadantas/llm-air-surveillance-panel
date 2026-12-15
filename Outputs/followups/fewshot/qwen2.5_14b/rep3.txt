@@ -1,0 +1,239 @@
+## Case 01
+
+Classificação: Regular
+Probabilidades: Regular [100]; Desconhecido [0]; A vigiar [0]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave correlacionada com plano de voo válido e cumprindo rota, nível e velocidade previstos.
+2. Comunicação bilateral normal com o ACC.
+3. Transponder operando normalmente, sem código especial.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo regular e previsível, com todas as informações necessárias confirmadas.
+
+## Case 02
+
+Classificação: Desconhecido
+Probabilidades: Regular [20]; Desconhecido [70]; A vigiar [10]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave não correlacionada com plano de voo após três minutos de acompanhamento.
+2. Ausência de comunicação com órgãos de controle consultados.
+3. Não há pistas irregulares conhecidas na direção atual do voo.
+Condutas recomendadas: Registrar o tráfego, Continuar acompanhamento
+Informação adicional prioritária: Identificação da aeronave
+Justificativa breve: Aeronave não identificada e sem plano de voo, mas sem indícios de atividade hostil ou suspeita.
+
+## Case 03
+
+Classificação: Regular
+Probabilidades: Regular [85]; Desconhecido [10]; A vigiar [5]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Piloto informou desvio devido a condições meteorológicas severas.
+2. Órgão de controle confirmou a condição meteorológica.
+3. Aeronave retornou gradualmente à rota prevista.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Comunicação clara, confirmação meteorológica e retorno à rota indicam regularidade.
+
+## Case 04
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [10]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave sem plano de voo e sem comunicação bilateral dentro da ZIDA.
+2. Trajetória se aproxima de região com pistas irregulares conhecidas.
+3. Altitude e velocidade estão em redução progressiva.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC
+Informação adicional prioritária: Verificação de presença de formação meteorológica que justifique desvio e redução de altitude e velocidade.
+Justificativa breve: Aeronave sem identificação e com trajetória suspeita requer vigilância reforçada.
+
+## Case 05
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [10]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Proa incompatível com rota autorizada no plano de voo.
+2. Piloto não apresenta justificativa coerente para o desvio.
+3. Aproximando-se de ponto sensível dentro da ZIDA.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC
+Informação adicional prioritária: Justificativa do piloto para o desvio de rota.
+Justificativa breve: Desvio de rota sem justificativa adequada próximo a ponto sensível requer vigilância reforçada.
+
+## Case 06
+
+Classificação: Regular
+Probabilidades: Regular [80]; Desconhecido [15]; A vigiar [5]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave possui plano de voo válido e está seguindo a rota prevista.
+2. O controle solicitou e obteve resposta do transponder.
+3. A aeronave mantém altitude, velocidade e proa planejadas.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Sem necessidade
+Justificativa breve: Aeronave com plano de voo e comunicação estabelecida, seguindo rota prevista e afastada de áreas sensíveis.
+
+## Case 07
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [30]; A vigiar [50]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Ausência de plano de voo e comunicação inicial.
+2. Trajetória paralela à fronteira e afastamento de pontos sensíveis.
+3. Não há pistas irregulares conhecidas na direção atual.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC
+Informação adicional prioritária: Comunicação estabelecida com a aeronave
+Justificativa breve: Voo dentro da ZIDA, mas com falta de comunicação e plano de voo, requer acompanhamento reforçado.
+
+## Case 08
+
+Classificação: A vigiar
+Probabilidades: Regular [30]; Desconhecido [20]; A vigiar [50]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Piloto informou alteração de destino sem coordenação prévia com o controle.
+2. Aeronave está se direcionando para uma região com pistas irregulares.
+3. A aeronave iniciou redução de altitude e velocidade sem explicação clara.
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Coordenação oficial da alteração de rota com o controle.
+Justificativa breve: Alteração de destino não coordenada e aproximação de área com pistas irregulares requerem averiguação.
+
+## Case 09
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [30]; A vigiar [50]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave sem plano de voo e sem conhecimento prévio dos órgãos adjacentes.
+2. Transponder com perda intermitente de identificação.
+3. Não aplicável
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC
+Informação adicional prioritária: Plano de voo ou justificativa do voo
+Justificativa breve: Voo sem plano e com falha no transponder requer monitoramento reforçado e investigação.
+
+## Case 10
+
+Classificação: Suspeito
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [30]; Suspeito [40]; Hostil [0]
+Fatores determinantes:
+1. Código 7500 acionado e não respondido a comunicações.
+2. Alteração da proa sem coordenação.
+3. Aproximação de área densamente povoada e de infraestrutura crítica.
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Identificação visual ou interceptação
+Justificativa breve: Código 7500 e falta de comunicação indicam possível ação irregular.
+
+## Case 11
+
+Classificação: Suspeito
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [30]; Suspeito [40]; Hostil [0]
+Fatores determinantes:
+1. Aeronave sem plano de voo e sem comunicação bilateral dentro da ZIDA.
+2. Trajetória converge para pista irregular com histórico de pousos suspeitos.
+3. Aeronave reduz altitude e velocidade compativelmente com aproximação.
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação visual ou comunicação com a aeronave
+Justificativa breve: Aeronave sem identificação, aproximando-se de área suspeita, com comportamento compatível com pouso irregular.
+
+## Case 12
+
+Classificação: Regular
+Probabilidades: Regular [90]; Desconhecido [10]; A vigiar [0]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave possui plano de voo válido e mantém comunicação bilateral.
+2. Piloto confirmou falha técnica no transponder e realizou check solicitado.
+3. Rota, proa e velocidade estão compatíveis com o plano de voo.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Plano de voo válido, comunicação bilateral e falha técnica confirmada.
+
+## Case 13
+
+Classificação: Regular
+Probabilidades: Regular [80]; Desconhecido [15]; A vigiar [5]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Contato rádio estabelecido e informações fornecidas são coerentes com registros.
+2. Piloto aceita instruções e coordena regularização com órgão de controle.
+3. Trajetória não se aproxima de pontos sensíveis.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Concluir regularização do plano de voo
+Justificativa breve: Contato e informações coerentes, aceitação de instruções e ausência de aproximação a pontos sensíveis.
+
+## Case 14
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [10]; A vigiar [60]; Suspeito [10]; Hostil [0]
+Fatores determinantes:
+1. Aeronave não cumpre altitude e proa previstas no plano de voo.
+2. Ausência de comunicação bilateral apesar de tentativas.
+3. Voo dentro da ZIDA e em direção a região com pistas irregulares.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Comunicação estabelecida com a aeronave
+Justificativa breve: Desvio de rota e altitude, ausência de comunicação e aproximação de área com pistas irregulares sugerem necessidade de vigilância reforçada.
+
+## Case 15
+
+Classificação: Hostil
+Probabilidades: Regular [0]; Desconhecido [0]; A vigiar [0]; Suspeito [0]; Hostil [100]
+Fatores determinantes:
+1. Piloto recusou reiteradamente as determinações transmitidas pela aeronave de defesa aérea.
+2. Aeronave executou manobra agressiva em direção à interceptadora.
+3. Mantém trajetória para instalação militar sensível.
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Recusa a determinações e manobra agressiva indicam intenção hostil.
+
+## Case 16
+
+Classificação: Regular
+Probabilidades: Regular [100]; Desconhecido [0]; A vigiar [0]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave militar amiga, previamente coordenada e com plano de voo autorizado.
+2. Comunicação bilateral normal e transponder compatível.
+3. Alterações de proa e altitude conforme missão autorizada.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Voo militar conhecido e autorizado, com comunicação e identificação positivas.
+
+## Case 17
+
+Classificação: Suspeito
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [30]; Suspeito [40]; Hostil [0]
+Fatores determinantes:
+1. Aeronave sem plano de voo e sem contato rádio.
+2. Aproximação direta e constante de unidade militar sensível.
+3. Transponder desligado após início do acompanhamento.
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Identificação da aeronave e piloto
+Justificativa breve: Aeronave sem comunicação, direcionada a ponto sensível e ocultando identificação.
+
+## Case 18
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [10]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Desvio significativo da rota alegando meteorologia sem confirmação.
+2. Aproximação de região com pistas irregulares.
+3. Diminuição de altitude e velocidade sem explicação clara.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Verificação de formação meteorológica na região e comunicação com o piloto para esclarecer intenção.
+Justificativa breve: Desvio da rota e aproximação de área com pistas irregulares requerem vigilância reforçada.
+
+## Case 19
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [10]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Aeronave não correlacionada com plano de voo.
+2. Informações parcialmente coerentes, mas destino não corresponde à proa observada.
+3. Não há redução de altitude ou velocidade, mas inconsistência no destino.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC
+Informação adicional prioritária: Confirmar o plano de voo mais atualizado e verificar a consistência da rota informada.
+Justificativa breve: Aeronave parcialmente cooperativa, mas com inconsistências no destino e rota.
+
+## Case 20
+
+Classificação: Hostil
+Probabilidades: Regular [0]; Desconhecido [0]; A vigiar [0]; Suspeito [20]; Hostil [80]
+Fatores determinantes:
+1. Piloto ignora sinais e determinações da aeronave de defesa aérea.
+2. Aeronave altera proa em direção a ponto sensível e executa manobras evasivas.
+3. Não existe plano de voo e não houve comunicação com órgãos de controle.
+Condutas recomendadas: Encaminhar à DIVOC
+Informação adicional prioritária: Identificação da aeronave e piloto
+Justificativa breve: Aeronave hostil por ignorar determinações e direcionar-se a ponto sensível.

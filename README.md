@@ -13,6 +13,7 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Prompts/prompt_local_pt.txt` | System prompt sent to the local models, one case per call |
 | `Prompts/prompt_hosted_pt.txt` | Prompt given to the hosted models, all 20 cases in one chat |
 | `Prompts/prompt_hosted_en.txt` | English translation of the hosted prompt |
+| `Prompts/prompt_local_en.txt` | English version of the local prompt, for the English follow-up run |
 | `Prompts/prompt_two_output_pt.txt` | Follow-up prompt that asks for the class and the actions separately, with a probability for every class |
 | `Data/expert_labels.csv` | 100 expert judgments (5 experts x 20 cases), anonymized as E1 to E5 |
 | `Data/model_labels.csv` | 140 model judgments (7 models x 20 cases) |
@@ -24,6 +25,8 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Code/rerun_batch_vs_isolated.py` | Reruns the local models one case per call and with all cases in one call |
 | `Code/analysis_rerun.py` | Summarizes the reruns |
 | `Code/run_two_output.py`, `Code/analysis_two_output.py` | Run and summarize the two-output prompt on the local models |
+| `Code/run_followups.py`, `Code/analysis_followups.py` | Run the English and worked-example variants and compare all prompt conditions |
+| `Data/followup_labels.csv`, `Outputs/followups/` | Labels and raw answers from the English and worked-example runs (4 models x 2 variants x 5 runs x 20 cases) |
 | `Data/two_output_labels.csv`, `Outputs/two_output/` | Labels, probabilities, actions, and raw answers from the two-output prompt (4 models x 5 runs x 20 cases) |
 | `analysis_output.txt` | Output of `Code/analysis.py` |
 | `Figures/`, `Tables/` | Outputs of `Code/analysis.py` |
@@ -85,6 +88,20 @@ python Code/analysis_two_output.py
 ```
 
 Results are in `Outputs/two_output/analysis_two_output_output.txt`.
+
+## Further prompt variants
+
+Two more variants keep the same design (one case per call, seeds 1 to 5):
+
+- **english**: the original prompt and the cases in English, each case followed by the English answer form. Control: the original Portuguese prompt.
+- **fewshot**: the two-output prompt plus three worked examples, each another case with the panel's class and the actions chosen by at least three experts. Each set has one panel-Unknown case, one panel-Regular case, and one more severe case, and never includes the case being judged. The examples come from the same 20 cases, which favors this variant. Control: the two-output prompt.
+
+```bash
+python Code/run_followups.py --reps 5
+python Code/analysis_followups.py
+```
+
+`followup_labels.csv` has `case, model, condition, rep, label, confidence, p_R, p_U, p_W, p_S, p_H, actions`. Results for all four prompt conditions are in `Outputs/followups/analysis_followups_output.txt`.
 
 ## License
 

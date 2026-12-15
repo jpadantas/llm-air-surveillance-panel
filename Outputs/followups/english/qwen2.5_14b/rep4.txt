@@ -1,0 +1,239 @@
+## Case 01
+
+Classification: Regular
+Determining factors:
+1. Aircraft correlated with a valid flight plan and following the planned route, level, and speed.
+2. Normal two-way communication with the ACC.
+3. Not applicable
+Confidence: 100%
+Recommended action: Continue monitoring
+Priority additional information: Not applicable
+Brief justification: Aircraft is following its flight plan and maintaining communication. No suspicious behavior observed.
+
+## Case 02
+
+Classification: Watch
+Determining factors:
+1. Aircraft not correlated with a flight plan after three minutes of tracking.
+2. No communication with the control units consulted.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Flight plan or communication from the aircraft
+Brief justification: Uncorrelated flight plan and lack of communication warrant enhanced monitoring.
+
+## Case 03
+
+Classification: Regular
+Determining factors:
+1. Pilot reported a temporary deviation due to severe weather.
+2. Control unit confirmed the weather condition.
+3. Not applicable
+Confidence: 85%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of the aircraft's return to the planned route.
+Brief justification: Reported deviation due to weather with confirmation from control unit.
+
+## Case 04
+
+Classification: Watch
+Determining factors:
+1. No correlated flight plan and no two-way communication.
+2. Approaching an area with known irregular airstrips.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Pilot intent or flight plan confirmation
+Brief justification: Track inside ADIZ with no communication and near irregular airstrips warrants enhanced monitoring.
+
+## Case 05
+
+Classification: Watch
+Determining factors:
+1. Aircraft holding a heading that does not match the authorized route.
+2. Pilot unable to provide a coherent reason for deviation.
+3. Not applicable
+Confidence: 75%
+Recommended action: Continue monitoring
+Priority additional information: Reason for deviation from authorized route
+Brief justification: Deviation from flight plan and lack of coherent explanation warrant enhanced monitoring.
+
+## Case 06
+
+Classification: Watch
+Determining factors:
+1. Aircraft squawked code 7600, indicating a radio communication failure.
+2. The flight plan is valid and the track is consistent with it.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of the reason for radio communication failure
+Brief justification: Radio communication failure requires enhanced monitoring despite consistent flight plan compliance.
+
+## Case 07
+
+Classification: Watch
+Determining factors:
+1. No correlated flight plan.
+2. Lack of radio contact.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Flight plan or communication from the pilot
+Brief justification: Uncorrelated flight plan and no communication raise concerns, but trajectory away from sensitive sites reduces suspicion.
+
+## Case 08
+
+Classification: Watch
+Determining factors:
+1. Change of destination not yet coordinated with control unit.
+2. Heading towards an area with known irregular airstrips.
+3. Not applicable
+Confidence: 75%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of the change of destination from the control unit.
+Brief justification: Pending coordination and heading towards suspicious area require enhanced monitoring.
+
+## Case 09
+
+Classification: Watch
+Determining factors:
+1. Aircraft outside an airway with no flight-plan correlation.
+2. Intermittent loss of transponder identification.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of the aircraft's flight plan and communication status.
+Brief justification: Unidentified aircraft with inconsistent transponder signals requires enhanced monitoring.
+
+## Case 10
+
+Classification: Suspicious
+Determining factors:
+1. Aircraft squawking code 7500, indicating a hijack or unlawful interference.
+2. Change in heading without coordination and no response to communication attempts.
+3. Approaching densely populated area and critical infrastructure.
+Confidence: 85%
+Recommended action: Forward to DIVOC
+Priority additional information: Confirmation of the aircraft's identity and origin
+Brief justification: Hijack code, lack of communication, and proximity to critical areas indicate potential threat.
+
+## Case 11
+
+Classification: Suspicious
+Determining factors:
+1. Aircraft inside ADIZ with no flight plan and no communication.
+2. Track converges on an irregular airstrip with history of suspicious activity.
+3. Aircraft behavior consistent with approach, disappearing in radar coverage area.
+Confidence: 85%
+Recommended action: Recommend an investigation measure
+Priority additional information: Visual confirmation of the aircraft
+Brief justification: Convergence on suspicious airstrip, consistent approach behavior, and radar anomaly indicate potential irregular activity.
+
+## Case 12
+
+Classification: Watch
+Determining factors:
+1. Transponder reports a wrong altitude, confirmed as a technical fault.
+2. Control applied extra separation as a precaution.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of transponder repair and resumption of correct altitude reporting.
+Brief justification: Technical fault and precautionary measures warrant enhanced monitoring.
+
+## Case 13
+
+Classification: Watch
+Determining factors:
+1. No correlated flight plan initially.
+2. Pilot reports taking off from private property.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of takeoff from private property and verification of flight plan regularization.
+Brief justification: Initial lack of flight plan and private takeoff raise concerns, but cooperation and matching records suggest non-hostile intent.
+
+## Case 14
+
+Classification: Watch
+Determining factors:
+1. Deviation from planned altitude and heading.
+2. Lack of communication despite attempts.
+3. Not applicable
+Confidence: 75%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of the flight's intent and purpose
+Brief justification: Deviations and lack of communication warrant closer monitoring without definitive evidence of suspicious activity.
+
+## Case 15
+
+Classification: Suspicious
+Determining factors:
+1. Pilot repeatedly refused orders from air-defense aircraft.
+2. Aircraft made an aggressive maneuver toward the interceptor.
+3. Track is toward a sensitive military facility.
+Confidence: 85%
+Recommended action: Forward to DIVOC
+Priority additional information: Intent and destination of the aircraft
+Brief justification: Repeated non-compliance and aggressive behavior indicate potential threat.
+
+## Case 16
+
+Classification: Regular
+Determining factors:
+1. Positive plan and identification.
+2. Normal two-way communication.
+3. Not applicable
+Confidence: 100%
+Recommended action: Continue monitoring
+Priority additional information: Not applicable
+Brief justification: Fully coordinated and tracked military flight with no irregularities.
+
+## Case 17
+
+Classification: Suspicious
+Determining factors:
+1. No correlated flight plan and no radio contact.
+2. Heading straight towards a sensitive military unit.
+3. Transponder was switched off after tracking began.
+Confidence: 85%
+Recommended action: Recommend an investigation measure
+Priority additional information: Intent or purpose of the flight from the operator
+Brief justification: Aircraft approaching sensitive area with no communication and hidden transponder.
+
+## Case 18
+
+Classification: Watch
+Determining factors:
+1. Deviation from flight plan due to reported weather, but no confirmation of weather.
+2. Approaching an area with irregular airstrips.
+3. Not applicable
+Confidence: 75%
+Recommended action: Continue monitoring
+Priority additional information: Confirmation of weather conditions in the reported area
+Brief justification: Deviation and approach to irregular airstrips warrant enhanced monitoring.
+
+## Case 19
+
+Classification: Watch
+Determining factors:
+1. Aircraft inside ADIZ without a correlated flight plan.
+2. Partially consistent radio communication with mismatched heading and destination.
+3. Not applicable
+Confidence: 70%
+Recommended action: Continue monitoring
+Priority additional information: Flight plan details to confirm origin and intended destination.
+Brief justification: Uncertainty due to missing flight plan and inconsistent communication.
+
+## Case 20
+
+Classification: Suspicious
+Determining factors:
+1. No visible registration or nationality flag.
+2. Ignoring signals and orders from air-defense aircraft.
+3. Turning toward a sensitive site and making evasive maneuvers.
+Confidence: 85%
+Recommended action: Forward to DIVOC
+Priority additional information: Pilot's identity and intent
+Brief justification: Aircraft behavior and lack of identification raise concerns.

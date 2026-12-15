@@ -1,0 +1,31 @@
+reps [1, 2, 3, 4, 5]; panel Unknown cases [2, 4, 7, 9, 11, 17]
+
+condition   model           acc   up share U kept strong@U  Brier   ECE missing
+original    Mistral 7B     0.45  1.00/55     0.17      nan    nan   nan       0
+original    Llama 3.1 8B   0.42  0.96/57     0.07      nan    nan   nan       1
+original    Gemma2 9B      0.45  0.91/55     0.00      nan    nan   nan       0
+original    Qwen2.5 14B    0.32  0.88/68     0.00      nan    nan   nan       0
+original    pooled         0.41  0.94/235    0.06      nan    nan   nan       1
+
+english     Mistral 7B     0.40  0.92/60     0.03     0.33    nan   nan       0
+english     Llama 3.1 8B   0.45  0.91/55     0.10     0.27    nan   nan       0
+english     Gemma2 9B      0.43  1.00/57     0.00     0.33    nan   nan       0
+english     Qwen2.5 14B    0.25  0.87/75     0.00     0.33    nan   nan       0
+english     pooled         0.38  0.92/247    0.03     0.32    nan   nan       0
+            change vs original: -0.028 (95% CI -0.078 to +0.020)
+
+two-output  Mistral 7B     0.40  0.92/60     0.17     0.80  0.883  0.44       0
+two-output  Llama 3.1 8B   0.44  0.91/54     0.23     0.27  0.798  0.34       2
+two-output  Gemma2 9B      0.47  0.83/53     0.20     0.83  0.703  0.33       0
+two-output  Qwen2.5 14B    0.32  0.87/68     0.03     0.97  0.675  0.32       0
+two-output  pooled         0.41  0.88/235    0.16     0.72  0.764  0.34       2
+            change vs original: -0.003 (95% CI -0.070 to +0.062)
+
+few-shot    Mistral 7B     0.65  0.46/35     0.87     0.90  0.647  0.29       0
+few-shot    Llama 3.1 8B   0.57  0.88/41     0.63     0.40  0.653  0.22       2
+few-shot    Gemma2 9B      0.36  0.77/64     0.43     0.80  0.891  0.41       0
+few-shot    Qwen2.5 14B    0.47  0.89/53     0.33     0.93  0.567  0.24       0
+few-shot    pooled         0.51  0.77/193    0.57     0.76  0.690  0.28       2
+            change vs original: +0.103 (95% CI -0.067 to +0.275)
+
+few-shot vs two-output: +0.105 (95% CI -0.037 to +0.242)
