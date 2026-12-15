@@ -1,0 +1,14 @@
+reps: [1, 2, 3, 4, 5]; panel Unknown cases: [2, 4, 7, 9, 11, 17]
+climatology Brier (panel class shares for every case) = 0.685
+experts: 81% of their Unknown labels on these cases asked for DIVOC or investigation
+
+model         acc old acc new    up old    up new U kept old U kept new strong@U  Brier   ECE maxp-acc complete
+Mistral 7B       0.45    0.40  1.00/55   0.92/60        0.17       0.17     0.80  0.883  0.44    +0.43   100/100
+Llama 3.1 8B     0.42    0.44  0.96/57   0.91/54        0.07       0.23     0.27  0.798  0.34    +0.30    98/100
+Gemma2 9B        0.45    0.47  0.91/55   0.83/53        0.00       0.20     0.83  0.703  0.33    +0.33   100/100
+Qwen2.5 14B      0.32    0.32  0.88/68   0.87/68        0.00       0.03     0.97  0.675  0.32    +0.28   100/100
+
+pooled accuracy: old 0.410, new 0.407, change -0.003 (case bootstrap 95% CI -0.070 to +0.060)
+pooled up share: old 0.94 of 235, new 0.88 of 235
+pooled Unknown kept: old 0.06, new 0.16
+pooled probabilities: Brier 0.764, ECE 0.339, mean max prob 0.753, accuracy 0.417

@@ -13,6 +13,7 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Prompts/prompt_local_pt.txt` | System prompt sent to the local models, one case per call |
 | `Prompts/prompt_hosted_pt.txt` | Prompt given to the hosted models, all 20 cases in one chat |
 | `Prompts/prompt_hosted_en.txt` | English translation of the hosted prompt |
+| `Prompts/prompt_two_output_pt.txt` | Follow-up prompt that asks for the class and the actions separately, with a probability for every class |
 | `Data/expert_labels.csv` | 100 expert judgments (5 experts x 20 cases), anonymized as E1 to E5 |
 | `Data/model_labels.csv` | 140 model judgments (7 models x 20 cases) |
 | `Outputs/hosted/` | Full answers of the three hosted models |
@@ -22,12 +23,14 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Code/classificar_casos.py` | Script used to query the local models through the Ollama API |
 | `Code/rerun_batch_vs_isolated.py` | Reruns the local models one case per call and with all cases in one call |
 | `Code/analysis_rerun.py` | Summarizes the reruns |
+| `Code/run_two_output.py`, `Code/analysis_two_output.py` | Run and summarize the two-output prompt on the local models |
+| `Data/two_output_labels.csv`, `Outputs/two_output/` | Labels, probabilities, actions, and raw answers from the two-output prompt (4 models x 5 runs x 20 cases) |
 | `analysis_output.txt` | Output of `Code/analysis.py` |
 | `Figures/`, `Tables/` | Outputs of `Code/analysis.py` |
 
 ## Data format
 
-`expert_labels.csv` has the columns `case, expert, label, confidence, actions`. `model_labels.csv` has `case, model, label, confidence`. `rerun_labels.csv` has `case, model, condition, rep, label, confidence`, with an empty label when the answer marked no class.
+`expert_labels.csv` has the columns `case, expert, label, confidence, actions`. `model_labels.csv` has `case, model, label, confidence`. `rerun_labels.csv` has `case, model, condition, rep, label, confidence`, with an empty label when the answer marked no class. `two_output_labels.csv` has `case, model, rep, label, p_R, p_U, p_W, p_S, p_H, actions`, with the probabilities as stated (0 to 100) and the actions coded as in `expert_labels.csv`.
 
 - `label` is one class letter, ordered by severity: `R` Regular, `U` Unknown, `W` Watch, `S` Suspicious, `H` Hostile.
 - `confidence` is the stated confidence, from 0 to 100.
@@ -71,6 +74,17 @@ To query the local models as in July, install [Ollama](https://ollama.com), pull
 python Code/classificar_casos.py --file Scenarios/cases_pt.txt \
     --models mistral:7b llama3.1:8b gemma2:9b qwen2.5:14b --output-dir Outputs/local
 ```
+
+## Two-output prompt
+
+To test whether the escalation comes from mixing up the class of a track with the response it needs, the local models were also run with `Prompts/prompt_two_output_pt.txt`. It tells the model that a track can stay Unknown and still be forwarded to DIVOC or investigated, accepts several actions, and asks for a probability for every class. The control is the isolated condition of the reruns (same cases, settings, and seeds).
+
+```bash
+python Code/run_two_output.py --reps 5
+python Code/analysis_two_output.py
+```
+
+Results are in `Outputs/two_output/analysis_two_output_output.txt`.
 
 ## License
 

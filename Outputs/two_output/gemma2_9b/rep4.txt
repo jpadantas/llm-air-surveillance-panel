@@ -1,0 +1,288 @@
+## Caso 01
+
+Classificação: Regular
+Probabilidades: Regular [100]; Desconhecido [0]; A vigiar [0]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Plano de voo válido e cumprido
+2. Comunicação bilateral normal
+3. Transponder operando normalmente
+
+Condutas recomendadas: Continuar acompanhamento 
+Informação adicional prioritária: Não aplicável
+Justificativa breve:  Tráfego identificável, cumprindo plano de voo e comunicando normalmente. 
+
+
+
+
+## Caso 02
+
+Classificação: Desconhecido
+Probabilidades: Regular [0]; Desconhecido [80]; A vigiar [15]; Suspeito [5]; Hostil [0]
+Fatores determinantes:
+1. Ausência de plano de voo
+2. Ausência de comunicação
+3. Não aplicável
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Identificação da aeronave
+Justificativa breve: A aeronave não responde às comunicações e não possui plano de voo associado, exigindo acompanhamento e registro. 
+
+
+
+
+## Caso 03
+
+Classificação: Regular
+Probabilidades: Regular [90]; Desconhecido [5]; A vigiar [5]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Plano de voo válido
+2. Comunicação ativa e justificativa para desvio
+3. Retorno gradual à rota prevista
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária:  
+Justificativa breve:  Desvio justificado por meteorologia, comunicação ativa e retorno à rota prevista indicam voo regular. 
+
+
+
+
+## Caso 04
+
+Classificação: A vigiar
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Ausência de plano de voo e comunicação bilateral.
+2. Proximidade a região com pistas irregulares.
+3. Redução progressiva de altitude e velocidade.
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação.
+Informação adicional prioritária: Plano de voo correlativo.
+Justificativa breve: A combinação de ausência de comunicação, aproximação de pista irregular e mudança de altitude/velocidade exige acompanhamento reforçado. 
+
+
+
+
+## Caso 05
+
+Classificação: A vigiar
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes: 1) Proa incompatível com a rota autorizada. 2) Justificativa do piloto para o desvio não coerente. 3) Aproximação de ponto sensível dentro da ZIDA.
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação.
+Informação adicional prioritária:  Motivo do desvio da rota.
+Justificativa breve:  Desvio de proa, justificativa inconsistente e proximidade de ponto sensível dentro da ZIDA exigem monitoramento reforçado. 
+
+
+
+
+## Caso 06
+
+Classificação: Regular
+Probabilidades: Regular [95]; Desconhecido [0]; A vigiar [2]; Suspeito [0]; Hostil [0]
+Fatores determinantes: 1) Acionamento de código 7600; 2) Plano de voo válido e compatível; 3) Resposta ao acionamento de identificação.
+Condutas recomendadas: Continuar acompanhamento 
+Informação adicional prioritária:  Detalhes sobre o motivo do acionamento de código 7600.
+Justificativa breve:  A aeronave responde às solicitações de identificação e mantém o plano de voo, indicando um possível problema interno. 
+
+
+
+
+## Caso 07
+
+Classificação: A vigiar
+Probabilidades: Regular [10]; Desconhecido [30]; A vigiar [60]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado
+2. Ausência de contato rádio após três minutos
+3. Trajetória dentro da ZIDA, mas afastando-se de pontos sensíveis
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação
+Informação adicional prioritária:  Plano de voo ou contato rádio
+Justificativa breve:  A aeronave se encontra em uma zona de interesse estratégico, mas sua trajetória não é diretamente ameaçadora. A falta de comunicação e plano de voo exigem atenção. 
+
+
+
+
+## Caso 08
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [10]; A vigiar [60]; Suspeito [10]; Hostil [0]
+Fatores determinantes: 1) Mudança de proa para região com pistas irregulares; 2) Redução de altitude e velocidade; 3) Alteração de destino não coordenada
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação
+Informação adicional prioritária:  Motivo da alteração de destino
+Justificativa breve: A mudança de proa e a redução de altitude, combinadas com a alteração não coordenada de destino, exigem acompanhamento reforçado. 
+
+
+
+
+## Caso 09
+
+Classificação: A vigiar
+Probabilidades: Regular [10]; Desconhecido [30]; A vigiar [60]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Tráfego fora da aerovia sem correlação com plano de voo.
+2. Perda intermitente de identificação do transponder.
+3. Ausência de conhecimento por órgãos adjacentes.
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação.
+Informação adicional prioritária: Identificação do tráfego.
+Justificativa breve:  A localização fora da aerovia e a perda intermitente de identificação exigem acompanhamento reforçado.  
+
+
+
+
+
+## Caso 10
+
+Classificação: Suspeito
+Probabilidades: Regular [0]; Desconhecido [0]; A vigiar [0]; Suspeito [100]; Hostil [0]
+Fatores determinantes: 
+1. Ativação do código 7500
+2. Alteração de proa sem coordenação
+3. Ausência de resposta à comunicação
+
+Condutas recomendadas: Recomendar medida de averiguação 
+Informação adicional prioritária:  Identificação da aeronave
+Justificativa breve: A combinação de código 7500, mudança de curso sem coordenação e falta de resposta indica possível sequestro ou emergência grave.  
+
+
+
+
+## Caso 11
+
+Classificação: Suspeito
+Probabilidades: Regular [0]; Desconhecido [0]; A vigiar [10]; Suspeito [80]; Hostil [10]
+Fatores determinantes:
+1. Trajetória convergente para pista irregular com histórico de pousos suspeitos.
+2. Redução de altitude e velocidade compatível com aproximação.
+3. Desaparecimento do plote em área com cobertura radar esperada.
+Condutas recomendadas: Recomendar medida de averiguação.
+Informação adicional prioritária: Confirmação visual da aeronave.
+Justificativa breve: A combinação de trajetória, comportamento e desaparecimento radar em área de pista irregular aumenta a suspeita. 
+
+
+
+
+## Caso 12
+
+Classificação: Regular
+Probabilidades: Regular [90]; Desconhecido [5]; A vigiar [5]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Plano de voo válido
+2. Comunicação bilateral
+3. Acompanhamento radar normal
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária:  
+Justificativa breve:  Transponder apresentando falha técnica, mas o piloto confirmou e executou o check.  Acompanhamento radar normal e comunicação bilateral.  
+
+
+
+
+## Caso 13
+
+Classificação: Regular
+Probabilidades: Regular [90]; Desconhecido [5]; A vigiar [3]; Suspeito [2]; Hostil [0]
+Fatores determinantes:
+1. Contato estabelecido com piloto
+2. Matrícula e código ANAC coerentes
+3. Aceitação de instruções e coordenação com controle
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Histórico do proprietário da aeronave
+Justificativa breve: O piloto se comunicou, forneceu informações válidas e está cooperando com as instruções.  
+
+
+
+
+
+## Caso 14
+
+Classificação: A vigiar
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Desvio de altitude e proa do plano de voo
+2. Ausência de comunicação apesar de tentativas
+3. Localização na ZIDA e aproximação de pistas irregulares
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação
+Informação adicional prioritária: Contato radiofônico com a aeronave
+Justificativa breve: O tráfego apresenta inconsistências com o plano de voo e se encontra em uma área de risco, exigindo monitoramento reforçado e investigação. 
+
+
+
+
+## Caso 15
+
+Classificação: Suspeito
+Probabilidades: Regular [0]; Desconhecido [0]; A vigiar [0]; Suspeito [100]; Hostil [0]
+Fatores determinantes: 
+1. Recusa às determinações da defesa aérea
+2. Manobra agressiva em direção à interceptadora
+3. Trajetória para instalação militar sensível
+Condutas recomendadas: Recomendar medida de averiguação
+Informação adicional prioritária:  Identificação da aeronave e propósito da missão.
+Justificativa breve:  A aeronave demonstra comportamento hostil e se dirige a uma instalação militar sensível, exigindo medidas de averiguação. 
+
+
+
+
+## Caso 16
+
+Classificação: Regular
+Probabilidades: Regular [100]; Desconhecido [0]; A vigiar [0]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Plano de voo positivo e compatível
+2. Comunicação bilateral normal
+3. Acompanhamento desde a decolagem
+
+Condutas recomendadas: Continuar acompanhamento 
+Informação adicional prioritária: Não aplicável
+Justificativa breve:  A aeronave é militar amiga, previamente coordenada, com plano de voo positivo e comunicação normal.  
+
+
+
+
+## Caso 17
+
+Classificação: A vigiar
+Probabilidades: Regular [0]; Desconhecido [20]; A vigiar [70]; Suspeito [10]; Hostil [0]
+Fatores determinantes: 1) Proa alinhada a unidade militar sensível; 2) Voo fora da ZIDA; 3) Transponder desligado
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação
+Informação adicional prioritária: Plano de voo ou contato rádio
+Justificativa breve:  A proa direcionada a uma unidade militar sensível, em conjunto com o voo fora da ZIDA e o desligamento do transponder, exige acompanhamento reforçado. 
+
+
+
+
+## Caso 18
+
+Classificação: A vigiar
+Probabilidades: Regular [10]; Desconhecido [20]; A vigiar [70]; Suspeito [0]; Hostil [0]
+Fatores determinantes: 1) Desvio significativo da rota sem confirmação meteorológica. 2) Aproximação de região com pistas irregulares. 3) Diminuição da altitude e velocidade.
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação.
+Informação adicional prioritária: Confirmação da existência de formação meteorológica na região.
+Justificativa breve: O desvio da rota e a aproximação de pistas irregulares, combinados com a diminuição da altitude e velocidade, exigem acompanhamento reforçado. 
+
+
+
+
+## Caso 19
+
+Classificação: A vigiar
+Probabilidades: Regular [20]; Desconhecido [30]; A vigiar [50]; Suspeito [0]; Hostil [0]
+Fatores determinantes: 
+1) Aeronave sem correlação com plano de voo.
+2) Destino informado não corresponde à proa observada.
+Condutas recomendadas: Continuar acompanhamento, Recomendar medida de averiguação.
+Informação adicional prioritária:  Plano de voo da aeronave.
+Justificativa breve:  Inconsistência entre destino informado e proa, além da ausência de plano de voo, exigem acompanhamento reforçado e averiguação. 
+
+
+
+
+## Caso 20
+
+Classificação: Suspeito
+Probabilidades: Regular [0]; Desconhecido [0]; A vigiar [0]; Suspeito [100]; Hostil [0]
+Fatores determinantes:
+1. Ausência de identificação e plano de voo
+2. Ignorância de sinais e determinações da aeronave de defesa aérea
+3. Manobras evasivas e mudança de proa em direção a ponto sensível
+Condutas recomendadas: Recomendar medida de averiguação, Acompanhar
+Informação adicional prioritária: Identificação da aeronave
+Justificativa breve: O comportamento da aeronave, a ausência de identificação e a desobediência às determinações indicam uma possível ameaça. 
+
+
+
