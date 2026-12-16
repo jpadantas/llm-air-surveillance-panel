@@ -26,6 +26,7 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Code/analysis_rerun.py` | Summarizes the reruns |
 | `Code/run_two_output.py`, `Code/analysis_two_output.py` | Run and summarize the two-output prompt on the local models |
 | `Code/run_followups.py`, `Code/analysis_followups.py` | Run the English and worked-example variants and compare all prompt conditions |
+| `Code/run_hosted_api.py`, `Code/run_hosted_api.ipynb`, `Code/analysis_hosted_api.py` | Run the hosted models through their APIs in the same design (Colab notebook included) and summarize them |
 | `Data/followup_labels.csv`, `Outputs/followups/` | Labels and raw answers from the English and worked-example runs (4 models x 2 variants x 5 runs x 20 cases) |
 | `Data/two_output_labels.csv`, `Outputs/two_output/` | Labels, probabilities, actions, and raw answers from the two-output prompt (4 models x 5 runs x 20 cases) |
 | `analysis_output.txt` | Output of `Code/analysis.py` |
@@ -102,6 +103,20 @@ python Code/analysis_followups.py
 ```
 
 `followup_labels.csv` has `case, model, condition, rep, label, confidence, p_R, p_U, p_W, p_S, p_H, actions`. Results for all four prompt conditions are in `Outputs/followups/analysis_followups_output.txt`.
+
+## Hosted models through their APIs
+
+`Code/run_hosted_api.py` repeats the hosted runs through the providers' APIs, five times per condition, with the same system prompts and messages as the local runs: `isolated`, `batch`, `two_output`, and `fewshot`. The `fewshot` condition gives each case and repetition the same three worked examples as the local runs (`fewshot_system()` in `Code/run_followups.py`). Sampling stays at each provider's defaults, as in the July web chats, and the APIs take no seed. Gemini 2.5 Flash is no longer served, so Gemini 3.5 Flash replaces it. Answers that are already saved are never requested again. Keys are read from the environment variables `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and `GEMINI_API_KEY`.
+
+The easiest way to run it is the notebook `Code/run_hosted_api.ipynb` in Google Colab, with the keys stored as Colab secrets. From a terminal:
+
+```bash
+python Code/run_hosted_api.py --step plan     # free: lists the calls to make
+python Code/run_hosted_api.py --step test     # one short call per model
+python Code/run_hosted_api.py --step pilot    # one call per model and condition
+python Code/run_hosted_api.py --step run      # all missing calls
+python Code/analysis_hosted_api.py            # writes Data/hosted_api_labels.csv and the summary
+```
 
 ## License
 
