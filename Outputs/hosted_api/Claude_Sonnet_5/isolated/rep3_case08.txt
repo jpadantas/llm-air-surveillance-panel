@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Alteração de destino informada pelo piloto ainda não coordenada com o órgão de controle
+2. Nova proa direcionada a região com pistas irregulares conhecidas
+3. Redução simultânea de altitude e velocidade, compatível com aproximação para pouso não confirmada
+
+Confiança: 62%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação ou justificativa formal da alteração de destino junto ao órgão de controle
+Justificativa breve: Identificação e comunicação reduzem incerteza, mas a combinação entre mudança não coordenada, proa para área sensível e perfil de descida exige acompanhamento reforçado antes de reclassificar.

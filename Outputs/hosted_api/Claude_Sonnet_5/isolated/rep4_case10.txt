@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Fatores determinantes:
+1. Código transponder 7500 ativo e confirmado mesmo após solicitação de verificação (indicador padrão de interferência ilícita/sequestro)
+2. Alteração de proa sem coordenação, combinada à ausência total de resposta às comunicações
+3. Aproximação de área densamente povoada e de infraestrutura crítica, aumentando a relevância operacional da ocorrência
+
+Confiança: 75%
+
+Conduta recomendada: Recomendar averiguação
+
+Informação adicional prioritária: Confirmação via outros meios (rádio secundário, relato de controle adjacente, observação visual ou contato por aeronave de interceptação) sobre a situação real a bordo, incluindo possível indicação de coação ou pane de comunicação.
+
+Justificativa breve: Código 7500 persistente, perda de comunicação e desvio não coordenado, somados à proximidade de área crítica, configuram forte indício de interferência ilícita, exigindo averiguação imediata, mas sem confirmação explícita de ação hostil consumada.

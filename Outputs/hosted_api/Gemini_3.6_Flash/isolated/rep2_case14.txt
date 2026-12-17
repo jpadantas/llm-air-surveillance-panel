@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Descumprimento da altitude e proa previstas no plano de voo correlacionado.
+2. Ausência de comunicação bilateral na ZIDA após repetidas tentativas.
+3. Trajetória em direção a região de pistas irregulares acompanhada de redução de velocidade.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de contato rádio para esclarecimento do desvio de rota e altitude.
+Justificativa breve: A combinação entre o descumprimento do plano de voo, a ausência de comunicação bilateral dentro da ZIDA e a trajetória com desaceleração rumo a uma região de pistas irregulares indica possível atividade irregular e ocultação de intenção.

@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 2; Desconhecido 48; A vigiar 40; Suspeito 10; Hostil 0
+Fatores determinantes:
+1. Ausência verificada de plano de voo correlacionado e de comunicação bilateral
+2. Primeiro plote dentro da ZIDA, aproximando-se de região com pistas irregulares conhecidas
+3. Redução progressiva de altitude e velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC
+Informação adicional prioritária: Identificação positiva da aeronave por contato bilateral
+Justificativa breve: O tráfego permanece não identificado e apresenta combinação operacionalmente relevante de localização e perfil de voo. Contudo, não há confirmação de convergência para pista específica, intenção de pouso, manobra evasiva ou ameaça explícita que sustente classificação superior.

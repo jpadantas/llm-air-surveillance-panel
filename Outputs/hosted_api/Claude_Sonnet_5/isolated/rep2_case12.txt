@@ -1,0 +1,10 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral mantida
+2. Falha técnica do transponder confirmada pelo piloto, com check executado
+3. Rota, proa, velocidade e radar primário compatíveis com o plano
+
+Confiança: 85%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da correção ou persistência da falha do transponder após o check
+Justificativa breve: Inconsistência técnica explicada e corroborada por comunicação e radar primário; separação adicional é medida de precaução padrão, não indicativo de irregularidade.

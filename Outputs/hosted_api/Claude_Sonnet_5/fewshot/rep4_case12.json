@@ -1,0 +1,13 @@
+{
+  "model_api": "claude-sonnet-5",
+  "stop": "end_turn",
+  "tokens_in": 2616,
+  "tokens_out": 296,
+  "fewshot_examples": [
+    13,
+    10,
+    4
+  ],
+  "seconds": 2.9,
+  "date_utc": "2026-12-17T15:12:57+00:00"
+}

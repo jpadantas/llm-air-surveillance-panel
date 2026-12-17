@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 5; Desconhecido 5; A vigiar 70; Suspeito 20; Hostil 0
+Fatores determinantes:
+1. Manutenção de proa incompatível com a rota autorizada sem justificativa coerente pelo piloto.
+2. Trajetória dentro da ZIDA com aproximação de ponto sensível.
+3. Plano de voo correlacionado e transponder operando normalmente.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Motivo real ou esclarecimento coordenado sobre o desvio de rota da aeronave.
+Justificativa breve: A aeronave está identificada por plano de voo, contudo apresenta desvio não esclarecido de rota em direção a ponto sensível na ZIDA. A resposta incoerente do piloto mantém a dúvida sobre a intenção do voo, justificando a vigilância reforçada e o encaminhamento para averiguação.

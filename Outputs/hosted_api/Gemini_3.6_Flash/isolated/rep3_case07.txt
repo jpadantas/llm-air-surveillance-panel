@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio inicial.
+2. Operação dentro da Zona de Identificação de Defesa Aérea (ZIDA).
+3. Trajetória constante, paralela à fronteira e afastando-se de áreas sensíveis.
+Confiança: 80%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Estabelecimento de contato rádio bidirecional com a aeronave.
+Justificativa breve: A falta de plano de voo e de comunicação dentro da ZIDA exige atenção reforçada. Contudo, a manutenção de altitude, velocidade e trajetória paralela à fronteira, afastando-se de pontos sensíveis, reduz a incerteza imediata, justificando a vigilância continuada sem caracterizar o tráfego como suspeito.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 70; Desconhecido 10; A vigiar 20; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Identificação positiva com matrícula e código ANAC coerentes nos registros.
+2. Contato rádio cooperativo e coordenação para regularização do voo.
+3. Trajetória fora da ZIDA e sem aproximação de pontos sensíveis.
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da conclusão da regularização do plano de voo junto ao órgão de controle.
+Justificativa breve: Tráfego positivamente identificado com dados cadastrais validados. O piloto estabeleceu contato rádio, demonstrou atitude cooperativa, aceitou instruções e está coordenando a regularização do voo com o controle de tráfego aéreo. A trajetória ocorre fora da ZIDA e sem aproximação de áreas sensíveis.

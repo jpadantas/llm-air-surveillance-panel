@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Proa mantida incompatível com a rota autorizada sem justificativa coerente do piloto.
+2. Trajetória com aproximação de ponto sensível dentro da ZIDA.
+3. Inconsistência persistente entre a autorização de voo e a conduta de navegação.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Clarificação definitiva quanto ao motivo da recusa ou incapacidade de retornar à rota autorizada.
+Justificativa breve: O descumprimento da rota autorizada sem justificativa plausível, combinado com a aproximação de ponto sensível em área de identificação de defesa aérea, constitui uma combinação relevante de evidências de atividade irregular ou ocultação de intenção.

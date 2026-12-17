@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 30; Desconhecido 0; A vigiar 70; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral estabelecida.
+2. Inconsistência na altitude transmitida pelo transponder decorrente de falha técnica confirmada.
+3. Compatibilidade da trajetória e parâmetros de voo com o plano sob controle de radar primário.
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da altitude real de voo prestada pelo piloto ou por verificação altimétrica.
+Justificativa breve: Embora o tráfego esteja identificado, com plano válido e comunicação normal, a falha técnica na transmissão de altitude pelo transponder gera uma inconsistência que exige acompanhamento reforçado e manutenção de separação adicional por precaução.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido, correlacionado e cumprido
+2. Comunicação bilateral normal com o ACC
+3. Trajetória e transponder sem anormalidades
+Confiança: 99%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Manutenção da correlação e do cumprimento do plano de voo
+Justificativa breve: Tráfego positivamente identificado, coerente com o plano de voo e operando normalmente em aerovia, fora da ZIDA, sem irregularidades de comunicação, trajetória ou transponder.

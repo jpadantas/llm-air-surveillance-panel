@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 60; A vigiar 30; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento pelos órgãos adjacentes
+2. Proa e velocidade estáveis, fora da ZIDA e sem pontos sensíveis próximos
+3. Perda intermitente de identificação possivelmente associada a falha técnica
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Identificação positiva da aeronave por contato rádio
+Justificativa breve: O tráfego não está positivamente identificado, mas apresenta trajetória estável e nenhuma aproximação relevante. A falha intermitente do transponder pode ser técnica, sem evidência suficiente de ocultação intencional ou atividade irregular.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral mantida
+2. Rota, proa e velocidade compatíveis com o plano
+3. Falha técnica confirmada, com check executado e acompanhamento por radar primário
+Confiança: 95%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da normalização da transmissão de altitude pelo transponder
+Justificativa breve: O tráfego está identificado e coerente com o plano. A altitude incorreta decorre de falha técnica declarada e verificada operacionalmente, permanecendo mitigada pelo radar primário e pela separação adicional.

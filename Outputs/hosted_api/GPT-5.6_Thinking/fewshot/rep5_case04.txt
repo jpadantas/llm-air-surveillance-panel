@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 1; Desconhecido 14; A vigiar 55; Suspeito 30; Hostil 0
+Fatores determinantes:
+1. Ausência verificada de correlação com plano de voo e de comunicação bilateral
+2. Primeiro plote dentro da ZIDA, aproximando-se de região com pistas irregulares
+3. Redução progressiva de altitude e velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória para verificar alinhamento e aproximação efetiva de uma pista irregular
+Justificativa breve: A combinação de não correlação, ausência de comunicação, localização na ZIDA e perfil descendente próximo a pistas irregulares exige vigilância reforçada. Ainda não há evidência suficiente de intenção de pouso irregular, atividade ilícita ou ameaça explícita.

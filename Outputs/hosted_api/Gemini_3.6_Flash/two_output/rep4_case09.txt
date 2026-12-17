@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 5; Desconhecido 30; A vigiar 55; Suspeito 10; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento por órgãos adjacentes
+2. Perda intermitente de identificação do transponder
+3. Trajetória estável (proa e velocidade) fora da ZIDA e distante de pontos sensíveis
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Estabelecimento de comunicação via rádio com o tráfego
+Justificativa breve: A ausência de plano de voo e a intermitência no transponder representam inconsistências que demandam monitoramento reforçado. Contudo, a estabilidade de voo, a localização fora da ZIDA e a ausência de alvos sensíveis próximos desautorizam, neste momento, a elevação para a classe Suspeito.

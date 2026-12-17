@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 0; Desconhecido 25; A vigiar 60; Suspeito 15; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio após três minutos.
+2. Localização da operação no interior da ZIDA.
+3. Trajetória constante afastando-se de pontos sensíveis e sem proa para pistas irregulares.
+Condutas recomendadas: Continuar acompanhamento | Encaminhar à DIVOC
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave
+Justificativa breve: A ausência de plano de voo e contato rádio na ZIDA exige monitoramento reforçado. Contudo, o comportamento previsível, com altitude e velocidade constantes e afastamento de áreas sensíveis, afasta indicativos diretos de suspeição no momento.

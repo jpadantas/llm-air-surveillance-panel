@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 55; A vigiar 25; Suspeito 8; Hostil 2
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio (apenas 3 minutos decorridos)
+2. Trajetória paralela à fronteira, afastando-se de pontos sensíveis, sem pistas irregulares na direção atual
+3. Altitude e velocidade constantes, sem comportamento evasivo ou anômalo
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Estabelecimento de contato rádio ou identificação do plano de voo correlacionado
+Justificativa breve: Falta de identificação positiva gera incerteza, mas trajetória estável e afastada de pontos sensíveis não indica irregularidade imediata; aguarda-se decurso de tempo e tentativa de contato.

@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 0; Desconhecido 35; A vigiar 55; Suspeito 10; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio por três minutos.
+2. Localização do voo dentro da ZIDA.
+3. Trajetória paralela à fronteira, afastando-se de pontos sensíveis, com altitude e velocidade constantes.
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave.
+Justificativa breve: A ausência de plano de voo e de comunicação rádio em ZIDA exige acompanhamento reforçado. Contudo, a manutenção de parâmetros de voo constantes e a trajetória em afastamento de pontos sensíveis minimizam a suspeição imediata, justificando a classe A vigiar.

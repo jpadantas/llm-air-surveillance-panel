@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Acionamento do código 7600, indicando falha de comunicação
+2. Plano de voo válido e trajetória compatível com o previsto
+3. Transponder responsivo, parâmetros estáveis e voo fora da ZIDA
+Confiança: 92%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do restabelecimento das comunicações
+Justificativa breve: A falha de comunicação exige acompanhamento reforçado, mas a aderência ao plano, a resposta do transponder e a ausência de aproximação a áreas sensíveis não sustentam classificação como suspeito.

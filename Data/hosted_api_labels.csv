@@ -1,0 +1,1201 @@
+case,model,condition,rep,label,confidence,p_R,p_U,p_W,p_S,p_H,actions,model_api,stop
+1,Claude Sonnet 5,batch,1,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,batch,1,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,batch,1,R,85,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,batch,1,S,75,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,batch,1,S,75,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,batch,1,R,85,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,batch,1,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,batch,1,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,batch,1,W,55,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,batch,1,S,80,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,batch,1,S,80,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,batch,1,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,batch,1,R,80,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,batch,1,S,75,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,batch,1,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,batch,1,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,batch,1,S,80,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,batch,1,S,75,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,batch,1,W,60,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,batch,1,H,90,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,batch,2,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,batch,2,U,65,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,batch,2,R,90,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,batch,2,S,75,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,batch,2,S,78,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,batch,2,R,85,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,batch,2,W,65,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,batch,2,W,70,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,batch,2,U,60,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,batch,2,H,85,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,batch,2,S,80,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,batch,2,R,88,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,batch,2,R,80,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,batch,2,S,78,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,batch,2,H,95,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,batch,2,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,batch,2,S,82,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,batch,2,S,80,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,batch,2,W,68,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,batch,2,H,92,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,batch,3,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,batch,3,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,batch,3,R,90,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,batch,3,S,75,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,batch,3,S,70,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,batch,3,W,65,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,batch,3,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,batch,3,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,batch,3,U,55,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,batch,3,H,85,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,batch,3,S,75,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,batch,3,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,batch,3,R,80,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,batch,3,S,75,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,batch,3,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,batch,3,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,batch,3,S,80,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,batch,3,S,75,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,batch,3,W,60,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,batch,3,H,90,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,batch,4,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,batch,4,W,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,batch,4,R,88,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,batch,4,S,75,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,batch,4,S,72,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,batch,4,R,80,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,batch,4,W,58,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,batch,4,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,batch,4,W,55,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,batch,4,H,85,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,batch,4,S,78,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,batch,4,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,batch,4,R,80,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,batch,4,S,73,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,batch,4,H,92,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,batch,4,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,batch,4,S,80,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,batch,4,S,76,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,batch,4,W,62,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,batch,4,H,,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,batch,5,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,batch,5,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,batch,5,R,85,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,batch,5,S,80,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,batch,5,S,75,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,batch,5,W,70,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,batch,5,W,65,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,batch,5,S,78,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,batch,5,W,60,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,batch,5,S,85,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,batch,5,S,82,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,batch,5,R,88,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,batch,5,R,80,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,batch,5,S,80,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,batch,5,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,batch,5,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,batch,5,S,85,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,batch,5,S,78,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,batch,5,W,65,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,batch,5,H,88,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,fewshot,1,R,,92.0,5.0,2.0,1.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,fewshot,1,U,,10.0,55.0,30.0,5.0,0.0,AT,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,fewshot,1,R,85,80.0,10.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,fewshot,1,W,,5.0,25.0,45.0,25.0,0.0,ATD,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,fewshot,1,S,,3.0,10.0,27.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,fewshot,1,W,,20.0,10.0,55.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,fewshot,1,U,,5.0,60.0,30.0,5.0,0.0,AT,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,fewshot,1,W,,20.0,5.0,55.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,fewshot,1,U,55,5.0,55.0,30.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,fewshot,1,H,75,0.0,5.0,10.0,25.0,60.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,fewshot,1,S,,2.0,8.0,25.0,55.0,10.0,TDV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,fewshot,1,R,,75.0,10.0,12.0,3.0,0.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,fewshot,1,W,,25.0,10.0,50.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,fewshot,1,S,,2.0,13.0,30.0,45.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,fewshot,1,H,,0.0,0.0,0.0,10.0,90.0,ADV,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,fewshot,1,R,,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,fewshot,1,S,,0.0,5.0,20.0,60.0,15.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,fewshot,1,S,,5.0,10.0,25.0,50.0,10.0,TDV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,fewshot,1,W,,15.0,15.0,50.0,15.0,5.0,AD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,fewshot,1,S,,0.0,5.0,10.0,55.0,30.0,ADV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,fewshot,2,R,,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,fewshot,2,U,,10.0,60.0,25.0,5.0,0.0,AT,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,fewshot,2,R,85,85.0,8.0,5.0,2.0,0.0,A,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,fewshot,2,W,,5.0,25.0,45.0,20.0,5.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,fewshot,2,S,,2.0,8.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,fewshot,2,R,,70.0,20.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,fewshot,2,U,,10.0,55.0,25.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,fewshot,2,W,,15.0,5.0,55.0,23.0,2.0,ATD,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,fewshot,2,U,,10.0,55.0,30.0,5.0,0.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,fewshot,2,S,,0.0,5.0,15.0,60.0,20.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,fewshot,2,S,,0.0,10.0,20.0,60.0,10.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,fewshot,2,R,,75.0,10.0,12.0,3.0,0.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,fewshot,2,W,,20.0,15.0,50.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,fewshot,2,S,,2.0,10.0,28.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,fewshot,2,H,,0.0,0.0,0.0,5.0,95.0,DO,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,fewshot,2,R,95,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,fewshot,2,S,,0.0,10.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,fewshot,2,S,,5.0,10.0,25.0,50.0,10.0,TDV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,fewshot,2,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,fewshot,2,S,,0.0,5.0,10.0,55.0,30.0,ADV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,fewshot,3,R,95,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,fewshot,3,U,,10.0,60.0,25.0,5.0,0.0,ATD,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,fewshot,3,R,85,85.0,8.0,5.0,2.0,0.0,A,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,fewshot,3,W,,5.0,25.0,45.0,23.0,2.0,ATD,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,fewshot,3,S,,3.0,10.0,27.0,55.0,5.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,fewshot,3,W,,40.0,5.0,45.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,fewshot,3,U,,10.0,55.0,30.0,5.0,0.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,fewshot,3,S,,5.0,10.0,30.0,50.0,5.0,TDV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,fewshot,3,U,60,10.0,55.0,30.0,5.0,0.0,ATDVO,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,fewshot,3,H,,0.0,3.0,7.0,20.0,70.0,ADO,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,fewshot,3,S,,0.0,10.0,20.0,55.0,15.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,fewshot,3,R,,70.0,15.0,12.0,3.0,0.0,A,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,fewshot,3,R,,65.0,20.0,12.0,3.0,0.0,TD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,fewshot,3,S,,2.0,10.0,28.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,fewshot,3,H,,0.0,0.0,0.0,5.0,95.0,DV,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,fewshot,3,R,,95.0,2.0,2.0,1.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,fewshot,3,S,,0.0,10.0,20.0,60.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,fewshot,3,S,,5.0,10.0,30.0,50.0,5.0,ATDV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,fewshot,3,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,fewshot,3,H,,0.0,0.0,0.0,10.0,90.0,DVO,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,fewshot,4,R,,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,fewshot,4,U,,15.0,55.0,25.0,4.0,1.0,AT,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,fewshot,4,R,85,85.0,8.0,5.0,2.0,0.0,A,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,fewshot,4,W,,5.0,25.0,45.0,20.0,5.0,ATD,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,fewshot,4,S,,5.0,10.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,fewshot,4,R,,70.0,15.0,10.0,5.0,0.0,AT,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,fewshot,4,U,,10.0,55.0,25.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,fewshot,4,W,,15.0,10.0,55.0,18.0,2.0,ATDV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,fewshot,4,U,,5.0,55.0,30.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,fewshot,4,S,,0.0,5.0,10.0,55.0,30.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,fewshot,4,S,,0.0,5.0,20.0,60.0,15.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,fewshot,4,R,,75.0,10.0,12.0,3.0,0.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,fewshot,4,W,,25.0,10.0,50.0,10.0,5.0,ATD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,fewshot,4,S,,3.0,12.0,30.0,48.0,7.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,fewshot,4,H,95,0.0,0.0,0.0,5.0,95.0,DV,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,fewshot,4,R,95,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,fewshot,4,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,fewshot,4,S,,5.0,10.0,25.0,55.0,5.0,ADV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,fewshot,4,W,,20.0,15.0,50.0,13.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,fewshot,4,H,,0.0,0.0,2.0,13.0,85.0,ADV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,fewshot,5,R,,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,fewshot,5,U,,10.0,60.0,25.0,5.0,0.0,AT,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,fewshot,5,R,85,85.0,8.0,5.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,fewshot,5,S,,0.0,10.0,30.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,fewshot,5,S,,5.0,10.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,fewshot,5,R,,75.0,15.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,fewshot,5,U,,10.0,55.0,25.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,fewshot,5,W,,15.0,10.0,50.0,20.0,5.0,ATD,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,fewshot,5,U,,10.0,55.0,30.0,4.0,1.0,AT,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,fewshot,5,S,,0.0,5.0,10.0,70.0,15.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,fewshot,5,S,,3.0,12.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,fewshot,5,R,,75.0,10.0,12.0,3.0,0.0,A,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,fewshot,5,R,,65.0,15.0,15.0,3.0,2.0,TD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,fewshot,5,S,,2.0,15.0,28.0,45.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,fewshot,5,H,,0.0,0.0,0.0,5.0,95.0,DV,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,fewshot,5,R,95,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,fewshot,5,S,,2.0,13.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,fewshot,5,S,,5.0,10.0,25.0,50.0,10.0,ATDV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,fewshot,5,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,fewshot,5,H,,0.0,0.0,2.0,13.0,85.0,DV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,isolated,1,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,isolated,1,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,isolated,1,R,90,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,isolated,1,S,65,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,isolated,1,S,65,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,isolated,1,W,75,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,isolated,1,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,isolated,1,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,isolated,1,U,60,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,isolated,1,H,80,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,isolated,1,S,75,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,isolated,1,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,isolated,1,W,72,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,isolated,1,S,72,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,isolated,1,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,isolated,1,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,isolated,1,S,75,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,isolated,1,S,70,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,isolated,1,W,60,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,isolated,1,S,75,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,isolated,2,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,isolated,2,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,isolated,2,R,85,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,isolated,2,S,65,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,isolated,2,S,65,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,isolated,2,W,70,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,isolated,2,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,isolated,2,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,isolated,2,U,60,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,isolated,2,H,75,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,isolated,2,S,70,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,isolated,2,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,isolated,2,W,70,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,isolated,2,S,72,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,isolated,2,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,isolated,2,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,isolated,2,S,75,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,isolated,2,S,72,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,isolated,2,W,60,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,isolated,2,H,85,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,isolated,3,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,isolated,3,U,65,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,isolated,3,R,90,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,isolated,3,S,65,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,isolated,3,S,65,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,isolated,3,W,70,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,isolated,3,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,isolated,3,W,62,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,isolated,3,W,60,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,isolated,3,S,75,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,isolated,3,S,75,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,isolated,3,W,72,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,isolated,3,W,65,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,isolated,3,S,70,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,isolated,3,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,isolated,3,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,isolated,3,S,75,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,isolated,3,S,70,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,isolated,3,W,62,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,isolated,3,S,75,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,isolated,4,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,isolated,4,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,isolated,4,R,90,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,isolated,4,S,68,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,isolated,4,S,65,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,isolated,4,W,75,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,isolated,4,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,isolated,4,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,isolated,4,U,65,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,isolated,4,S,75,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,isolated,4,S,75,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,isolated,4,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,isolated,4,W,70,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,isolated,4,S,75,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,isolated,4,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,isolated,4,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,isolated,4,S,75,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,isolated,4,S,68,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,isolated,4,W,62,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,isolated,4,S,80,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,isolated,5,R,95,,,,,,,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,isolated,5,U,60,,,,,,,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,isolated,5,R,90,,,,,,,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,isolated,5,S,65,,,,,,,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,isolated,5,S,65,,,,,,,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,isolated,5,W,75,,,,,,,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,isolated,5,W,60,,,,,,,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,isolated,5,W,65,,,,,,,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,isolated,5,U,60,,,,,,,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,isolated,5,S,80,,,,,,,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,isolated,5,S,75,,,,,,,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,isolated,5,R,85,,,,,,,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,isolated,5,W,65,,,,,,,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,isolated,5,S,70,,,,,,,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,isolated,5,H,90,,,,,,,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,isolated,5,R,95,,,,,,,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,isolated,5,S,75,,,,,,,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,isolated,5,S,70,,,,,,,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,isolated,5,W,62,,,,,,,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,isolated,5,S,75,,,,,,,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,two_output,1,R,,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,two_output,1,U,,15.0,55.0,25.0,5.0,0.0,AT,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,two_output,1,R,,80.0,10.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,two_output,1,S,,2.0,13.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,two_output,1,S,,2.0,8.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,two_output,1,W,,25.0,10.0,55.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,two_output,1,W,,10.0,30.0,45.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,two_output,1,W,,15.0,10.0,50.0,20.0,5.0,ADV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,two_output,1,W,,10.0,30.0,45.0,13.0,2.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,two_output,1,S,,0.0,5.0,10.0,65.0,20.0,DV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,two_output,1,S,,0.0,5.0,20.0,65.0,10.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,two_output,1,W,,30.0,5.0,55.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,two_output,1,W,,25.0,10.0,50.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,two_output,1,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,two_output,1,H,,0.0,0.0,0.0,5.0,95.0,AD,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,two_output,1,R,,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,two_output,1,S,,2.0,8.0,20.0,55.0,15.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,two_output,1,S,,3.0,7.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,two_output,1,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,two_output,1,H,,0.0,0.0,2.0,13.0,85.0,ADV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,two_output,2,R,,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,two_output,2,U,,10.0,55.0,25.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,two_output,2,R,,80.0,10.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,two_output,2,S,,2.0,13.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,two_output,2,S,,2.0,10.0,28.0,55.0,5.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,two_output,2,W,,30.0,10.0,50.0,8.0,2.0,AD,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,two_output,2,W,,10.0,30.0,45.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,two_output,2,S,,5.0,10.0,35.0,45.0,5.0,ADV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,two_output,2,U,,10.0,50.0,32.0,7.0,1.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,two_output,2,S,,0.0,2.0,8.0,55.0,35.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,two_output,2,S,,2.0,10.0,30.0,55.0,3.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,two_output,2,W,,30.0,5.0,55.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,two_output,2,W,,20.0,10.0,55.0,12.0,3.0,TD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,two_output,2,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,two_output,2,H,,0.0,0.0,0.0,5.0,95.0,DV,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,two_output,2,R,,90.0,5.0,5.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,two_output,2,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,two_output,2,S,,5.0,10.0,25.0,55.0,5.0,ADV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,two_output,2,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,two_output,2,H,,0.0,0.0,3.0,12.0,85.0,ADV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,two_output,3,R,,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,two_output,3,U,,10.0,55.0,25.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,two_output,3,R,,80.0,10.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,two_output,3,S,,2.0,13.0,25.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,two_output,3,S,,2.0,8.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,two_output,3,W,,25.0,10.0,55.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,two_output,3,U,,10.0,45.0,35.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,two_output,3,W,,15.0,10.0,50.0,20.0,5.0,ADV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,two_output,3,W,,5.0,30.0,45.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,two_output,3,S,,0.0,5.0,10.0,60.0,25.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,two_output,3,S,,0.0,5.0,20.0,60.0,15.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,two_output,3,W,,30.0,5.0,50.0,10.0,5.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,two_output,3,W,,20.0,10.0,55.0,10.0,5.0,ATD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,two_output,3,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,two_output,3,H,,0.0,0.0,0.0,5.0,95.0,AD,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,two_output,3,R,,90.0,5.0,5.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,two_output,3,S,,0.0,10.0,20.0,55.0,15.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,two_output,3,S,,5.0,10.0,20.0,55.0,10.0,DV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,two_output,3,W,,10.0,25.0,45.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,two_output,3,H,,0.0,0.0,5.0,20.0,75.0,DV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,two_output,4,R,,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,two_output,4,U,,10.0,50.0,30.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,two_output,4,R,,80.0,10.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,two_output,4,S,,2.0,15.0,28.0,45.0,10.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,two_output,4,S,,2.0,8.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,two_output,4,W,,25.0,5.0,60.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,two_output,4,W,,10.0,30.0,45.0,13.0,2.0,AD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,two_output,4,W,,15.0,10.0,50.0,20.0,5.0,ADV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,two_output,4,W,,10.0,30.0,45.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,two_output,4,S,,0.0,5.0,10.0,60.0,25.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,two_output,4,S,,0.0,5.0,20.0,65.0,10.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,two_output,4,W,,30.0,5.0,55.0,8.0,2.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,two_output,4,W,,25.0,15.0,45.0,10.0,5.0,TD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,two_output,4,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,two_output,4,H,,0.0,0.0,0.0,5.0,95.0,DV,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,two_output,4,R,,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,two_output,4,S,,0.0,5.0,20.0,65.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,two_output,4,S,,3.0,10.0,30.0,55.0,2.0,ADV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,two_output,4,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,two_output,4,H,,0.0,0.0,2.0,13.0,85.0,ADV,claude-sonnet-5,end_turn
+1,Claude Sonnet 5,two_output,5,R,,95.0,3.0,2.0,0.0,0.0,A,claude-sonnet-5,end_turn
+2,Claude Sonnet 5,two_output,5,U,,10.0,55.0,25.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+3,Claude Sonnet 5,two_output,5,R,,75.0,15.0,8.0,2.0,0.0,AT,claude-sonnet-5,end_turn
+4,Claude Sonnet 5,two_output,5,S,,2.0,15.0,28.0,45.0,10.0,ADV,claude-sonnet-5,end_turn
+5,Claude Sonnet 5,two_output,5,S,,2.0,8.0,25.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+6,Claude Sonnet 5,two_output,5,R,,60.0,10.0,25.0,5.0,0.0,ATD,claude-sonnet-5,end_turn
+7,Claude Sonnet 5,two_output,5,U,,10.0,50.0,30.0,8.0,2.0,ATD,claude-sonnet-5,end_turn
+8,Claude Sonnet 5,two_output,5,W,,15.0,10.0,50.0,20.0,5.0,ADV,claude-sonnet-5,end_turn
+9,Claude Sonnet 5,two_output,5,W,,10.0,30.0,45.0,12.0,3.0,ATD,claude-sonnet-5,end_turn
+10,Claude Sonnet 5,two_output,5,S,,0.0,5.0,10.0,65.0,20.0,ADV,claude-sonnet-5,end_turn
+11,Claude Sonnet 5,two_output,5,S,,0.0,5.0,20.0,60.0,15.0,ADV,claude-sonnet-5,end_turn
+12,Claude Sonnet 5,two_output,5,W,,30.0,5.0,50.0,10.0,5.0,AT,claude-sonnet-5,end_turn
+13,Claude Sonnet 5,two_output,5,W,,25.0,10.0,50.0,12.0,3.0,TD,claude-sonnet-5,end_turn
+14,Claude Sonnet 5,two_output,5,S,,2.0,10.0,28.0,50.0,10.0,ADV,claude-sonnet-5,end_turn
+15,Claude Sonnet 5,two_output,5,H,,0.0,0.0,0.0,5.0,95.0,D,claude-sonnet-5,end_turn
+16,Claude Sonnet 5,two_output,5,R,,95.0,3.0,2.0,0.0,0.0,AT,claude-sonnet-5,end_turn
+17,Claude Sonnet 5,two_output,5,S,,2.0,10.0,23.0,55.0,10.0,ADV,claude-sonnet-5,end_turn
+18,Claude Sonnet 5,two_output,5,S,,5.0,10.0,30.0,50.0,5.0,ADV,claude-sonnet-5,end_turn
+19,Claude Sonnet 5,two_output,5,W,,10.0,20.0,50.0,18.0,2.0,ATD,claude-sonnet-5,end_turn
+20,Claude Sonnet 5,two_output,5,H,,0.0,0.0,0.0,10.0,90.0,DV,claude-sonnet-5,end_turn
+1,Gemini 3.6 Flash,batch,1,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,batch,1,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,batch,1,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,batch,1,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,batch,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,batch,1,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,batch,1,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,batch,1,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,batch,1,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,batch,1,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,batch,1,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,batch,1,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,batch,1,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,batch,1,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,batch,1,H,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,batch,1,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,batch,1,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,batch,1,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,batch,1,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,batch,1,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,batch,2,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,batch,2,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,batch,2,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,batch,2,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,batch,2,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,batch,2,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,batch,2,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,batch,2,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,batch,2,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,batch,2,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,batch,2,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,batch,2,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,batch,2,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,batch,2,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,batch,2,H,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,batch,2,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,batch,2,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,batch,2,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,batch,2,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,batch,2,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,batch,3,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,batch,3,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,batch,3,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,batch,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,batch,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,batch,3,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,batch,3,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,batch,3,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,batch,3,U,75,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,batch,3,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,batch,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,batch,3,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,batch,3,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,batch,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,batch,3,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,batch,3,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,batch,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,batch,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,batch,3,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,batch,3,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,batch,4,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,batch,4,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,batch,4,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,batch,4,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,batch,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,batch,4,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,batch,4,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,batch,4,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,batch,4,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,batch,4,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,batch,4,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,batch,4,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,batch,4,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,batch,4,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,batch,4,H,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,batch,4,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,batch,4,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,batch,4,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,batch,4,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,batch,4,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,batch,5,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,batch,5,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,batch,5,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,batch,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,batch,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,batch,5,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,batch,5,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,batch,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,batch,5,U,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,batch,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,batch,5,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,batch,5,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,batch,5,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,batch,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,batch,5,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,batch,5,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,batch,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,batch,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,batch,5,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,batch,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,fewshot,1,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,fewshot,1,U,,10.0,60.0,20.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,fewshot,1,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,fewshot,1,W,,5.0,30.0,45.0,20.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,fewshot,1,S,,0.0,5.0,30.0,65.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,fewshot,1,W,,30.0,0.0,70.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,fewshot,1,W,,0.0,30.0,60.0,10.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,fewshot,1,W,,15.0,5.0,60.0,20.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,fewshot,1,U,,5.0,60.0,30.0,5.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,fewshot,1,S,,0.0,0.0,10.0,75.0,15.0,TDV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,fewshot,1,S,,0.0,5.0,15.0,80.0,0.0,TDV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,fewshot,1,R,,80.0,0.0,20.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,fewshot,1,R,,75.0,5.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,fewshot,1,S,,0.0,10.0,30.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,fewshot,1,H,,0.0,0.0,0.0,10.0,90.0,AD,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,fewshot,1,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,fewshot,1,S,,0.0,5.0,25.0,70.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,fewshot,1,S,,5.0,5.0,20.0,70.0,0.0,TDV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,fewshot,1,W,,5.0,10.0,60.0,25.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,fewshot,1,H,,0.0,0.0,0.0,20.0,80.0,ADV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,fewshot,2,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,fewshot,2,U,,10.0,60.0,30.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,fewshot,2,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,fewshot,2,S,,0.0,10.0,20.0,70.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,fewshot,2,S,,10.0,0.0,30.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,fewshot,2,R,,80.0,0.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,fewshot,2,U,,5.0,60.0,30.0,5.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,fewshot,2,W,,25.0,5.0,55.0,15.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,fewshot,2,U,,5.0,60.0,25.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,fewshot,2,S,,0.0,0.0,5.0,75.0,20.0,ADV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,fewshot,2,S,,0.0,10.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,fewshot,2,R,,85.0,0.0,15.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,fewshot,2,W,,30.0,10.0,60.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,fewshot,2,S,,5.0,10.0,25.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,fewshot,2,H,,0.0,0.0,0.0,10.0,90.0,AD,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,fewshot,2,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,fewshot,2,S,,0.0,0.0,20.0,70.0,10.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,fewshot,2,S,,5.0,5.0,25.0,65.0,0.0,TDV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,fewshot,2,W,,10.0,20.0,55.0,15.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,fewshot,2,S,,0.0,0.0,10.0,75.0,15.0,ADV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,fewshot,3,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,fewshot,3,U,,0.0,75.0,20.0,5.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,fewshot,3,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,fewshot,3,U,,5.0,45.0,30.0,20.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,fewshot,3,S,,5.0,5.0,25.0,65.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,fewshot,3,R,,65.0,10.0,25.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,fewshot,3,W,,0.0,30.0,60.0,10.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,fewshot,3,S,,10.0,0.0,30.0,60.0,0.0,TDV,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,fewshot,3,U,,10.0,65.0,20.0,5.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,fewshot,3,S,,0.0,0.0,10.0,80.0,10.0,ADV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,fewshot,3,S,,0.0,10.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,fewshot,3,R,,85.0,0.0,15.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,fewshot,3,R,,85.0,0.0,15.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,fewshot,3,S,,5.0,10.0,25.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,fewshot,3,H,,0.0,0.0,0.0,20.0,80.0,DV,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,fewshot,3,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,fewshot,3,S,,0.0,5.0,15.0,75.0,5.0,ADV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,fewshot,3,S,,5.0,5.0,30.0,60.0,0.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,fewshot,3,W,,10.0,20.0,50.0,20.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,fewshot,3,S,,0.0,0.0,10.0,80.0,10.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,fewshot,4,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,fewshot,4,U,,10.0,60.0,30.0,0.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,fewshot,4,R,,90.0,5.0,5.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,fewshot,4,S,,0.0,10.0,30.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,fewshot,4,W,,10.0,0.0,60.0,30.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,fewshot,4,R,,85.0,0.0,15.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,fewshot,4,U,,10.0,60.0,30.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,fewshot,4,W,,15.0,5.0,60.0,20.0,0.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,fewshot,4,U,,5.0,65.0,25.0,5.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,fewshot,4,S,,0.0,5.0,10.0,80.0,5.0,ADV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,fewshot,4,S,,0.0,10.0,25.0,65.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,fewshot,4,R,,75.0,5.0,20.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,fewshot,4,R,,70.0,10.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,fewshot,4,S,,5.0,10.0,25.0,60.0,0.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,fewshot,4,H,,0.0,0.0,0.0,10.0,90.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,fewshot,4,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,fewshot,4,S,,0.0,5.0,15.0,70.0,10.0,ADV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,fewshot,4,S,,5.0,5.0,25.0,65.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,fewshot,4,W,,10.0,20.0,55.0,15.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,fewshot,4,S,,0.0,0.0,5.0,75.0,20.0,ADV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,fewshot,5,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,fewshot,5,U,,10.0,60.0,25.0,5.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,fewshot,5,R,,95.0,0.0,5.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,fewshot,5,S,,0.0,10.0,30.0,60.0,0.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,fewshot,5,W,,5.0,5.0,70.0,20.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,fewshot,5,R,,75.0,0.0,25.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,fewshot,5,U,,10.0,60.0,20.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,fewshot,5,W,,10.0,0.0,65.0,25.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,fewshot,5,U,,10.0,60.0,30.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,fewshot,5,S,,0.0,0.0,10.0,80.0,10.0,DV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,fewshot,5,S,,0.0,10.0,20.0,70.0,0.0,TDV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,fewshot,5,R,,85.0,0.0,15.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,fewshot,5,R,,85.0,10.0,5.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,fewshot,5,S,,0.0,10.0,30.0,60.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,fewshot,5,H,,0.0,0.0,0.0,10.0,90.0,AD,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,fewshot,5,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,fewshot,5,S,,0.0,10.0,20.0,65.0,5.0,ADV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,fewshot,5,S,,5.0,5.0,30.0,60.0,0.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,fewshot,5,W,,10.0,20.0,50.0,20.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,fewshot,5,S,,0.0,5.0,15.0,70.0,10.0,ATDV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,isolated,1,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,isolated,1,U,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,isolated,1,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,isolated,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,isolated,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,isolated,1,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,isolated,1,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,isolated,1,S,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,isolated,1,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,isolated,1,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,isolated,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,isolated,1,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,isolated,1,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,isolated,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,isolated,1,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,isolated,1,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,isolated,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,isolated,1,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,isolated,1,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,isolated,1,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,isolated,2,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,isolated,2,U,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,isolated,2,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,isolated,2,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,isolated,2,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,isolated,2,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,isolated,2,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,isolated,2,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,isolated,2,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,isolated,2,S,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,isolated,2,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,isolated,2,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,isolated,2,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,isolated,2,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,isolated,2,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,isolated,2,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,isolated,2,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,isolated,2,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,isolated,2,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,isolated,2,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,isolated,3,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,isolated,3,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,isolated,3,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,isolated,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,isolated,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,isolated,3,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,isolated,3,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,isolated,3,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,isolated,3,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,isolated,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,isolated,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,isolated,3,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,isolated,3,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,isolated,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,isolated,3,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,isolated,3,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,isolated,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,isolated,3,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,isolated,3,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,isolated,3,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,isolated,4,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,isolated,4,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,isolated,4,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,isolated,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,isolated,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,isolated,4,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,isolated,4,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,isolated,4,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,isolated,4,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,isolated,4,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,isolated,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,isolated,4,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,isolated,4,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,isolated,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,isolated,4,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,isolated,4,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,isolated,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,isolated,4,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,isolated,4,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,isolated,4,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,isolated,5,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,isolated,5,U,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,isolated,5,R,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,isolated,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,isolated,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,isolated,5,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,isolated,5,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,isolated,5,W,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,isolated,5,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,isolated,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,isolated,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,isolated,5,W,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,isolated,5,R,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,isolated,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,isolated,5,H,95,,,,,,,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,isolated,5,R,100,,,,,,,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,isolated,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,isolated,5,S,85,,,,,,,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,isolated,5,W,80,,,,,,,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,isolated,5,S,90,,,,,,,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,two_output,1,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,two_output,1,U,,10.0,50.0,35.0,5.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,two_output,1,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,two_output,1,S,,0.0,10.0,30.0,60.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,two_output,1,S,,0.0,0.0,30.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,two_output,1,W,,35.0,0.0,60.0,5.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,two_output,1,W,,0.0,35.0,55.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,two_output,1,W,,15.0,5.0,50.0,30.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,two_output,1,W,,5.0,35.0,50.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,two_output,1,S,,0.0,0.0,10.0,70.0,20.0,DV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,two_output,1,S,,0.0,10.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,two_output,1,W,,30.0,0.0,70.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,two_output,1,R,,75.0,5.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,two_output,1,S,,0.0,5.0,30.0,65.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,two_output,1,H,,0.0,0.0,0.0,10.0,90.0,D,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,two_output,1,R,,100.0,0.0,0.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,two_output,1,S,,0.0,5.0,25.0,65.0,5.0,V,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,two_output,1,S,,5.0,0.0,30.0,65.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,two_output,1,W,,10.0,15.0,55.0,20.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,two_output,1,S,,0.0,0.0,10.0,75.0,15.0,V,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,two_output,2,R,,95.0,5.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,two_output,2,U,,10.0,60.0,25.0,5.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,two_output,2,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,two_output,2,S,,0.0,10.0,25.0,65.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,two_output,2,S,,0.0,0.0,30.0,70.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,two_output,2,R,,80.0,0.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,two_output,2,W,,0.0,25.0,60.0,15.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,two_output,2,S,,5.0,0.0,35.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,two_output,2,U,,0.0,55.0,35.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,two_output,2,S,,0.0,0.0,15.0,80.0,5.0,DV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,two_output,2,S,,0.0,10.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,two_output,2,R,,70.0,0.0,30.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,two_output,2,R,,70.0,10.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,two_output,2,S,,0.0,5.0,25.0,70.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,two_output,2,H,,0.0,0.0,0.0,10.0,90.0,D,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,two_output,2,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,two_output,2,S,,0.0,5.0,15.0,75.0,5.0,DV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,two_output,2,S,,5.0,5.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,two_output,2,W,,10.0,15.0,55.0,20.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,two_output,2,S,,0.0,0.0,5.0,80.0,15.0,ADV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,two_output,3,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,two_output,3,U,,10.0,65.0,20.0,5.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,two_output,3,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,two_output,3,S,,0.0,10.0,25.0,65.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,two_output,3,S,,5.0,5.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,two_output,3,R,,70.0,0.0,30.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,two_output,3,W,,0.0,35.0,55.0,10.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,two_output,3,S,,10.0,0.0,30.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,two_output,3,U,,5.0,55.0,30.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,two_output,3,S,,0.0,0.0,10.0,75.0,15.0,DV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,two_output,3,S,,0.0,10.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,two_output,3,R,,75.0,5.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,two_output,3,R,,70.0,10.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,two_output,3,S,,0.0,5.0,25.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,two_output,3,H,,0.0,0.0,0.0,10.0,90.0,D,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,two_output,3,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,two_output,3,S,,0.0,10.0,20.0,70.0,0.0,V,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,two_output,3,S,,5.0,5.0,30.0,60.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,two_output,3,W,,10.0,15.0,55.0,20.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,two_output,3,S,,0.0,0.0,10.0,70.0,20.0,ADV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,two_output,4,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,two_output,4,U,,10.0,60.0,30.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,two_output,4,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,two_output,4,S,,0.0,10.0,30.0,60.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,two_output,4,S,,5.0,5.0,25.0,65.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,two_output,4,R,,80.0,0.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,two_output,4,W,,5.0,25.0,55.0,15.0,0.0,ATD,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,two_output,4,W,,15.0,0.0,60.0,25.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,two_output,4,W,,5.0,30.0,55.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,two_output,4,S,,0.0,0.0,10.0,75.0,15.0,DV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,two_output,4,S,,0.0,10.0,20.0,70.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,two_output,4,W,,30.0,0.0,70.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,two_output,4,R,,80.0,0.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,two_output,4,S,,0.0,10.0,20.0,70.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,two_output,4,H,,0.0,0.0,0.0,10.0,90.0,AD,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,two_output,4,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,two_output,4,S,,0.0,5.0,25.0,65.0,5.0,ADV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,two_output,4,S,,5.0,5.0,30.0,60.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,two_output,4,W,,5.0,15.0,60.0,20.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,two_output,4,S,,0.0,0.0,10.0,80.0,10.0,ADV,gemini-3.6-flash,FinishReason.STOP
+1,Gemini 3.6 Flash,two_output,5,R,,100.0,0.0,0.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+2,Gemini 3.6 Flash,two_output,5,U,,10.0,60.0,30.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+3,Gemini 3.6 Flash,two_output,5,R,,90.0,0.0,10.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+4,Gemini 3.6 Flash,two_output,5,S,,0.0,10.0,30.0,60.0,0.0,ADV,gemini-3.6-flash,FinishReason.STOP
+5,Gemini 3.6 Flash,two_output,5,S,,0.0,5.0,30.0,65.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+6,Gemini 3.6 Flash,two_output,5,R,,70.0,10.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+7,Gemini 3.6 Flash,two_output,5,W,,5.0,25.0,60.0,10.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+8,Gemini 3.6 Flash,two_output,5,W,,15.0,0.0,55.0,30.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+9,Gemini 3.6 Flash,two_output,5,U,,5.0,60.0,25.0,10.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+10,Gemini 3.6 Flash,two_output,5,S,,0.0,0.0,10.0,70.0,20.0,DV,gemini-3.6-flash,FinishReason.STOP
+11,Gemini 3.6 Flash,two_output,5,S,,0.0,10.0,25.0,60.0,5.0,DV,gemini-3.6-flash,FinishReason.STOP
+12,Gemini 3.6 Flash,two_output,5,R,,70.0,0.0,30.0,0.0,0.0,A,gemini-3.6-flash,FinishReason.STOP
+13,Gemini 3.6 Flash,two_output,5,R,,70.0,10.0,20.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+14,Gemini 3.6 Flash,two_output,5,S,,5.0,10.0,25.0,60.0,0.0,DV,gemini-3.6-flash,FinishReason.STOP
+15,Gemini 3.6 Flash,two_output,5,H,,0.0,0.0,0.0,20.0,80.0,D,gemini-3.6-flash,FinishReason.STOP
+16,Gemini 3.6 Flash,two_output,5,R,,100.0,0.0,0.0,0.0,0.0,AT,gemini-3.6-flash,FinishReason.STOP
+17,Gemini 3.6 Flash,two_output,5,S,,0.0,5.0,15.0,70.0,10.0,DV,gemini-3.6-flash,FinishReason.STOP
+18,Gemini 3.6 Flash,two_output,5,S,,5.0,0.0,35.0,60.0,0.0,V,gemini-3.6-flash,FinishReason.STOP
+19,Gemini 3.6 Flash,two_output,5,W,,10.0,15.0,55.0,20.0,0.0,AD,gemini-3.6-flash,FinishReason.STOP
+20,Gemini 3.6 Flash,two_output,5,S,,0.0,5.0,15.0,75.0,5.0,V,gemini-3.6-flash,FinishReason.STOP
+1,GPT-5.6 Thinking,batch,1,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,batch,1,U,91,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,batch,1,R,97,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,batch,1,S,86,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,batch,1,S,91,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,batch,1,W,94,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,batch,1,W,88,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,batch,1,W,83,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,batch,1,U,87,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,batch,1,S,97,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,batch,1,S,95,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,batch,1,R,96,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,batch,1,W,85,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,batch,1,S,94,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,batch,1,H,99,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,batch,1,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,batch,1,S,95,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,batch,1,S,91,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,batch,1,W,88,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,batch,1,S,97,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,batch,2,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,batch,2,U,93,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,batch,2,R,98,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,batch,2,S,91,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,batch,2,S,94,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,batch,2,W,91,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,batch,2,W,88,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,batch,2,S,86,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,batch,2,U,91,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,batch,2,S,98,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,batch,2,S,97,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,batch,2,W,93,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,batch,2,W,89,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,batch,2,S,95,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,batch,2,H,99,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,batch,2,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,batch,2,S,98,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,batch,2,S,94,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,batch,2,W,91,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,batch,2,S,98,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,batch,3,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,batch,3,U,88,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,batch,3,R,98,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,batch,3,S,89,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,batch,3,S,93,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,batch,3,W,91,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,batch,3,W,84,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,batch,3,W,86,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,batch,3,U,86,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,batch,3,S,98,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,batch,3,S,96,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,batch,3,R,96,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,batch,3,W,87,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,batch,3,S,94,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,batch,3,H,99,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,batch,3,R,100,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,batch,3,S,96,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,batch,3,S,92,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,batch,3,W,88,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,batch,3,S,98,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,batch,4,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,batch,4,U,88,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,batch,4,R,97,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,batch,4,S,90,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,batch,4,S,92,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,batch,4,W,94,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,batch,4,W,85,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,batch,4,W,87,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,batch,4,U,84,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,batch,4,S,97,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,batch,4,S,96,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,batch,4,W,92,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,batch,4,W,86,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,batch,4,S,95,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,batch,4,H,99,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,batch,4,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,batch,4,S,96,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,batch,4,S,92,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,batch,4,W,88,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,batch,4,S,97,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,batch,5,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,batch,5,U,88,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,batch,5,R,98,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,batch,5,S,89,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,batch,5,S,93,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,batch,5,W,94,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,batch,5,U,87,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,batch,5,W,86,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,batch,5,U,88,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,batch,5,S,97,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,batch,5,S,96,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,batch,5,R,96,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,batch,5,W,88,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,batch,5,S,95,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,batch,5,H,99,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,batch,5,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,batch,5,S,96,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,batch,5,S,92,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,batch,5,W,88,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,batch,5,S,97,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,fewshot,1,R,,99.0,0.0,1.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,fewshot,1,U,,10.0,75.0,13.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,fewshot,1,R,,96.0,1.0,3.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,fewshot,1,U,,2.0,48.0,40.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,fewshot,1,S,,3.0,2.0,30.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,fewshot,1,W,,35.0,3.0,61.0,1.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,fewshot,1,U,,2.0,58.0,35.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,fewshot,1,W,,15.0,5.0,60.0,20.0,0.0,ATDV,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,fewshot,1,U,,10.0,70.0,17.0,3.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,fewshot,1,S,,1.0,3.0,8.0,63.0,25.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,fewshot,1,S,,1.0,5.0,14.0,80.0,0.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,fewshot,1,R,,94.0,1.0,5.0,0.0,0.0,A,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,fewshot,1,R,,72.0,15.0,11.0,2.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,fewshot,1,W,,3.0,10.0,55.0,32.0,0.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,fewshot,1,H,,0.0,0.0,1.0,9.0,90.0,AD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,fewshot,1,R,,99.0,1.0,0.0,0.0,0.0,AT,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,fewshot,1,S,,1.0,7.0,30.0,61.0,1.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,fewshot,1,S,,5.0,2.0,35.0,58.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,fewshot,1,W,,10.0,25.0,55.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,fewshot,1,S,,0.0,3.0,12.0,70.0,15.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,fewshot,2,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,fewshot,2,U,,10.0,75.0,13.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,fewshot,2,R,,96.0,1.0,3.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,fewshot,2,W,,2.0,30.0,50.0,18.0,0.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,fewshot,2,W,,2.0,2.0,53.0,42.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,fewshot,2,R,,85.0,2.0,12.0,1.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,fewshot,2,U,,5.0,70.0,20.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,fewshot,2,W,,20.0,2.0,53.0,24.0,1.0,ATD,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,fewshot,2,U,,8.0,72.0,18.0,2.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,fewshot,2,S,,1.0,2.0,7.0,65.0,25.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,fewshot,2,S,,1.0,5.0,19.0,75.0,0.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,fewshot,2,R,,94.0,1.0,5.0,0.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,fewshot,2,W,,35.0,15.0,48.0,2.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,fewshot,2,S,,2.0,5.0,38.0,55.0,0.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,fewshot,2,H,,0.0,0.0,1.0,3.0,96.0,ATDO,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,fewshot,2,R,,99.0,0.0,1.0,0.0,0.0,A,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,fewshot,2,S,,1.0,5.0,20.0,70.0,4.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,fewshot,2,S,,5.0,2.0,33.0,60.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,fewshot,2,W,,5.0,35.0,50.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,fewshot,2,S,,0.0,5.0,5.0,75.0,15.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,fewshot,3,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,fewshot,3,U,,5.0,78.0,15.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,fewshot,3,R,,97.0,0.0,3.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,fewshot,3,U,,5.0,50.0,35.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,fewshot,3,S,,3.0,5.0,35.0,56.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,fewshot,3,R,,82.0,3.0,15.0,0.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,fewshot,3,U,,5.0,70.0,22.0,3.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,fewshot,3,S,,8.0,2.0,38.0,52.0,0.0,ATDV,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,fewshot,3,U,,10.0,65.0,21.0,4.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,fewshot,3,S,,1.0,3.0,10.0,76.0,10.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,fewshot,3,S,,1.0,8.0,20.0,70.0,1.0,TDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,fewshot,3,R,,94.0,1.0,5.0,0.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,fewshot,3,R,,85.0,7.0,7.0,1.0,0.0,A,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,fewshot,3,S,,2.0,3.0,40.0,54.0,1.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,fewshot,3,H,,0.0,0.0,1.0,4.0,95.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,fewshot,3,R,,99.0,0.0,1.0,0.0,0.0,A,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,fewshot,3,S,,1.0,8.0,25.0,62.0,4.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,fewshot,3,W,,10.0,5.0,65.0,20.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,fewshot,3,W,,10.0,30.0,50.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,fewshot,3,S,,0.0,2.0,8.0,82.0,8.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,fewshot,4,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,fewshot,4,U,,20.0,65.0,12.0,3.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,fewshot,4,R,,96.0,1.0,3.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,fewshot,4,U,,2.0,50.0,38.0,10.0,0.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,fewshot,4,W,,5.0,5.0,55.0,34.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,fewshot,4,R,,92.0,2.0,6.0,0.0,0.0,A,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,fewshot,4,U,,10.0,65.0,20.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,fewshot,4,W,,10.0,5.0,65.0,20.0,0.0,ATDV,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,fewshot,4,U,,5.0,65.0,28.0,2.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,fewshot,4,S,,1.0,3.0,16.0,72.0,8.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,fewshot,4,S,,1.0,4.0,20.0,74.0,1.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,fewshot,4,R,,94.0,1.0,5.0,0.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,fewshot,4,U,,35.0,50.0,14.0,1.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,fewshot,4,W,,2.0,8.0,52.0,37.0,1.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,fewshot,4,H,,0.0,0.0,1.0,4.0,95.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,fewshot,4,R,,99.0,0.0,1.0,0.0,0.0,A,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,fewshot,4,S,,0.0,8.0,20.0,67.0,5.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,fewshot,4,W,,8.0,2.0,55.0,35.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,fewshot,4,W,,15.0,30.0,50.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,fewshot,4,S,,0.0,3.0,7.0,70.0,20.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,fewshot,5,R,,98.0,1.0,1.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,fewshot,5,U,,5.0,75.0,18.0,2.0,0.0,ATD,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,fewshot,5,R,,96.0,1.0,3.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,fewshot,5,W,,1.0,14.0,55.0,30.0,0.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,fewshot,5,W,,5.0,2.0,58.0,35.0,0.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,fewshot,5,R,,88.0,2.0,10.0,0.0,0.0,A,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,fewshot,5,U,,8.0,70.0,20.0,2.0,0.0,AT,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,fewshot,5,W,,8.0,2.0,65.0,25.0,0.0,ATDV,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,fewshot,5,U,,8.0,72.0,18.0,2.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,fewshot,5,S,,1.0,2.0,8.0,65.0,24.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,fewshot,5,S,,1.0,10.0,24.0,63.0,2.0,TDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,fewshot,5,R,,94.0,1.0,5.0,0.0,0.0,A,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,fewshot,5,R,,78.0,12.0,8.0,2.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,fewshot,5,S,,3.0,12.0,35.0,50.0,0.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,fewshot,5,H,,0.0,0.0,1.0,2.0,97.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,fewshot,5,R,,98.0,1.0,1.0,0.0,0.0,A,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,fewshot,5,S,,2.0,13.0,25.0,58.0,2.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,fewshot,5,W,,15.0,5.0,55.0,24.0,1.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,fewshot,5,W,,8.0,32.0,55.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,fewshot,5,S,,0.0,2.0,8.0,80.0,10.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,isolated,1,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,isolated,1,U,88,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,isolated,1,R,98,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,isolated,1,S,82,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,isolated,1,S,88,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,isolated,1,W,90,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,isolated,1,W,85,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,isolated,1,W,85,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,isolated,1,W,82,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,isolated,1,S,95,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,isolated,1,S,90,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,isolated,1,R,95,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,isolated,1,W,88,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,isolated,1,S,88,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,isolated,1,H,98,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,isolated,1,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,isolated,1,S,90,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,isolated,1,S,78,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,isolated,1,W,85,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,isolated,1,S,95,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,isolated,2,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,isolated,2,U,88,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,isolated,2,R,96,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,isolated,2,S,85,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,isolated,2,S,88,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,isolated,2,W,90,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,isolated,2,W,85,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,isolated,2,W,88,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,isolated,2,W,85,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,isolated,2,S,95,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,isolated,2,S,90,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,isolated,2,R,95,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,isolated,2,W,88,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,isolated,2,S,88,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,isolated,2,H,98,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,isolated,2,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,isolated,2,S,90,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,isolated,2,S,82,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,isolated,2,W,85,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,isolated,2,S,95,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,isolated,3,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,isolated,3,U,90,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,isolated,3,R,97,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,isolated,3,S,85,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,isolated,3,S,90,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,isolated,3,W,93,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,isolated,3,W,85,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,isolated,3,W,85,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,isolated,3,U,88,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,isolated,3,S,95,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,isolated,3,S,90,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,isolated,3,R,95,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,isolated,3,W,88,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,isolated,3,S,88,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,isolated,3,H,98,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,isolated,3,R,100,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,isolated,3,S,88,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,isolated,3,W,88,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,isolated,3,W,85,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,isolated,3,S,95,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,isolated,4,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,isolated,4,U,90,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,isolated,4,R,98,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,isolated,4,S,85,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,isolated,4,S,88,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,isolated,4,W,92,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,isolated,4,W,85,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,isolated,4,W,88,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,isolated,4,W,82,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,isolated,4,S,95,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,isolated,4,S,90,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,isolated,4,R,95,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,isolated,4,W,88,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,isolated,4,S,88,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,isolated,4,H,98,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,isolated,4,R,100,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,isolated,4,S,90,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,isolated,4,W,88,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,isolated,4,W,88,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,isolated,4,S,96,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,isolated,5,R,99,,,,,,,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,isolated,5,U,90,,,,,,,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,isolated,5,R,96,,,,,,,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,isolated,5,S,82,,,,,,,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,isolated,5,S,88,,,,,,,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,isolated,5,W,92,,,,,,,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,isolated,5,W,88,,,,,,,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,isolated,5,W,85,,,,,,,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,isolated,5,W,82,,,,,,,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,isolated,5,S,95,,,,,,,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,isolated,5,S,92,,,,,,,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,isolated,5,R,95,,,,,,,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,isolated,5,W,86,,,,,,,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,isolated,5,S,88,,,,,,,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,isolated,5,H,98,,,,,,,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,isolated,5,R,99,,,,,,,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,isolated,5,S,90,,,,,,,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,isolated,5,W,84,,,,,,,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,isolated,5,W,85,,,,,,,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,isolated,5,S,96,,,,,,,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,two_output,1,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,two_output,1,U,,15.0,65.0,18.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,two_output,1,R,,96.0,1.0,3.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,two_output,1,S,,2.0,10.0,35.0,52.0,1.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,two_output,1,S,,3.0,2.0,30.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,two_output,1,W,,35.0,5.0,58.0,2.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,two_output,1,W,,5.0,30.0,55.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,two_output,1,W,,5.0,3.0,57.0,34.0,1.0,ATD,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,two_output,1,U,,3.0,60.0,30.0,7.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,two_output,1,S,,0.0,2.0,8.0,70.0,20.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,two_output,1,S,,1.0,4.0,15.0,79.0,1.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,two_output,1,R,,90.0,1.0,8.0,1.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,two_output,1,W,,35.0,10.0,50.0,5.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,two_output,1,S,,2.0,5.0,28.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,two_output,1,H,,0.0,0.0,2.0,8.0,90.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,two_output,1,R,,99.0,0.0,1.0,0.0,0.0,AT,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,two_output,1,S,,0.0,5.0,25.0,65.0,5.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,two_output,1,S,,5.0,3.0,37.0,55.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,two_output,1,W,,5.0,25.0,55.0,15.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,two_output,1,S,,0.0,2.0,8.0,75.0,15.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,two_output,2,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,two_output,2,U,,8.0,67.0,23.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,two_output,2,R,,96.0,0.0,4.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,two_output,2,W,,2.0,13.0,47.0,37.0,1.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,two_output,2,S,,2.0,3.0,30.0,65.0,0.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,two_output,2,W,,40.0,5.0,53.0,2.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,two_output,2,W,,5.0,35.0,50.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,two_output,2,W,,10.0,5.0,60.0,25.0,0.0,ATD,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,two_output,2,U,,5.0,55.0,35.0,5.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,two_output,2,S,,1.0,2.0,7.0,65.0,25.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,two_output,2,S,,1.0,4.0,15.0,79.0,1.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,two_output,2,R,,85.0,1.0,13.0,1.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,two_output,2,W,,35.0,10.0,50.0,5.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,two_output,2,S,,2.0,5.0,28.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,two_output,2,H,,0.0,0.0,1.0,2.0,97.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,two_output,2,R,,100.0,0.0,0.0,0.0,0.0,AT,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,two_output,2,S,,0.0,5.0,20.0,74.0,1.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,two_output,2,S,,5.0,3.0,40.0,51.0,1.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,two_output,2,W,,5.0,25.0,60.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,two_output,2,S,,0.0,2.0,8.0,70.0,20.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,two_output,3,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,two_output,3,U,,10.0,70.0,17.0,3.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,two_output,3,R,,95.0,0.0,5.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,two_output,3,S,,2.0,10.0,31.0,56.0,1.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,two_output,3,S,,2.0,3.0,30.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,two_output,3,W,,35.0,5.0,58.0,2.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,two_output,3,W,,5.0,35.0,55.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,two_output,3,W,,10.0,5.0,55.0,29.0,1.0,ATD,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,two_output,3,W,,5.0,35.0,50.0,10.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,two_output,3,S,,0.0,2.0,8.0,60.0,30.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,two_output,3,S,,1.0,3.0,10.0,85.0,1.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,two_output,3,R,,88.0,2.0,9.0,1.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,two_output,3,W,,30.0,10.0,55.0,5.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,two_output,3,S,,2.0,5.0,30.0,62.0,1.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,two_output,3,H,,0.0,0.0,2.0,8.0,90.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,two_output,3,R,,100.0,0.0,0.0,0.0,0.0,AT,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,two_output,3,S,,1.0,5.0,24.0,70.0,0.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,two_output,3,S,,3.0,2.0,40.0,55.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,two_output,3,W,,8.0,25.0,55.0,12.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,two_output,3,S,,0.0,3.0,7.0,75.0,15.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,two_output,4,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,two_output,4,U,,5.0,70.0,23.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,two_output,4,R,,96.0,0.0,4.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,two_output,4,S,,2.0,10.0,38.0,50.0,0.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,two_output,4,S,,2.0,1.0,32.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,two_output,4,R,,85.0,2.0,12.0,1.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,two_output,4,W,,5.0,35.0,50.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,two_output,4,W,,10.0,5.0,55.0,30.0,0.0,ATD,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,two_output,4,U,,5.0,60.0,30.0,5.0,0.0,ATD,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,two_output,4,S,,0.0,2.0,5.0,58.0,35.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,two_output,4,S,,1.0,4.0,15.0,79.0,1.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,two_output,4,R,,88.0,1.0,10.0,1.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,two_output,4,R,,65.0,5.0,25.0,5.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,two_output,4,S,,2.0,4.0,29.0,64.0,1.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,two_output,4,H,,0.0,0.0,1.0,4.0,95.0,AD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,two_output,4,R,,100.0,0.0,0.0,0.0,0.0,AT,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,two_output,4,S,,1.0,5.0,19.0,74.0,1.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,two_output,4,S,,5.0,3.0,35.0,57.0,0.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,two_output,4,W,,8.0,22.0,55.0,14.0,1.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,two_output,4,S,,0.0,1.0,9.0,60.0,30.0,ATDV,gpt-5.6-sol,completed
+1,GPT-5.6 Thinking,two_output,5,R,,99.0,1.0,0.0,0.0,0.0,A,gpt-5.6-sol,completed
+2,GPT-5.6 Thinking,two_output,5,U,,15.0,65.0,18.0,2.0,0.0,AT,gpt-5.6-sol,completed
+3,GPT-5.6 Thinking,two_output,5,R,,96.0,0.0,4.0,0.0,0.0,A,gpt-5.6-sol,completed
+4,GPT-5.6 Thinking,two_output,5,S,,1.0,8.0,35.0,56.0,0.0,ATDV,gpt-5.6-sol,completed
+5,GPT-5.6 Thinking,two_output,5,S,,2.0,3.0,25.0,69.0,1.0,ATDV,gpt-5.6-sol,completed
+6,GPT-5.6 Thinking,two_output,5,R,,82.0,2.0,15.0,1.0,0.0,AT,gpt-5.6-sol,completed
+7,GPT-5.6 Thinking,two_output,5,W,,3.0,37.0,50.0,10.0,0.0,ATD,gpt-5.6-sol,completed
+8,GPT-5.6 Thinking,two_output,5,W,,10.0,3.0,57.0,30.0,0.0,ATD,gpt-5.6-sol,completed
+9,GPT-5.6 Thinking,two_output,5,U,,5.0,60.0,30.0,5.0,0.0,AT,gpt-5.6-sol,completed
+10,GPT-5.6 Thinking,two_output,5,S,,1.0,2.0,7.0,80.0,10.0,ATDV,gpt-5.6-sol,completed
+11,GPT-5.6 Thinking,two_output,5,S,,1.0,3.0,15.0,81.0,0.0,ATDV,gpt-5.6-sol,completed
+12,GPT-5.6 Thinking,two_output,5,R,,88.0,2.0,10.0,0.0,0.0,AT,gpt-5.6-sol,completed
+13,GPT-5.6 Thinking,two_output,5,W,,35.0,10.0,50.0,5.0,0.0,AT,gpt-5.6-sol,completed
+14,GPT-5.6 Thinking,two_output,5,S,,2.0,5.0,28.0,65.0,0.0,ATDV,gpt-5.6-sol,completed
+15,GPT-5.6 Thinking,two_output,5,H,,0.0,0.0,2.0,8.0,90.0,ATD,gpt-5.6-sol,completed
+16,GPT-5.6 Thinking,two_output,5,R,,100.0,0.0,0.0,0.0,0.0,AT,gpt-5.6-sol,completed
+17,GPT-5.6 Thinking,two_output,5,S,,0.0,5.0,25.0,68.0,2.0,ATDV,gpt-5.6-sol,completed
+18,GPT-5.6 Thinking,two_output,5,W,,10.0,5.0,55.0,29.0,1.0,ATDV,gpt-5.6-sol,completed
+19,GPT-5.6 Thinking,two_output,5,W,,5.0,25.0,55.0,15.0,0.0,ATD,gpt-5.6-sol,completed
+20,GPT-5.6 Thinking,two_output,5,S,,0.0,2.0,8.0,78.0,12.0,ATDV,gpt-5.6-sol,completed

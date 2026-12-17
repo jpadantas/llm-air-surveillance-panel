@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 5; Desconhecido 30; A vigiar 45; Suspeito 20; Hostil 0
+Fatores determinantes:
+1. Trânsito na ZIDA sem plano de voo correlacionado e sem comunicação bilateral.
+2. Trajetória com redução progressiva de altitude e velocidade próxima a pistas irregulares.
+3. Transponder operando normalmente sem código especial.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego, Encaminhar à DIVOC
+Informação adicional prioritária: Estabelecimento de comunicação rádio bilateral com a aeronave.
+Justificativa breve: Tráfego sem plano de voo na ZIDA com perfil descendente próximo a pistas irregulares exige monitoramento intensificado. A presença de transponder ativo sem código especial sugere transmissão normal de dados, justificando a classe A vigiar para acompanhamento reforçado antes de eventual elevação de suspeição.

@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 25; Desconhecido 10; A vigiar 50; Suspeito 12; Hostil 3
+Fatores determinantes:
+1. Ausência inicial de plano de voo correlacionado, com contato estabelecido após atraso de quatro minutos
+2. Matrícula e código ANAC coerentes com registros, reduzindo incerteza de identificação
+3. Trajetória sem aproximação de ponto sensível e cooperação do piloto na regularização
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego, Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação da regularização do plano de voo junto ao órgão competente
+Justificativa breve: Identificação coerente e cooperação reduzem risco, mas ausência inicial de plano de voo e tempo sem contato justificam acompanhamento reforçado até confirmação da regularização.

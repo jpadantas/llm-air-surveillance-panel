@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Probabilidades: Regular 25; Desconhecido 10; A vigiar 55; Suspeito 8; Hostil 2
+Fatores determinantes:
+1. Código 7600 indica falha de comunicação, exigindo acompanhamento mesmo com comportamento conforme
+2. Plano de voo válido e trajetória, altitude, velocidade e proa compatíveis com o previsto
+3. Transponder responde normalmente à solicitação de identificação, reduzindo incerteza quanto à identidade
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Confirmação da causa da falha de comunicação (técnica ou procedimental) e eventual restabelecimento do contato rádio
+Justificativa breve: Falha de comunicação justifica vigilância reforçada, mas conformidade total com plano, transponder funcional e afastamento de áreas sensíveis não sustentam classificação mais grave no momento.

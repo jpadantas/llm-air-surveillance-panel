@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 35; Desconhecido 5; A vigiar 58; Suspeito 2; Hostil 0
+Fatores determinantes:
+1. Acionamento do código 7600, indicando falha de comunicação
+2. Plano de voo válido e trajetória plenamente compatível
+3. Transponder responsivo e parâmetros de voo mantidos
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação do restabelecimento das comunicações rádio
+Justificativa breve: O tráfego está identificado e coerente com o plano, sem indícios de intenção irregular. Contudo, o código 7600 representa condição operacional que exige acompanhamento reforçado até a confirmação do restabelecimento das comunicações.

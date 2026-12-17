@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de plano de voo e de comunicação bilateral na ZIDA.
+2. Trajetória e redução de altitude/velocidade convergentes para pista irregular com histórico de ilícitos.
+3. Desaparecimento do plote radar em área com cobertura prevista.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação visual da aeronave na área ou no solo.
+Justificativa breve: A combinação de tráfego sem identificação na ZIDA, perfil de aproximação para pista irregular conhecida por ocorrências anteriores e perda de contato radar aponta para possível atividade ilícita e ocultação de intenção, enquadrando o tráfego como suspeito.

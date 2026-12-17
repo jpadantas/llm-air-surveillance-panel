@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 10; Desconhecido 0; A vigiar 30; Suspeito 60; Hostil 0
+Fatores determinantes:
+1. Alteração de destino não coordenada com o órgão de controle de tráfego aéreo
+2. Redução de altitude e velocidade com proa direcionada a região de pistas irregulares
+3. Identificação e dados cadastrais da aeronave e piloto coerentes com os registros
+Condutas recomendadas: Continuar acompanhamento | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação da autorização ou coordenação junto ao órgão de controle para a mudança de destino
+Justificativa breve: Embora a aeronave esteja identificada, a alteração de destino não coordenada combinada com perfil de descida e desaceleração em proa de região com pistas irregulares constitui combinação relevante de evidências de possível descumprimento ou atividade irregular.

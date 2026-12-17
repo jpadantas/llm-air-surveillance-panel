@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Acionamento do código 7600 (falha de comunicação via rádio).
+2. Trajetória, altitude, velocidade e proa totalmente compatíveis com o plano de voo válido.
+3. Resposta positiva ao procedimento de identificação (IDENT) solicitado pelo controle.
+Confiança: 90%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Restabelecimento do contato rádio por frequências alternativas ou meios indiretos.
+Justificativa breve: A aeronave apresenta falha de comunicação (código 7600), mas demonstra cooperação ao responder ao IDENT via transponder e mantendo estrita conformidade com o plano de voo e parâmetros previstos fora da ZIDA, justificando o acompanhamento reforçado do tráfego.

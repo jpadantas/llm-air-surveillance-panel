@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Alteração de destino realizada sem a devida coordenação com o órgão de controle.
+2. Redução de altitude e velocidade com proa direcionada a região com pistas irregulares conhecidas.
+3. Comunicação bilateral estabelecida e dados de matrícula/piloto coerentes com os registros.
+Confiança: 80%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação da autorização do órgão de controle de tráfego aéreo para a alteração de destino e coordenadas do local de pouso.
+Justificativa breve: A despeito da identificação positiva e comunicação ativa, a combinação de alteração não coordenada de rota com redução de altitude e velocidade em direção a uma área de pistas irregulares gera forte suspeita de intenção de pouso não autorizado.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 80; Desconhecido 0; A vigiar 20; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Matrícula e código ANAC informados são coerentes com os registros oficiais.
+2. Contato rádio estabelecido com piloto colaborativo e em processo de regularização com o controle.
+3. Trajetória fora da ZIDA e sem aproximação de pontos sensíveis.
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da conclusão da regularização do plano de voo pelo órgão de controle.
+Justificativa breve: A aeronave foi identificada após contato rádio, apresentando matrícula e dados ANAC válidos. O piloto acatou as instruções, justificou a decolagem de propriedade privada e iniciou a regularização junto ao controle de tráfego aéreo, sem apresentar trajetória de risco ou aproximação de áreas sensíveis.

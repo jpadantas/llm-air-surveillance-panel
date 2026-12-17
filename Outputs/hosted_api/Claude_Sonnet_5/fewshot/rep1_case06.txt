@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 20; Desconhecido 10; A vigiar 55; Suspeito 12; Hostil 3
+Fatores determinantes:
+1. Código 7600 indica falha de comunicação, mas aeronave respondeu à solicitação de identificação do transponder
+2. Trajetória, altitude, velocidade e proa compatíveis com plano de voo válido
+3. Voo fora da ZIDA e distante de pontos sensíveis
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação de tentativa de reestabelecimento de comunicação por outros meios (relé, luz, procedimento padrão NORDO)
+Justificativa breve: Código 7600 sugere falha de rádio, não hostilidade; cumprimento do plano e resposta ao transponder reduzem risco, mas ausência de voz exige monitoramento até normalização.

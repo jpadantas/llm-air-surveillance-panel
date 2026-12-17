@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Desvio temporário informado pelo piloto e justificado por meteorologia severa confirmada pelo controle
+2. Retorno gradual à rota prevista
+3. Comunicação, transponder e altitude normais
+Confiança: 98%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do retorno completo à rota prevista
+Justificativa breve: O desvio possui justificativa meteorológica confirmada, foi comunicado e está sendo corrigido. Os demais parâmetros permanecem normais, sem irregularidade relevante no momento.

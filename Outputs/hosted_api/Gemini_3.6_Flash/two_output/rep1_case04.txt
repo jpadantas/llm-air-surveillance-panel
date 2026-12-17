@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 10; A vigiar 30; Suspeito 60; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral dentro da ZIDA.
+2. Perfil de voo com redução progressiva de altitude e velocidade.
+3. Aproximação de região com histórico de pistas irregulares.
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de comunicação rádio bilateral com a aeronave.
+Justificativa breve: O tráfego ingressou na ZIDA sem plano de voo ou contato rádio, apresentando perfil compatível com aproximação para pouso em região de pistas irregulares. A combinação entre localização, ausência de identificação e trajetória descendente justifica a classificação como suspeito.

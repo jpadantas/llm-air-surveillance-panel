@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 1; Desconhecido 8; A vigiar 35; Suspeito 56; Hostil 0
+Fatores determinantes:
+1. Ausência verificada de plano de voo correlacionado e de comunicação bilateral
+2. Primeiro plote dentro da ZIDA, com aproximação de região de pistas irregulares
+3. Redução progressiva de altitude e velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória para confirmar ou afastar alinhamento e possível pouso em pista irregular
+Justificativa breve: A combinação de falta de correlação e comunicação, surgimento na ZIDA e perfil de aproximação com redução de altitude e velocidade indica possível atividade irregular. O transponder normal e a ausência de confirmação de destino impedem classificação hostil.

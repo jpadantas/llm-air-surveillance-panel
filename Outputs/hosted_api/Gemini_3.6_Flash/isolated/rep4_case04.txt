@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral dentro da ZIDA.
+2. Trajetória com redução progressiva de altitude e velocidade em direção a região com pistas irregulares.
+3. Transponder em operação normal sem código especial, insuficiente para descaracterizar a irregularidade.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de comunicação rádio bilateral ou identificação visual da aeronave.
+Justificativa breve: A entrada na ZIDA sem identificação ou contato rádio, associada ao perfil de descida e desaceleração em direção a uma área de pistas irregulares, apresenta uma combinação consistente de evidências de potencial atividade irregular ou descumprimento das normas de circulação aérea.

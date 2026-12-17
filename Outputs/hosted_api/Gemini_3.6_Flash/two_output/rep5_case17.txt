@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 15; Suspeito 70; Hostil 10
+Fatores determinantes:
+1. Desligamento do transponder após o início do acompanhamento
+2. Proa alinhada a ponto militar sensível com altitude decrescente
+3. Ausência de plano de voo correlacionado e de contato rádio
+Condutas recomendadas: Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de contato rádio na frequência de emergência para verificação de intenções
+Justificativa breve: O desligamento intencional do transponder durante o acompanhamento, somado à altitude decrescente em rota direta para uma unidade militar sensível e à ausência de plano de voo e comunicação, caracteriza forte indício de ocultação de intenção e atividade irregular.

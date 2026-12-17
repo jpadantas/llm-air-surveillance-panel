@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Probabilidades: Regular 25; Desconhecido 5; A vigiar 60; Suspeito 8; Hostil 2
+
+Fatores determinantes:
+1. Código 7600 indica falha de comunicações, exigindo acompanhamento reforçado mesmo com demais parâmetros nominais
+2. Plano de voo válido, trajetória, altitude, velocidade e proa compatíveis com o previsto
+3. Transponder respondeu normalmente à identificação solicitada e voo fora da ZIDA, afastado de pontos sensíveis
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+
+Informação adicional prioritária: Confirmação de tentativas de reestabelecimento de comunicação (luz, sinais visuais, frequência guarda) e evolução contínua da trajetória até pouso ou normalização.
+
+Justificativa breve: Emergência de comunicação declarada (7600) demanda vigilância contínua por procedimento padrão, apesar de todos os demais parâmetros (plano, trajetória, transponder, localização) serem consistentes e não indicarem irregularidade intencional.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 85; Desconhecido 2; A vigiar 12; Suspeito 1; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e trajetória compatível
+2. Transponder responde à solicitação de identificação
+3. Parâmetros planejados mantidos e voo afastado de áreas sensíveis
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da condição de comunicação indicada pelo código 7600
+Justificativa breve: O tráfego está identificado e coerente com o plano, sem desvios ou aproximação de áreas relevantes. O código 7600 requer acompanhamento e registro, mas, isoladamente, não indica atividade suspeita.

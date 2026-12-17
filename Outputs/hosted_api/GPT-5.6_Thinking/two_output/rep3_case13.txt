@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 30; Desconhecido 10; A vigiar 55; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado
+2. Identificação coerente com os registros e contato rádio estabelecido
+3. Cooperação com o controle, sem aproximação de ponto sensível
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da regularização do voo pelo órgão de controle
+Justificativa breve: A identificação coerente, a cooperação do piloto e a trajetória sem aproximação sensível reduzem a suspeição. Contudo, a falta de correlação com plano de voo exige acompanhamento até a confirmação da regularização.

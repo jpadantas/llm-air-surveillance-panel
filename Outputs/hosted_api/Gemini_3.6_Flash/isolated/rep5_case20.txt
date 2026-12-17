@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Descumprimento das ordens da interceptação e execução de manobras evasivas.
+2. Alteração de proa em direção a ponto sensível sem identificação ou plano de voo.
+3. Ausência de comunicação com os órgãos de controle e ausência de marcas de nacionalidade/matrícula.
+Confiança: 90%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Resposta do piloto na frequência internacional de emergência (121.5 MHz)
+Justificativa breve: A combinação de ausência de identificação e plano de voo com a não obediência às ordens de interceptação, manobras evasivas e proa para ponto sensível evidencia descumprimento deliberado e ocultação de intenção, justificando a classificação como suspeito.

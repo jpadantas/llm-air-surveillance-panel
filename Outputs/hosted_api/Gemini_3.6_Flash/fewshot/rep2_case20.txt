@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 10; Suspeito 75; Hostil 15
+Fatores determinantes:
+1. Recusa em cumprir ordens da defesa aérea e execução de manobras evasivas
+2. Ausência de identificação (matrícula/bandeira), plano de voo e comunicação
+3. Alteração de proa direcionada a ponto sensível
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação visual de armamento ou de ação hostil direta
+Justificativa breve: A ausência de identificação e plano de voo, associada à desobediência às determinações do interceptador, manobras evasivas e aproximação de ponto sensível, indica descumprimento deliberado e ocultação de intenção. Sem evidência explícita de ataque ou agressão direta, a classificação adequada é suspeito.

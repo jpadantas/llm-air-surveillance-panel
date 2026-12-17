@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 15; Suspeito 60; Hostil 20
+
+Fatores determinantes:
+1. Código 7500 ativo e confirmado após solicitação de verificação, indicando possível interferência ilícita a bordo.
+2. Alteração de proa sem coordenação combinada com ausência total de resposta às tentativas de comunicação.
+3. Aproximação de área densamente povoada e de infraestrutura crítica, aumentando a relevância operacional da ocorrência.
+
+Condutas recomendadas: Encaminhar à DIVOC; Recomendar medida de averiguação; Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação visual/interceptação para verificar se há sinais de coação, manobras evasivas ou indícios de ação deliberada contra a aeronave ou de terceiros a bordo.
+
+Justificativa breve: Código 7500 persistente, silêncio de rádio e desvio não coordenado perto de infraestrutura crítica configuram padrão fortemente indicativo de interferência ilícita, exigindo resposta urgente, mas sem confirmação explícita de ato hostil consumado.

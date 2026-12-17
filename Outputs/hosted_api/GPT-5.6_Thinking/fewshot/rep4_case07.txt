@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 65; A vigiar 20; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio
+2. Voo no interior da ZIDA
+3. Trajetória estável, afastando-se de pontos sensíveis e sem pistas irregulares conhecidas na direção atual
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC
+Informação adicional prioritária: Identificação positiva da aeronave por contato rádio
+Justificativa breve: A falta de correlação e comunicação impede identificação positiva. Contudo, trajetória paralela à fronteira, afastamento de pontos sensíveis e parâmetros estáveis não fornecem evidências suficientes de atividade suspeita.

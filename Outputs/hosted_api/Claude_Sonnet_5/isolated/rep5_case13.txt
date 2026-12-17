@@ -1,0 +1,11 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Ausência inicial de plano de voo correlacionado, com regularização posterior pelo próprio piloto
+2. Contato estabelecido em curto intervalo (quatro minutos), com matrícula e código ANAC coerentes
+3. Trajetória sem aproximação de ponto sensível, fora da ZIDA
+
+Confiança: 65%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação formal da regularização do plano de voo junto ao órgão de controle
+Justificativa breve: Dados coerentes e cooperação do piloto reduzem suspeita, mas a ausência inicial de plano de voo ainda exige confirmação documental antes de classificar como regular.

@@ -1,0 +1,10 @@
+Classificação: Regular
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia com órgão de controle
+2. Comunicação bilateral normal e transponder compatível
+3. Alterações de proa/altitude coerentes com missão autorizada e acompanhamento contínuo desde a decolagem
+
+Confiança: 95%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação de encerramento da missão e retorno/pouso conforme previsto
+Justificativa breve: Todos os elementos disponíveis (identificação, comunicação, plano, transponder e acompanhamento) são consistentes e coerentes, não havendo indícios de irregularidade.

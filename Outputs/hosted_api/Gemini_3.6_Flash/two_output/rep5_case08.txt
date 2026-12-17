@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 15; Desconhecido 0; A vigiar 55; Suspeito 30; Hostil 0
+Fatores determinantes:
+1. Alteração de destino informada pelo piloto sem prévia coordenação com o órgão de controle.
+2. Trajetória com redução de altitude e velocidade em direção a região com pistas irregulares.
+3. Aeronave e piloto positivamente identificados e em contato rádio bilateral.
+Condutas recomendadas: Continuar acompanhamento | Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação da autorização do órgão de controle de tráfego aéreo para a mudança de destino.
+Justificativa breve: Apesar da identificação positiva e da comunicação estabelecida, a alteração de rota não coordenada associada ao perfil de descida em direção a uma área com pistas irregulares requer vigilância reforçada até o esclarecimento do plano com o controle aéreo.

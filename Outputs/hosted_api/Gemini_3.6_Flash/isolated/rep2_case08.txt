@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Alteração de destino iniciada sem prévia coordenação com o órgão de controle.
+2. Proa e perfil de voo (redução de altitude e velocidade) direcionados a região de pistas irregulares.
+3. Matrícula e dados do piloto coerentes com comunicação bilateral mantida.
+Confiança: 80%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da coordenação e autorização do novo destino junto ao órgão de controle de tráfego aéreo.
+Justificativa breve: A aeronave está identificada e mantém contato verbal, mas iniciou alteração de rota e descida em direção a uma área de risco sem a devida coordenação do controle, exigindo monitoramento reforçado para esclarecer a intenção do voo.

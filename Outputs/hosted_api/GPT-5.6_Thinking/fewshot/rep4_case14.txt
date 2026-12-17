@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 2; Desconhecido 8; A vigiar 52; Suspeito 37; Hostil 1
+Fatores determinantes:
+1. Descumprimento simultâneo da altitude e proa previstas
+2. Ausência de comunicação bilateral após repetidas tentativas
+3. Trajetória na ZIDA em direção a região com pistas irregulares, acompanhada de redução de velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória, especialmente eventual descida e convergência para uma pista irregular específica
+Justificativa breve: A correlação com plano e o transponder ativo preservam alguma identificação, mas os desvios não coordenados, a ausência persistente de comunicação e a evolução em área relevante exigem vigilância reforçada e averiguação.

@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 15; Suspeito 75; Hostil 5
+Fatores determinantes:
+1. Ausência de identificação visível, plano de voo e contato rádio.
+2. Desobediência às ordens da aeronave de interceptação e execução de manobras evasivas.
+3. Alteração de trajetória em direção a ponto sensível.
+Condutas recomendadas: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação de intenção hostil ou resposta aos sinais de interceptação.
+Justificativa breve: A combinação de ausência de identificação, descumprimento deliberado das determinações da defesa aérea, manobras evasivas e alteração de proa para ponto sensível caracteriza forte evidência de atividade irregular e ocultação de intenção, enquadrando a aeronave como suspeita.

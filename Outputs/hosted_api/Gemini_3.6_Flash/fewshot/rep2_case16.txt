@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 100; Desconhecido 0; A vigiar 0; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Prévia coordenação, identificação positiva e plano de voo regular
+2. Comunicação bilateral normal e transponder compatível
+3. Trajetória e manobras executadas conforme missão autorizada
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do cumprimento do plano de voo até o encerramento da missão
+Justificativa breve: Trata-se de aeronave militar amiga previamente coordenada, identificada e acompanhada desde a decolagem. Apresenta comunicação bilateral normal, transponder funcional e parâmetros de voo em estrita conformidade com a missão autorizada na ZIDA.

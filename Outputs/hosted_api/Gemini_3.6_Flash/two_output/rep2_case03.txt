@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular [90]; Desconhecido [0]; A vigiar [10]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Desvio de proa justificado por meteorologia severa confirmada pelo controle
+2. Plano de voo válido e início de retorno gradual à aerovia
+3. Comunicação bilateral mantida com transponder e altitude normais
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do reingresso completo na rota prevista
+Justificativa breve: Tráfego identificado com plano de voo válido. O desvio temporário foi devidamente comunicado, motivado por meteorologia severa confirmada pelo órgão de controle e o reingresso na rota já foi iniciado, mantendo-se os parâmetros de voo e comunicação normais.

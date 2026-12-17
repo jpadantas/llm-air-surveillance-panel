@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Fatores determinantes:
+1. Aeronave não correlacionada com plano de voo após três minutos
+2. Ausência de comunicação com os órgãos de controle consultados
+3. Trajetória estável, fora da ZIDA e afastada de pontos sensíveis
+Confiança: 90%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da existência e dos dados do plano de voo
+Justificativa breve: A identificação permanece inconclusiva, mas a trajetória constante, o transponder normal e a localização fora de áreas relevantes não fornecem evidências suficientes de comportamento suspeito.

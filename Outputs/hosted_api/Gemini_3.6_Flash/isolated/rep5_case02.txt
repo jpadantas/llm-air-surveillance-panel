@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e de contato rádio.
+2. Transponder operando normalmente sem código especial.
+3. Trajetória constante fora da ZIDA e afastada de pontos sensíveis.
+Confiança: 85%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Estabelecimento de comunicação rádio com a aeronave.
+Justificativa breve: O tráfego não está positivamente identificado devido à falta de plano de voo e de comunicação. Contudo, a operação fora da ZIDA, o transponder normal e os parâmetros estáveis afastam evidências de conduta suspeita no momento, adequando-se à classe de tráfego desconhecido.

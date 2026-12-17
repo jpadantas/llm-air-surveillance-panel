@@ -27,6 +27,7 @@ Seven large language models (three hosted, four run locally with Ollama) and fiv
 | `Code/run_two_output.py`, `Code/analysis_two_output.py` | Run and summarize the two-output prompt on the local models |
 | `Code/run_followups.py`, `Code/analysis_followups.py` | Run the English and worked-example variants and compare all prompt conditions |
 | `Code/run_hosted_api.py`, `Code/run_hosted_api.ipynb`, `Code/analysis_hosted_api.py` | Run the hosted models through their APIs in the same design (Colab notebook included) and summarize them |
+| `Data/hosted_api_labels.csv`, `Outputs/hosted_api/` | Labels, probabilities, actions, and raw answers of the hosted models through their APIs (3 models x 4 conditions x 5 runs x 20 cases), with run settings and the summary |
 | `Data/followup_labels.csv`, `Outputs/followups/` | Labels and raw answers from the English and worked-example runs (4 models x 2 variants x 5 runs x 20 cases) |
 | `Data/two_output_labels.csv`, `Outputs/two_output/` | Labels, probabilities, actions, and raw answers from the two-output prompt (4 models x 5 runs x 20 cases) |
 | `analysis_output.txt` | Output of `Code/analysis.py` |
@@ -106,7 +107,7 @@ python Code/analysis_followups.py
 
 ## Hosted models through their APIs
 
-`Code/run_hosted_api.py` repeats the hosted runs through the providers' APIs, five times per condition, with the same system prompts and messages as the local runs: `isolated`, `batch`, `two_output`, and `fewshot`. The `fewshot` condition gives each case and repetition the same three worked examples as the local runs (`fewshot_system()` in `Code/run_followups.py`). Sampling stays at each provider's defaults, as in the July web chats, and the APIs take no seed. Gemini 2.5 Flash is no longer served, so Gemini 3.5 Flash replaces it. Answers that are already saved are never requested again. Keys are read from the environment variables `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and `GEMINI_API_KEY`.
+`Code/run_hosted_api.py` repeats the hosted runs through the providers' APIs, five times per condition, with the same system prompts and messages as the local runs: `isolated`, `batch`, `two_output`, and `fewshot`. The `fewshot` condition gives each case and repetition the same three worked examples as the local runs (`fewshot_system()` in `Code/run_followups.py`). Sampling stays at each provider's defaults, as in the July web chats, and the APIs take no seed. Gemini 2.5 Flash is no longer served, so Gemini 3.6 Flash (`gemini-3.6-flash`) replaces it. Answers that are already saved are never requested again. Keys are read from the environment variables `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and `GEMINI_API_KEY`.
 
 The easiest way to run it is the notebook `Code/run_hosted_api.ipynb` in Google Colab, with the keys stored as Colab secrets. From a terminal:
 
@@ -117,6 +118,8 @@ python Code/run_hosted_api.py --step pilot    # one call per model and condition
 python Code/run_hosted_api.py --step run      # all missing calls
 python Code/analysis_hosted_api.py            # writes Data/hosted_api_labels.csv and the summary
 ```
+
+The runs reported in the paper were made on 17 December 2026 from commit `0058730` and are in `Outputs/hosted_api/` (1,200 answers, none truncated or unreadable). `run_info.json` records the model ids, prompt hashes, package versions and sessions. Claude and GPT ran in one results folder. Gemini ran in a second folder after an earlier attempt stopped when the account ran out of credit, and that attempt is not used. `hosted_api_labels.csv` has `case, model, condition, rep, label, confidence, p_R, p_U, p_W, p_S, p_H, actions, model_api, stop`. The summary is in `Outputs/hosted_api/analysis_hosted_api_output.txt`.
 
 ## License
 

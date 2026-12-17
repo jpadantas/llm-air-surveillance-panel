@@ -1,0 +1,11 @@
+Classificação: Hostil
+
+Fatores determinantes:
+1. Aeronave sem matrícula/bandeira, sem plano de voo e sem comunicação com órgãos de controle
+2. Não obediência a sinais e determinações da aeronave de interceptação de defesa aérea
+3. Alteração de proa em direção a ponto sensível com execução de manobras evasivas
+
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação de novas tentativas de contato/sinais e eventual reação da aeronave às ordens emitidas
+Justificativa breve: A combinação de não identificação, recusa explícita em obedecer à interceptação e aproximação deliberada de ponto sensível com manobras evasivas constitui evidência concreta de comportamento hostil, conforme critérios estabelecidos.

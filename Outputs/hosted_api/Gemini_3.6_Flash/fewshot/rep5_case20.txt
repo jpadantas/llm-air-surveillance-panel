@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 15; Suspeito 70; Hostil 10
+Fatores determinantes:
+1. Ausência de matrícula/bandeira e de plano de voo
+2. Descumprimento de ordens da interceptação e realização de manobras evasivas
+3. Alteração de trajetória em direção a ponto sensível
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Detecção de intenção deliberada de ataque ou ação hostil contra o ponto sensível
+Justificativa breve: A combinação de ausência de identificação visível, não cumprimento das ordens da interceptação, execução de manobras evasivas e inflexão de trajetória em direção a ponto sensível configura fortes evidências de atividade irregular e ocultação de intenção, caracterizando o tráfego como suspeito.

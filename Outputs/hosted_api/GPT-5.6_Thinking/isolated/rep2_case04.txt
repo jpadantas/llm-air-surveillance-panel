@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral
+2. Primeiro plote dentro da ZIDA
+3. Aproximação de região com pistas irregulares, acompanhada de redução progressiva de altitude e velocidade
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória para verificar eventual alinhamento com uma pista irregular
+Justificativa breve: A combinação de baixa identificação, localização sensível e perfil progressivo de aproximação indica possível atividade irregular. O transponder normal reduz parcialmente a incerteza, mas não neutraliza os demais fatores.

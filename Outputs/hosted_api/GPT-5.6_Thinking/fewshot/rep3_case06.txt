@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 82; Desconhecido 3; A vigiar 15; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e trajetória compatível
+2. Transponder operante, com resposta à solicitação de identificação
+3. Código 7600 indicando falha de comunicação
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação do restabelecimento da comunicação rádio
+Justificativa breve: Apesar da falha de comunicação indicada pelo código 7600, o tráfego permanece coerente com o plano, responde pelo transponder e está fora da ZIDA e de áreas sensíveis, sem outros indícios de irregularidade.

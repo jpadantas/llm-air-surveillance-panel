@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência verificada de plano de voo, comunicação e identificação aparente
+2. Desobediência aos sinais e determinações da aeronave de defesa aérea
+3. Mudança de proa para ponto sensível acompanhada de manobras evasivas
+Confiança: 95%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória da aeronave em relação ao ponto sensível
+Justificativa breve: A combinação de não identificação, ausência de coordenação, desobediência à interceptação e manobras evasivas em direção a ponto sensível indica possível atividade irregular, sem evidência explícita suficiente de ação hostil.

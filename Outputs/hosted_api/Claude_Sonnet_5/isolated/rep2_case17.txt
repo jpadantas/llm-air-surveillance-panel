@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio, combinada com desligamento do transponder após início do acompanhamento (possível ocultação de intenção)
+2. Trajetória com proa constante alinhada a unidade militar sensível, com altitude decrescente inferior a 15.000 pés, sugerindo aproximação deliberada
+3. Combinação de múltiplas inconsistências simultâneas (identificação, comunicação, transponder e trajetória) reforça o padrão irregular
+
+Confiança: 75%
+
+Conduta recomendada: Recomendar medida de averiguação
+
+Informação adicional prioritária: Confirmação de tentativa de contato rádio nas frequências de emergência e resposta da aeronave, além de histórico recente de contato por radar primário após perda do transponder.
+
+Justificativa breve: A combinação de perda de transponder, ausência de identificação/comunicação e trajetória convergente e descendente sobre instalação sensível configura padrão de risco que ultrapassa simples desconhecimento, exigindo averiguação imediata.

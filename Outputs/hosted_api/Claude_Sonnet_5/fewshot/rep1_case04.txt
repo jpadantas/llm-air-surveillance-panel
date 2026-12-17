@@ -1,0 +1,12 @@
+Classificação: A vigiar
+Probabilidades: Regular 5; Desconhecido 25; A vigiar 45; Suspeito 25; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral dentro da ZIDA
+2. Trajetória convergente para região de pistas irregulares conhecidas
+3. Redução progressiva de altitude e velocidade compatível com aproximação para pouso
+
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego, Encaminhar à DIVOC
+
+Informação adicional prioritária: Confirmação visual ou radar da continuidade da trajetória e destino final (pouso efetivo ou desvio)
+
+Justificativa breve: Combinação de ausência de identificação, localização sensível e padrão de aproximação exige vigilância reforçada, mas não há evidência direta de intenção hostil ou irregularidade confirmada.

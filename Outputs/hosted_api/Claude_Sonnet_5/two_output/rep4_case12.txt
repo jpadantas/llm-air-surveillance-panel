@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Probabilidades: Regular 30; Desconhecido 5; A vigiar 55; Suspeito 8; Hostil 2
+Fatores determinantes:
+1. Plano de voo válido, comunicação bilateral e rota/proa/velocidade compatíveis
+2. Falha de transponder (altitude incorreta) confirmada pelo piloto, com check executado
+3. Radar primário mantém acompanhamento normal, mas controle optou por separação adicional por precaução
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Resultado do check de transponder e confirmação de correção/persistência da falha de altitude
+Justificativa breve: Inconsistência técnica explicada e corroborada por comunicação e radar primário, mas falha de altitude ainda não normalizada justifica acompanhamento reforçado antes de classificar como Regular.

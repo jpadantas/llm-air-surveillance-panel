@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Desvio persistente de aproximadamente 35 graus, sem retorno à aerovia
+2. Aproximação de região com pistas irregulares
+3. Redução simultânea de altitude e velocidade
+Confiança: 84%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da situação meteorológica na rota e na região do desvio
+Justificativa breve: Embora haja plano válido e comunicação bilateral, a combinação de desvio persistente, meteorologia não confirmada, aproximação de pistas irregulares e redução de altitude e velocidade exige acompanhamento reforçado, sem evidência suficiente para classificação como suspeito.

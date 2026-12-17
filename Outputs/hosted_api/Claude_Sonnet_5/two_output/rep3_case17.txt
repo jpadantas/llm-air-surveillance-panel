@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 10; A vigiar 20; Suspeito 55; Hostil 15
+Fatores determinantes:
+1. Ausência de plano de voo e de contato rádio, combinada com desligamento do transponder após início do acompanhamento
+2. Proa persistentemente alinhada a unidade militar sensível, com altitude baixa e em declínio
+3. Aproximação deliberada de ponto sensível sem identificação, configurando possível ocultação de intenção
+
+Condutas recomendadas: Recomendar medida de averiguação; Encaminhar à DIVOC; Continuar acompanhamento
+Informação adicional prioritária: Confirmação de tentativa de contato rádio (sucesso/insucesso) e resposta da aeronave, ou correlação com plano de voo em bases adicionais
+Justificativa breve: Combinação de perda de transponder, ausência de identificação e trajetória convergente com altitude decrescente sobre instalação sensível configura padrão de risco elevado, insuficiente ainda para confirmar hostilidade.

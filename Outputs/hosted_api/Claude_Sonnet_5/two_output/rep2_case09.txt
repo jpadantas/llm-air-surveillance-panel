@@ -1,0 +1,14 @@
+Classificação: Desconhecido
+
+Probabilidades: Regular 10; Desconhecido 50; A vigiar 32; Suspeito 7; Hostil 1
+
+Fatores determinantes:
+1. Sem correlação com plano de voo e não reconhecido por órgãos adjacentes
+2. Falha intermitente de transponder com possível causa técnica, fora de área sensível
+3. Proa e velocidade estáveis, sem indício de manobra evasiva ou aproximação de ponto sensível
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+
+Informação adicional prioritária: Confirmação se há plano de voo apresentado em outro órgão ou identificação por contato rádio
+
+Justificativa breve: Ausência de correlação e identificação gera incerteza, mas trajetória estável e local sem relevância reduzem indício de irregularidade grave; falha técnica é explicação plausível para o transponder.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 100; Desconhecido 0; A vigiar 0; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e integralmente cumprido
+2. Comunicação bilateral normal estabelecida com o ACC
+3. Transponder operando normalmente dentro de aerovia
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Nenhuma informação adicional necessária
+Justificativa breve: Tráfego plenamente identificado, com plano de voo válido, comunicação normal e parâmetros de voo coerentes dentro de aerovia, sem apresentar qualquer indício de irregularidade.

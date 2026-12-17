@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de plano de voo e de comunicação bilateral no interior da ZIDA.
+2. Perfil de descida e desaceleração com trajetória direcionada a região de pistas irregulares.
+3. Primeiro plote radar detectado já dentro da ZIDA sem identificação prévia.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de comunicação rádio bilateral com a aeronave.
+Justificativa breve: A ausência de plano de voo e comunicação na ZIDA, combinada com a aproximação e perfil de descida em direção a uma região de pistas irregulares, configura um quadro consistente com tráfego suspeito, não obstante a operação normal do transponder.

@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Transponder transmite altitude incorreta, falha ainda não plenamente sanada apesar da explicação do piloto
+2. Plano de voo válido, comunicação bilateral e rota/proa/velocidade compatíveis reduzem a gravidade da anomalia
+3. Radar primário confirma posição, mas a separação adicional aplicada indica prudência operacional ainda necessária
+
+Confiança: 72%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação da correção ou persistência da falha do transponder nas próximas atualizações
+
+Justificativa breve: Anomalia técnica explicada e corroborada por comunicação e radar primário, mas a inconsistência do transponder ainda não está totalmente resolvida, justificando acompanhamento reforçado sem indícios de irregularidade grave.

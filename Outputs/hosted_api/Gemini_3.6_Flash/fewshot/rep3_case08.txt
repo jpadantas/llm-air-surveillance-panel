@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 10; Desconhecido 0; A vigiar 30; Suspeito 60; Hostil 0
+Fatores determinantes:
+1. Alteração de destino não coordenada com o controle de tráfego aéreo
+2. Proa direcionada para região com pistas irregulares conhecidas
+3. Início de redução de altitude e velocidade
+Condutas recomendadas: Registrar o tráfego, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação da autorização ou coordenação da alteração de destino junto ao órgão ATC
+Justificativa breve: A alteração de destino sem coordenação prévia, aliada à nova proa para área de pistas irregulares e ao perfil de descentralização (redução de altitude e velocidade), compõe uma combinação relevante de evidências de possível descumprimento e intenção não autorizada.

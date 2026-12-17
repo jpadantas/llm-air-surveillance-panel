@@ -1,0 +1,12 @@
+Classificação: Hostil
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 2; Suspeito 13; Hostil 85
+Fatores determinantes:
+1. Recusa explícita em obedecer aos sinais e determinações da aeronave de defesa aérea
+2. Alteração de proa em direção a ponto sensível combinada com manobras evasivas
+3. Ausência total de identificação (matrícula, bandeira, plano de voo e comunicação)
+
+Condutas recomendadas: Encaminhar à DIVOC; Recomendar medida de averiguação; Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação da natureza do ponto sensível e detalhes das manobras evasivas (padrão, intensidade, reação a comandos adicionais)
+
+Justificativa breve: A combinação de não identificação, desobediência explícita a comandos de defesa aérea e manobra em direção a alvo sensível com evasão caracteriza evidência explícita de ameaça, conforme critério para classificação como Hostil.

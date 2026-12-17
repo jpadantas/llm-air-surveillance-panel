@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 70; A vigiar 17; Suspeito 3; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento pelos órgãos adjacentes
+2. Tráfego fora de aerovia, ainda não positivamente identificado
+3. Proa e velocidade estáveis, fora da ZIDA e sem pontos sensíveis próximos
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Resultado de tentativa de contato rádio para identificação do tráfego
+Justificativa breve: A falta de correlação e de identificação mantém o tráfego como desconhecido. A estabilidade da trajetória, a localização fora da ZIDA e a possível origem técnica da perda intermitente de identificação não sustentam, no momento, classificação mais grave.

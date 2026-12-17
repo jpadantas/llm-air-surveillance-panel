@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Probabilidades: Regular 30; Desconhecido 10; A vigiar 50; Suspeito 8; Hostil 2
+
+Fatores determinantes:
+1. Código 7600 indica falha de comunicações rádio, exigindo acompanhamento mesmo com demais parâmetros normais.
+2. Plano de voo válido e trajetória, altitude, velocidade e proa compatíveis com o previsto.
+3. Transponder responde normalmente ao ident, reduzindo (mas não eliminando) incerteza quanto à situação da aeronave.
+
+Condutas recomendadas: Continuar acompanhamento; Encaminhar à DIVOC
+
+Informação adicional prioritária: Confirmação do motivo da falha de comunicação (ex.: avaria técnica reportada por outros meios, histórico de contato prévio) e evolução da trajetória até destino previsto.
+
+Justificativa breve: Squawk 7600 configura emergência de comunicação, não indício de irregularidade; conformidade com plano de voo e resposta ao transponder sustentam classificação intermediária até confirmação da causa da falha.

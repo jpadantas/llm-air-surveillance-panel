@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido com transponder e altitude normais
+2. Desvio motivado por meteorologia severa confirmada pelo órgão de controle
+3. Comunicação rádio mantida e início do retorno à rota prevista
+Confiança: 95%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do reingresso completo na aerovia planejada
+Justificativa breve: O desvio de rota apresenta justificativa legítima e confirmada pelo órgão de controle em razão de condições meteorológicas severas. A manutenção do contato rádio, a normalidade dos equipamentos de bordo e o retorno gradual à trajetória prevista confirmam a regularidade da operação.

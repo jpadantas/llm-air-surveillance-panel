@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 70; Desconhecido 0; A vigiar 30; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido com trajetória, altitude, velocidade e proa totalmente compatíveis.
+2. Resposta adequada do transponder (IDENT) às solicitações do controle sob código 7600.
+3. Operação realizada fora da ZIDA e afastada de pontos sensíveis.
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Restabelecimento do contato rádio ou confirmação de comunicação por meio alternativo.
+Justificativa breve: Tráfego identificado e em conformidade com o plano de voo aprovado. O acionamento do código 7600 justifica a falha de comunicação, enquanto a resposta ao comando IDENT confirma o cumprimento de procedimentos de contingência, sem indícios de irregularidade intencional ou ameaça.

@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 25; Suspeito 70; Hostil 0
+Fatores determinantes:
+1. Descumprimento da altitude e proa previstas no plano de voo correlacionado.
+2. Ausência de comunicação bilateral após repetidas tentativas.
+3. Trajetória na ZIDA em direção a região de garimpos com redução de velocidade.
+Condutas recomendadas: Encaminhar à DIVOC | Recomendar medida de averiguação | Continuar acompanhamento
+Informação adicional prioritária: Esclarecimento do motivo do desvio de rota/altitude e da falha de comunicação.
+Justificativa breve: O descumprimento das condições do plano de voo, somado à ausência de contato rádio e ao perfil de voo na ZIDA direcionando-se com redução de velocidade para área de pistas irregulares, gera suspeição relevante de atividade irregular.

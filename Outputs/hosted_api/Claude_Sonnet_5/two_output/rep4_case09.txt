@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Probabilidades: Regular 10; Desconhecido 30; A vigiar 45; Suspeito 12; Hostil 3
+Fatores determinantes:
+1. Falta de correlação com plano de voo e desconhecimento por órgãos adjacentes
+2. Perda intermitente de transponder, atribuível a possível falha técnica
+3. Proa e velocidade estáveis, fora da ZIDA e sem pontos sensíveis próximos
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação técnica da falha do transponder e verificação adicional de plano de voo em órgãos não consultados
+Justificativa breve: Ausência de correlação e falha de transponder geram incerteza relevante, mas estabilidade de proa/velocidade e localização fora de área sensível afastam indícios de hostilidade ou intenção irregular imediata.

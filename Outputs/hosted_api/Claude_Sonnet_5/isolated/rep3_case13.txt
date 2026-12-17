@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado, ainda pendente de regularização.
+2. Contato estabelecido em tempo razoável, com matrícula e código ANAC coerentes.
+3. Trajetória sem aproximação de ponto sensível, reduzindo indícios de intenção irregular.
+
+Confiança: 65%
+
+Conduta recomendada: Registrar/TADREL
+
+Informação adicional prioritária: Confirmação da efetiva regularização do plano de voo junto ao órgão de controle.
+
+Justificativa breve: Cooperação do piloto e dados coerentes reduzem suspeita, mas a falta de plano correlacionado ainda exige acompanhamento até confirmação da regularização.

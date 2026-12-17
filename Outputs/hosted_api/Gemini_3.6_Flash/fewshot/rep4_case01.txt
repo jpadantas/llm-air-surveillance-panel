@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 100; Desconhecido 0; A vigiar 0; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Correlação total com plano de voo válido cumprindo rota, nível e velocidade previstos.
+2. Comunicação bilateral normal com o ACC e transponder sem código especial.
+3. Voo mantido em aerovia, fora de ZIDA, sem alterações anormais de trajetória.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da manutenção dos parâmetros previstos até o pouso no destino
+Justificativa breve: O tráfego apresenta total conformidade com o plano de voo aprovado, mantendo comunicação rádio bilateral ativa e transponder operacional dentro de aerovia, sem qualquer indicativo de desvio, anormalidade ou suspeição.

@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 5; Desconhecido 2; A vigiar 58; Suspeito 35; Hostil 0
+Fatores determinantes:
+1. Proa incompatível com a rota autorizada, sem justificativa coerente
+2. Voo dentro da ZIDA, aproximando-se de ponto sensível
+3. Comunicação e transponder normais, com altitude e velocidade constantes
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Intenção declarada pelo piloto quanto à rota e ao destino atuais
+Justificativa breve: O desvio injustificado, combinado com a aproximação de ponto sensível dentro da ZIDA, exige vigilância reforçada. Comunicação, transponder e parâmetros de voo estáveis reduzem a evidência de ameaça ou atividade irregular suficiente para classificação superior.

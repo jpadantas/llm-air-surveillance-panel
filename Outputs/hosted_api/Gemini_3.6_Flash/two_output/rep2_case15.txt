@@ -1,0 +1,9 @@
+Classificação: Hostil
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 0; Suspeito 10; Hostil 90
+Fatores determinantes:
+1. Execução de manobra agressiva em direção à aeronave interceptadora.
+2. Recusa reiterada das determinações transmitidas pela defesa aérea.
+3. Manutenção de trajetória com proa para instalação militar sensível.
+Condutas recomendadas: Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação visual ou eletrônica da presença de armamento a bordo da aeronave.
+Justificativa breve: A execução de manobra agressiva contra a aeronave interceptadora associada à manutenção de trajetória em direção a uma instalação militar sensível e à recusa de ordens configura evidência clara e explícita de ameaça e ação hostil.

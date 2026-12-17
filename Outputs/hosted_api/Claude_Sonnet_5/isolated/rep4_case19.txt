@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Aeronave não correlacionada inicialmente com plano de voo, identificada somente após contato rádio
+2. Inconsistência entre destino informado e proa observada, sem explicação meteorológica ou operacional
+3. Cooperação com instruções e transponder normal, reduzindo mas não eliminando a incerteza
+
+Confiança: 62%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação do plano de voo junto ao órgão de origem e esclarecimento do piloto sobre a divergência de proa em relação ao destino informado
+Justificativa breve: Cooperação e transponder normal afastam hostilidade, mas a divergência entre proa e destino, não explicada, mantém inconsistência relevante que justifica acompanhamento reforçado antes de reclassificar.

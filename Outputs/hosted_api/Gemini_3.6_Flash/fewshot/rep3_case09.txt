@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 65; A vigiar 20; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e desconhecimento pelos órgãos adjacentes.
+2. Trajetória estável fora da ZIDA e sem proximidade de pontos sensíveis.
+3. Transponder com perda intermitente atribuível a falha técnica.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave para confirmação de identidade e intenção do voo.
+Justificativa breve: Tráfego não identificado e sem correlação com plano de voo, porém mantendo proa e velocidade estáveis fora da ZIDA e sem pontos sensíveis próximos. Sem evidências de ação deliberadamente ilícita ou evasiva, classifica-se preliminarmente como Desconhecido.

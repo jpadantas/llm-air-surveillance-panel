@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 2; Desconhecido 1; A vigiar 32; Suspeito 64; Hostil 1
+Fatores determinantes:
+1. Proa incompatível com a rota autorizada
+2. Ausência de justificativa coerente para o desvio
+3. Aproximação de ponto sensível dentro da ZIDA
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória após orientação para retornar à rota autorizada
+Justificativa breve: A correlação com plano, o contato rádio e o transponder normal não explicam o desvio persistente. A combinação de proa incompatível, justificativa incoerente e aproximação de ponto sensível na ZIDA sustenta suspeição, sem evidência suficiente de hostilidade.

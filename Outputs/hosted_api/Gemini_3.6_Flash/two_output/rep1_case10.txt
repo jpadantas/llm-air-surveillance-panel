@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 10; Suspeito 70; Hostil 20
+Fatores determinantes:
+1. Acionamento mantido do código transponder 7500 (interferência ilícita).
+2. Alteração de proa não coordenada aliada ao silêncio rádio.
+3. Trajetória de aproximação a infraestrutura crítica e área povoada.
+Condutas recomendadas: Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Contato visual por aeronave de interceptação para verificação das condições a bordo.
+Justificativa breve: A manutenção do código 7500 combinada com desvio não coordenado, ausência de comunicação e proximidade de infraestrutura crítica constitui forte evidência de irregularidade ou interferência ilícita, enquadrando o tráfego como suspeito e demandando encaminhamento imediato para averiguação.

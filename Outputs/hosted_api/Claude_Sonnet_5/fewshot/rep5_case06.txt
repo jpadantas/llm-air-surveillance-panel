@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular [75]; Desconhecido [15]; A vigiar [8]; Suspeito [2]; Hostil [0]
+Fatores determinantes:
+1. Código 7600 indica falha de comunicação, mas aeronave segue plano de voo válido e compatível
+2. Transponder responde adequadamente à solicitação de identificação, confirmando funcionamento normal
+3. Voo fora da ZIDA, afastado de pontos sensíveis, mantendo altitude, velocidade e proa planejadas
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Confirmação de tentativa de restabelecimento de comunicação por outros meios (ex: telefonia, relé por outra aeronave)
+Justificativa breve: Squawk 7600 com trajetória conforme plano e resposta correta à identificação é comportamento esperado em falha de rádio, sem outros indicadores de irregularidade.

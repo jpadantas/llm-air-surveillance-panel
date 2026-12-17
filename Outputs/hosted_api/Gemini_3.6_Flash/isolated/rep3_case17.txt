@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Desligamento do transponder após o início do acompanhamento
+2. Trajetória descendente alinhada diretamente a uma unidade militar sensível
+3. Ausência de plano de voo correlacionado e de contato rádio
+Confiança: 90%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Identificação visual da aeronave
+Justificativa breve: O desligamento voluntário do transponder combinado com a aproximação descendente e alinhada a uma instalação militar sensível, na ausência de comunicação ou plano de voo, configura relevante indício de ocultação de intenção e tráfego irregular.

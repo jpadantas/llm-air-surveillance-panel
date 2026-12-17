@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 30; Desconhecido 10; A vigiar 60; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo prévio ao surgir no radar após decolagem de propriedade particular.
+2. Identificação da matrícula e dados ANAC validados após contato rádio.
+3. Postura cooperativa do piloto aceitando instruções para regularização com o órgão de controle.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Confirmação da ativação e aprovação do plano de voo pelo órgão de controle.
+Justificativa breve: O tráfego iniciou voo sem plano correlacionado a partir de propriedade particular, mas estabeleceu contato, teve matrícula validada e coopera para regularização. A ausência inicial de plano exige acompanhamento reforçado até a completa regularização, embora não haja indícios de suspeição ou ameaça.

@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 10; Desconhecido 5; A vigiar 55; Suspeito 29; Hostil 1
+Fatores determinantes:
+1. Desvio persistente de aproximadamente 35 graus, sem retorno à aerovia
+2. Aproximação de região com pistas irregulares, acompanhada de redução de altitude e velocidade
+3. Justificativa meteorológica ainda não confirmada
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória para verificar se a aeronave mantém aproximação ou inicia procedimento de pouso em pista irregular
+Justificativa breve: O plano válido e a comunicação bilateral reduzem a incerteza, mas o desvio persistente, a aproximação de pistas irregulares e a redução de altitude e velocidade exigem vigilância reforçada.

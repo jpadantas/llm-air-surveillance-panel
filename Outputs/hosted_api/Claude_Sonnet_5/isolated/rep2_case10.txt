@@ -1,0 +1,15 @@
+Classificação: Hostil
+
+Fatores determinantes:
+1. Código transponder 7500 (indicativo de interferência ilícita/sequestro) ativo e confirmado após verificação
+2. Ausência total de resposta às comunicações, combinada com alteração de proa não coordenada
+3. Aproximação de área densamente povoada e infraestrutura crítica, agravando o risco operacional
+
+Confiança: 75%
+
+Conduta recomendada: Recomendar averiguação
+Outra: Acionar protocolo de interferência ilícita e considerar interceptação, conforme procedimentos de defesa aérea aplicáveis a código 7500
+
+Informação adicional prioritária: Confirmação por meios independentes (rádio, visual, dados de inteligência) sobre a natureza da emergência a bordo e se há indícios de coação aos tripulantes
+
+Justificativa breve: Código 7500 é sinal explícito e padronizado de interferência ilícita; associado à perda de comunicação, desvio não coordenado e aproximação de alvo sensível, configura evidência suficiente de ameaça ativa, exigindo resposta imediata de defesa aérea.

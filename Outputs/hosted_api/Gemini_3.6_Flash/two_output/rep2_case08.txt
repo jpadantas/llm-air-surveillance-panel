@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 0; A vigiar 35; Suspeito 60; Hostil 0
+Fatores determinantes:
+1. Alteração de destino não coordenada com o órgão de controle
+2. Proa voltada para região com pistas irregulares conhecidas
+3. Redução de altitude e velocidade em curso
+Condutas recomendadas: Continuar acompanhamento | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação de autorização ATC para a alteração de rota e destino pretendido
+Justificativa breve: Embora a aeronave esteja identificada e mantenha contato rádio, a alteração não autorizada de rota combinada com proa para área de pistas irregulares e perfil de descida/desaceleração configura forte indício de atividade irregular, justificando a classificação de suspeito.

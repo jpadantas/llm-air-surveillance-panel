@@ -1,0 +1,12 @@
+Classificação: Suspeito
+Probabilidades: Regular 2; Desconhecido 8; A vigiar 20; Suspeito 55; Hostil 15
+Fatores determinantes:
+1. Ausência de plano de voo e de contato rádio, combinada com desligamento do transponder após início do acompanhamento
+2. Proa mantida diretamente alinhada a unidade militar sensível, com altitude baixa e em redução
+3. Aproximação progressiva de ponto sensível, mesmo estando fora da ZIDA
+
+Condutas recomendadas: Recomendar medida de averiguação; Encaminhar à DIVOC; Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação se há tentativa de contato rádio sem resposta e histórico de manobras da aeronave antes do desligamento do transponder
+
+Justificativa breve: Combinação de desligamento intencional do transponder, ausência de identificação e trajetória convergente a alvo sensível configura padrão consistente de ocultação de intenção, exigindo verificação imediata antes de classificação mais grave.

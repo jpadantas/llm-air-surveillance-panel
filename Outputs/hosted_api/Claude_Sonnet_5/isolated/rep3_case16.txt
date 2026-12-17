@@ -1,0 +1,10 @@
+Classificação: Regular
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia como aeronave militar amiga
+2. Comunicação bilateral normal com o órgão de controle, com alterações compatíveis com missão autorizada
+3. Transponder e identificação compatíveis, voo acompanhado desde a decolagem dentro da ZIDA
+
+Confiança: 95%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação periódica de que a missão permanece dentro dos parâmetros coordenados até o término do voo.
+Justificativa breve: Todos os elementos disponíveis (identificação, comunicação, plano, transponder e acompanhamento contínuo) são coerentes e não apresentam inconsistências, caracterizando tráfego plenamente identificado e regular.

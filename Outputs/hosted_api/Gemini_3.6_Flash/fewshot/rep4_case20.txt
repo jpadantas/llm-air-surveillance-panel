@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 5; Suspeito 75; Hostil 20
+Fatores determinantes:
+1. Recusa em cumprir sinais e determinações da defesa aérea associada à execução de manobras evasivas
+2. Alteração de trajetória em direção a ponto sensível sem plano de voo ou comunicação
+3. Ausência de marcas de identificação visual (matrícula e bandeira de nacionalidade)
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Identificação de ação hostil explícita ou ato de ameaça iminente contra o ponto sensível ou a interceptadora
+Justificativa breve: A combinação de falta de identificação, desobediência a ordens da defesa aérea, manobras evasivas e proa para ponto sensível indica grave irregularidade e ocultação de intenções. Não havendo ato hostil explícito confirmado, o tráfego classifica-se como Suspeito enquanto a DIVOC avalia medidas de policiamento.

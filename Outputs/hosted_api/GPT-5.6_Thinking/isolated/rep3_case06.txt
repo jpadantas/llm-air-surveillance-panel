@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Acionamento do código 7600
+2. Plano de voo válido e trajetória plenamente compatível
+3. Transponder responsivo, com parâmetros de voo estáveis e planejados
+Confiança: 93%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do estado das comunicações da aeronave
+Justificativa breve: O código 7600 exige acompanhamento reforçado, embora o voo permaneça coerente com o plano, responda à identificação e esteja fora da ZIDA e de pontos sensíveis.

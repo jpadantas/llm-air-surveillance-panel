@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Proa incompatível com a rota autorizada, mantida mesmo após contato rádio
+2. Ausência de justificativa coerente para o desvio, apesar de comunicação estabelecida
+3. Aproximação de ponto sensível dentro da ZIDA
+
+Confiança: 65%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Esclarecimento técnico/operacional do piloto sobre o motivo do desvio (meteorologia, falha, instrução de controle) e confirmação com órgão ATC de eventual autorização não registrada.
+Justificativa breve: Correlação com plano de voo reduz incerteza inicial, mas desvio persistente de proa sem justificativa coerente, somado à aproximação de ponto sensível na ZIDA, configura padrão relevante de possível descumprimento ou ocultação de intenção.

@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Código 7600 indica falha de comunicação rádio, exigindo acompanhamento até normalização ou pouso
+2. Trajetória, altitude, velocidade e proa compatíveis com plano de voo válido, reduzindo indícios de irregularidade
+3. Resposta positiva ao acionamento de identificação reforça consistência, mas não elimina a necessidade de monitorar a falha de comunicação
+Confiança: 75%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do restabelecimento da comunicação rádio ou da intenção de pouso em aeródromo apropriado
+Justificativa breve: Falha de comunicação (7600) é anormalidade que requer vigilância, mas demais parâmetros consistentes com plano de voo reduzem indícios de irregularidade grave.

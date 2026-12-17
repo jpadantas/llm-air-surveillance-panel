@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Alteração de destino informada pelo piloto, porém não coordenada com o órgão de controle.
+2. Proa e redução de altitude/velocidade em direção a região com pistas irregulares.
+3. Identificação confirmada e comunicação rádio bilateral ativa.
+Confiança: 85%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Coordenação e autorização oficial do novo destino pelo órgão de controle de tráfego aéreo.
+Justificativa breve: O tráfego está identificado e em contato com o controle, mas iniciou desvio e descida sem coordenação prévia em direção a uma área de pistas irregulares. A manutenção da comunicação exige acompanhamento reforçado para sanar a inconsistência antes de definir irregularidade intencional.

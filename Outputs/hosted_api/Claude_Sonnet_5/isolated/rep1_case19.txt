@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Não correlacionada inicialmente com plano de voo, com correlação parcial posterior via contato rádio
+2. Inconsistência entre destino informado e proa observada, sem explicação registrada
+3. Cooperação com instruções e transponder normal, mas sem alteração de altitude/velocidade que esclareça a divergência de rota
+
+Confiança: 60%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação do plano de voo correlacionado (origem/destino/rota) junto a órgãos de tráfego aéreo e explicação da divergência entre destino informado e proa observada
+
+Justificativa breve: Cooperação e transponder normal reduzem risco imediato, mas a divergência não explicada entre destino e proa, somada à não correlação inicial, justifica acompanhamento reforçado antes de reclassificar.

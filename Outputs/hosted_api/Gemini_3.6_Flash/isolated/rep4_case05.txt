@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Proa incompatível com a rota autorizada sem justificativa coerente pelo piloto.
+2. Trajetória de aproximação a ponto sensível no interior da ZIDA.
+3. Manutenção do desvio de rota mesmo após contato via rádio.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Motivo real do desvio ou intenção da tripulação.
+Justificativa breve: Tráfego correlacionado mantendo proa incompatível em direção a ponto sensível na ZIDA, sem justificativa coerente via rádio. A combinação de desvio não explicado e aproximação de área crítica indica possível descumprimento ou ocultação de intenção, enquadrando a aeronave na classe de tráfego suspeito.

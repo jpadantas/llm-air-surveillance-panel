@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Transponder transmitindo altitude incorreta por falha técnica declarada
+2. Plano de voo válido com rota, proa e velocidade compatíveis
+3. Comunicação bilateral mantida e acompanhamento por radar primário normal
+Confiança: 90%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da altitude real voada via reporte verbal ou radar alternativo
+Justificativa breve: O tráfego está cooperativo, identificado e em rota compatível com o plano de voo. No entanto, a discrepância na altitude transmitida pelo transponder exige acompanhamento reforçado e manutenção de separação adicional por segurança até a resolução da falha.

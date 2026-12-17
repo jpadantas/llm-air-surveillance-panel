@@ -1,0 +1,9 @@
+Classificação: Hostil
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 0; Suspeito 20; Hostil 80
+Fatores determinantes:
+1. Desobediência às ordens da aeronave de interceptação e realização de manobras evasivas.
+2. Alteração de proa em direção a ponto sensível.
+3. Ausência de marcas de nacionalidade/matrícula, plano de voo e comunicação com órgãos de controle.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Decisão da DIVOC quanto à autorização de medidas adicionais de policiamento do espaço aéreo.
+Justificativa breve: A combinação de desobediência às ordens da defesa aérea, manobras evasivas, ausência de identificação e proa voltada para um ponto sensível caracteriza ameaça explícita à segurança, justificando a classificação como hostil.

@@ -1,0 +1,11 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Falta de correlação inicial com plano de voo, somente resolvida após contato rádio
+2. Inconsistência entre destino informado e proa observada, sem explicação
+3. Cooperação com instruções e transponder normal, reduzindo mas não eliminando a incerteza
+
+Confiança: 62%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação do plano de voo junto ao órgão de origem/destino e esclarecimento da divergência de proa
+Justificativa breve: Cooperação e transponder normal reduzem gravidade, mas a divergência entre destino e proa permanece sem explicação, exigindo verificação adicional antes de classificação mais definitiva.

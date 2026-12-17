@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 20; Desconhecido 5; A vigiar 55; Suspeito 18; Hostil 2
+Fatores determinantes:
+1. Alteração de destino informada mas não coordenada com o órgão de controle
+2. Nova proa dirige-se a região com pistas irregulares conhecidas
+3. Redução de altitude e velocidade compatível com aproximação
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego, Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação ou justificativa formal da mudança de destino junto ao órgão de controle
+Justificativa breve: Comunicação e identidade coerentes reduzem gravidade, mas mudança não coordenada somada à trajetória e redução de altitude para área sensível exige acompanhamento reforçado antes de reclassificar.

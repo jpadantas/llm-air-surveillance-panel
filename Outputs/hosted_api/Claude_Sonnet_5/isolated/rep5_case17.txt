@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio, combinada com desligamento do transponder já durante o acompanhamento (possível ocultação ativa)
+2. Proa mantida diretamente alinhada a instalação militar sensível, com altitude decrescente abaixo de 15.000 pés, indicando aproximação deliberada
+3. Perda proposital de meios de identificação (transponder) após início do monitoramento, reduzindo rastreabilidade em momento crítico
+
+Confiança: 75%
+
+Conduta recomendada: ☐ Recomendar averiguação
+
+Informação adicional prioritária: Confirmação de tentativa de contato rádio pelos órgãos de controle e resposta (ou não) da aeronave, além de histórico recente de correlação em bases de defesa.
+
+Justificativa breve: Combinação de ocultação ativa (desligamento do transponder), ausência de identificação e trajetória convergente com descida contínua sobre alvo sensível configura padrão compatível com possível intenção irregular, exigindo averiguação imediata.

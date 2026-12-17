@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Desvio de rota sob alegação meteorológica não confirmada na região
+2. Não retorno à aerovia com aproximação de área de pistas irregulares
+3. Redução concomitante de altitude e velocidade
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Esclarecimento junto ao piloto sobre a intenção de pouso ou motivo da redução de altitude
+Justificativa breve: O tráfego manteve desvio sem confirmação de mau tempo, não retornou à rota prevista e iniciou descida e desaceleração em direção a uma região com pistas irregulares, configurando conjunto relevante de evidências de potencial atividade irregular.

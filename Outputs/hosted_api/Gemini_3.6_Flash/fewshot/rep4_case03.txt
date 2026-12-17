@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 90; Desconhecido 5; A vigiar 5; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral mantida
+2. Desvio justificado por condição meteorológica confirmada pelo controle
+3. Transponder e altitude normais com início de retorno à rota
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do completo reingresso na rota prevista no plano de voo
+Justificativa breve: Tráfego com plano de voo válido, comunicação mantida e transponder normal. O desvio de rota possui justificativa legítima por motivo meteorológico confirmado pelo órgão de controle, e a aeronave já iniciou o retorno à rota planejada.

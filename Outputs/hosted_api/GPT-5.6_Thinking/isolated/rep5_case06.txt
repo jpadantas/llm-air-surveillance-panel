@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Código 7600, indicando falha de comunicação
+2. Plano de voo válido e trajetória compatível
+3. Transponder responsivo e parâmetros de voo planejados
+Confiança: 92%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do restabelecimento das comunicações por rádio
+Justificativa breve: A falha de comunicação exige acompanhamento reforçado, mas a trajetória, os parâmetros de voo e a resposta do transponder permanecem coerentes, sem sinais adicionais de irregularidade ou ameaça.

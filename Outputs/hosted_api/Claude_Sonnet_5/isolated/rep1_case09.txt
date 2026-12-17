@@ -1,0 +1,11 @@
+Classificação: Desconhecido
+
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento por órgãos adjacentes
+2. Perda intermitente de transponder atribuível a possível falha técnica
+3. Proa e velocidade estáveis, fora da ZIDA e sem proximidade de pontos sensíveis
+
+Confiança: 60%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação com órgãos de controle sobre eventual plano de voo não correlacionado ou identificação por meios alternativos (rádio, contato visual)
+Justificativa breve: Tráfego não identificado, mas sem indícios de comportamento evasivo ou proximidade de áreas sensíveis; falha técnica plausível explica a intermitência do transponder, não configurando suspeita imediata.

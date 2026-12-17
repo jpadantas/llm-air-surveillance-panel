@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Desligamento do transponder após o início do acompanhamento.
+2. Proa alinhada à unidade militar sensível com altitude em declínio.
+3. Ausência de plano de voo correlacionado e de contato rádio.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de contato rádio em frequência de emergência.
+Justificativa breve: A combinação do desligamento voluntário do transponder com a descida direta em direção a uma instalação militar sensível, sem plano de voo ou comunicação rádio, evidencia possível ocultação de intenção e descumprimento de normas, justificando a classificação como tráfego suspeito.

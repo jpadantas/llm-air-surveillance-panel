@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 60; A vigiar 30; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento pelos órgãos adjacentes
+2. Trajetória estável, fora da ZIDA e sem pontos sensíveis próximos
+3. Perda intermitente de identificação possivelmente associada a falha técnica
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC
+Informação adicional prioritária: Identificação positiva da aeronave e sua correlação com eventual plano de voo
+Justificativa breve: O tráfego permanece sem identificação positiva, mas não apresenta comportamento ou localização que indiquem atividade suspeita. A instabilidade do transponder requer acompanhamento, embora possa decorrer de falha técnica.

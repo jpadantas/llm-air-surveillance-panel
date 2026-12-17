@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento por órgãos adjacentes.
+2. Perda intermitente do sinal de transponder.
+3. Manutenção de proa e velocidade estáveis fora de ZIDA e sem áreas sensíveis próximas.
+Confiança: 80%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave.
+Justificativa breve: O tráfego apresenta inconsistências e falta de correlação que exigem acompanhamento reforçado. A estabilidade da proa e velocidade, aliada à localização fora da ZIDA e distante de pontos sensíveis, não fornece evidências suficientes para classificá-lo como suspeito neste momento.

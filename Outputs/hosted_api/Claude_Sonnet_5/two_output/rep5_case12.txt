@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Probabilidades: Regular 30; Desconhecido 5; A vigiar 50; Suspeito 10; Hostil 5
+Fatores determinantes:
+1. Plano de voo válido com comunicação bilateral e rota/proa/velocidade compatíveis
+2. Falha de transponder confirmada pelo piloto, com check executado, mas ainda sem correção verificada
+3. Radar primário mantém acompanhamento normal, reduzindo incerteza posicional
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Confirmação de correção da falha do transponder após o check solicitado
+Justificativa breve: Identificação e comunicação reduzem risco, mas a falha de transponder ainda não resolvida justifica acompanhamento reforçado, mesmo com separação precaucional já aplicada pelo controle.

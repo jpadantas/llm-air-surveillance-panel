@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Probabilidades: Regular 5; Desconhecido 10; A vigiar 35; Suspeito 45; Hostil 5
+
+Fatores determinantes:
+1. Alteração de destino informada mas não coordenada com o controle, configurando descumprimento do plano de voo
+2. Nova proa direcionada a região com pistas irregulares conhecidas
+3. Redução simultânea de altitude e velocidade, compatível com perfil de aproximação não autorizada
+
+Condutas recomendadas: Recomendar medida de averiguação; Encaminhar à DIVOC; Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação junto ao órgão de controle sobre tentativa de coordenação da mudança de destino e justificativa apresentada pelo piloto
+
+Justificativa breve: Identificação coerente reduz incerteza, mas a combinação de desvio não coordenado, proa para pista irregular e perfil de descida configura padrão que exige verificação imediata antes de alteração para Hostil.

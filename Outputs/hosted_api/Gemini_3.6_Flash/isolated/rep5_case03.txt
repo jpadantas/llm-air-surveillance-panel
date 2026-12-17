@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido e transponder operando normalmente.
+2. Comunicação mantida com justificativa de meteorologia severa confirmada pelo órgão de controle.
+3. Início de retorno gradual da aeronave à rota prevista.
+Confiança: 95%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação do reingresso completo no eixo da aerovia prevista.
+Justificativa breve: Tráfego identificado com plano de voo válido e parâmetros normais. O desvio pontual de rota foi devidamente informado pelo piloto, verificado pelo controle devido a condições meteorológicas desfavoráveis, e a aeronave já executa a recomposição da trajetória planejada.

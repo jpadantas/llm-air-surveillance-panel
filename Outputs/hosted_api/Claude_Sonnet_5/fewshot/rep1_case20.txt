@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 10; Suspeito 55; Hostil 30
+
+Fatores determinantes:
+1. Ausência de identificação (matrícula/bandeira), plano de voo e comunicação com órgãos de controle
+2. Recusa a sinais e determinações da aeronave de defesa aérea, com manobras evasivas
+3. Alteração de proa em direção a ponto sensível
+
+Condutas recomendadas: Encaminhar à DIVOC; Recomendar medida de averiguação; Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação se a manobra evasiva configura ação ofensiva/agressiva contra a aeronave interceptadora ou apenas tentativa de fuga/evasão
+
+Justificativa breve: Combinação de não identificação, recusa a ordens e proa a ponto sensível indica forte irregularidade; ausência de ato hostil explícito (ataque) mantém abaixo de Hostil, mas exige ação imediata da DIVOC.

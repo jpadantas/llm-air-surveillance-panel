@@ -1,0 +1,16 @@
+Classificação: Hostil
+
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 10; Suspeito 25; Hostil 60
+
+Fatores determinantes:
+1. Código 7500 (indicativo formal de interferência ilícita/sequestro) permanece ativo mesmo após solicitação de verificação
+2. Alteração de proa sem coordenação, combinada com ausência total de resposta às comunicações
+3. Aproximação de área densamente povoada e de infraestrutura crítica, agravando o risco operacional
+
+Conduta recomendada: ☒ Encaminhar à DIVOC   ☒ Recomendar averiguação   ☒ Acompanhar
+
+Confiança: 75%
+
+Informação adicional prioritária: Confirmação independente (via outros meios, ex. rastreamento secundário, relatos de controle adjacente) se o código 7500 é real ou falso acionamento, e se há indícios de manobra evasiva ou comportamento compatível com sequestro.
+
+Justificativa breve: Código 7500 é sinal explícito e formal de interferência ilícita; mantido ativo após verificação, somado à perda de comunicação, desvio não coordenado e aproximação de alvo sensível, configura evidência suficiente para classificação de maior gravidade.

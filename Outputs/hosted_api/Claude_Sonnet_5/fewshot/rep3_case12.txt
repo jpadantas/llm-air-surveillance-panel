@@ -1,0 +1,10 @@
+Classificação: Regular
+Probabilidades: Regular [70]; Desconhecido [15]; A vigiar [12]; Suspeito [3]; Hostil [0]
+Fatores determinantes:
+1. Plano de voo válido com comunicação bilateral ativa e coerente
+2. Falha de transponder explicada e confirmada por check solicitado pelo piloto
+3. Rota, proa e velocidade compatíveis com o plano, com radar primário confirmando posição
+
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Confirmação de que o transponder retornou à operação normal após o check
+Justificativa breve: Inconsistência técnica isolada, explicada pelo piloto e verificada por radar primário; demais parâmetros coerentes com o plano de voo, justificando apenas acompanhamento reforçado por precaução.

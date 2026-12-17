@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Código 7600 indica perda de comunicação rádio, exigindo acompanhamento até normalização ou pouso.
+2. Comportamento consistente com procedimento padrão de falha de comunicação: mantém plano, rota, altitude, velocidade e proa previstos.
+3. Transponder responsivo à solicitação de identificação, reduzindo incerteza, mas não eliminando a necessidade de monitoramento pela ausência de voz.
+
+Confiança: 75%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação de tentativa de restabelecimento de contato por outros meios (luzes, rota alternativa, aeródromo de pouso previsto) e evolução até pouso.
+
+Justificativa breve: Perda de comunicação justifica vigilância, mas trajetória, transponder e parâmetros de voo compatíveis com plano indicam comportamento esperado e não indicativo de hostilidade ou intenção irregular.

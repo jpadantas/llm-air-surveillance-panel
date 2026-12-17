@@ -1,0 +1,10 @@
+Classificação: Regular
+Probabilidades: Regular [90]; Desconhecido [5]; A vigiar [5]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia confirmadas
+2. Comunicação bilateral normal e contínua com o controle
+3. Alterações de proa/altitude compatíveis com missão autorizada; acompanhamento desde a decolagem
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Confirmação de manutenção da coordenação até o término da missão
+Justificativa breve: Todos os elementos disponíveis (identificação, plano, comunicação, transponder e trajetória) são coerentes e consistentes, sem qualquer indício de irregularidade, justificando classificação como tráfego regular.

@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Fatores determinantes:
+1. Aeronave não correlacionada com plano de voo após três minutos de acompanhamento
+2. Ausência de comunicação com órgãos de controle consultados
+3. Trajetória estável (proa, altitude e velocidade constantes) fora da ZIDA e de pontos sensíveis
+Confiança: 60%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Resultado de nova tentativa de correlação com planos de voo ou contato rádio subsequente
+Justificativa breve: Falta de correlação e comunicação gera incerteza, mas trajetória estável, transponder normal e localização afastada de áreas sensíveis não indicam comportamento irregular no momento.

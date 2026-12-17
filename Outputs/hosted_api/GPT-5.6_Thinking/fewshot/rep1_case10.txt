@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 1; Desconhecido 3; A vigiar 8; Suspeito 63; Hostil 25
+Fatores determinantes:
+1. Código 7500 permanece ativo após solicitação de verificação
+2. Alteração de proa sem coordenação e ausência de resposta às comunicações
+3. Aproximação de área densamente povoada e infraestrutura crítica
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória em relação à infraestrutura crítica
+Justificativa breve: O código 7500 persistente, associado ao desvio não coordenado e à ausência de comunicação, indica possível interferência ilícita. A aproximação de área crítica eleva a preocupação, mas não há evidência explícita suficiente de ação hostil.

@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 35; Desconhecido 50; A vigiar 14; Suspeito 1; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado
+2. Matrícula e código ANAC coerentes, com contato e aceitação das instruções
+3. Trajetória fora da ZIDA e sem aproximação de ponto sensível
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da regularização do voo pelo órgão de controle
+Justificativa breve: A identificação informada é coerente e o piloto coopera, reduzindo a incerteza. Contudo, enquanto não houver correlação ou confirmação da regularização, o tráfego permanece preliminarmente desconhecido, sem elementos suficientes para suspeição.

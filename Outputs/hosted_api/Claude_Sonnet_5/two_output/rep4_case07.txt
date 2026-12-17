@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Probabilidades: Regular 10; Desconhecido 30; A vigiar 45; Suspeito 13; Hostil 2
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado
+2. Ausência de contato rádio após três minutos
+3. Trajetória estável, sem aproximação de pontos sensíveis ou pistas irregulares
+
+Condutas recomendadas: Continuar acompanhamento; Encaminhar à DIVOC
+Informação adicional prioritária: Estabelecimento de contato rádio ou identificação positiva da aeronave
+Justificativa breve: Falta de plano e comunicação gera incerteza, mas trajetória e comportamento estáveis, sem indícios de intenção irregular, justificam acompanhamento reforçado sem elevar a classificação.

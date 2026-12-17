@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 15; Desconhecido 0; A vigiar 60; Suspeito 25; Hostil 0
+Fatores determinantes:
+1. Alteração de destino informada sem prévia coordenação com o controle de tráfego aéreo.
+2. Trajetória com redução de altitude e velocidade em direção a região com pistas irregulares.
+3. Identificação e dados cadastrais válidos com comunicação bilateral estabelecida.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Confirmação e coordenação da alteração de plano de voo junto ao órgão ATC responsável.
+Justificativa breve: A aeronave está identificada e mantém contato rádio, mas o início de descida e desaceleração rumo a uma região de pistas irregulares sem coordenação formal do novo destino gera uma inconsistência operacional, exigindo acompanhamento reforçado para esclarecer a intenção do voo.

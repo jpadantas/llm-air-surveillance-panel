@@ -1,0 +1,13 @@
+{
+  "model_api": "gpt-5.6-sol",
+  "stop": "completed",
+  "tokens_in": 1469,
+  "tokens_out": 281,
+  "fewshot_examples": [
+    3,
+    2,
+    14
+  ],
+  "seconds": 3.5,
+  "date_utc": "2026-12-17T15:08:02+00:00"
+}

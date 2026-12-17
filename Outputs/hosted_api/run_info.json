@@ -1,0 +1,49 @@
+{
+  "date_utc": "2026-12-17T17:25:20+00:00",
+  "models": {
+    "Claude Sonnet 5": {
+      "provider": "anthropic",
+      "id": "claude-sonnet-5"
+    },
+    "GPT-5.6 Thinking": {
+      "provider": "openai",
+      "id": "gpt-5.6-sol"
+    },
+    "Gemini 3.6 Flash": {
+      "provider": "gemini",
+      "id": "gemini-3.6-flash"
+    }
+  },
+  "conditions": [
+    "isolated",
+    "batch",
+    "two_output",
+    "fewshot"
+  ],
+  "reps": 5,
+  "max_tokens": 16000,
+  "sampling": "provider defaults, no seed",
+  "sha256": {
+    "Prompts/prompt_local_pt.txt": "5cc325a344c4f17ed5ced285a9f34933c55cd6587d29daec53e51d15a3a3e883",
+    "Prompts/prompt_hosted_pt.txt": "c7b8ee05a88149294f1f5b7796cd540a6e624b887e87cf9df4485336854dbe47",
+    "Prompts/prompt_two_output_pt.txt": "bb6a6216de113015ca51308119a7194f71930ea9d932f1db8371e6c54b38cb54",
+    "Scenarios/cases_pt.txt": "1138c39378503e5afdbae9ffcee59c10392638e1b44adb10885cdab1c8ce253b"
+  },
+  "packages": {
+    "anthropic": "2.22.0",
+    "openai": "2.54.0",
+    "google-genai": "2.34.0"
+  },
+  "repo_commit": "00587307e3949004f5cfd4e48cbaaf3512659e4c",
+  "sessions": {
+    "Claude Sonnet 5 and GPT-5.6 Thinking": [
+      "2026-12-17T14:38:18+00:00",
+      "2026-12-17T14:44:37+00:00"
+    ],
+    "Gemini 3.6 Flash": [
+      "2026-12-17T17:24:07+00:00",
+      "2026-12-17T17:25:20+00:00"
+    ]
+  },
+  "note": "Claude and GPT ran in one results folder on 2026-12-17. An earlier Gemini attempt in that folder stopped when the account ran out of credit and is not used. Gemini then ran in a fresh folder with the id gemini-3.6-flash, under the name 'Gemini 3.5 Flash' (folder renamed here)."
+}

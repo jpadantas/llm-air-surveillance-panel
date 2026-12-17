@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado
+2. Contato rádio não estabelecido após três minutos
+3. Voo na ZIDA, embora estável e afastando-se de pontos sensíveis
+Confiança: 85%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Identificação positiva da aeronave por contato rádio
+Justificativa breve: A combinação de falta de correlação e ausência de contato na ZIDA exige vigilância reforçada. Contudo, trajetória, altitude e velocidade constantes, afastamento de pontos sensíveis e inexistência de pistas irregulares na direção atual não sustentam classificação como suspeito.

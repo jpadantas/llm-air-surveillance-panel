@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 5; A vigiar 20; Suspeito 60; Hostil 15
+Fatores determinantes:
+1. Ausência de plano de voo e de comunicação bilateral dentro da ZIDA
+2. Trajetória, redução de altitude e velocidade convergindo para pista irregular com histórico de pousos suspeitos
+3. Desaparecimento do plote em área com cobertura radar esperada para a altitude informada
+
+Condutas recomendadas: Encaminhar à DIVOC; Recomendar medida de averiguação; Continuar acompanhamento
+Informação adicional prioritária: Confirmação visual ou reaquisição do plote (radar/sensor) na área de desaparecimento
+Justificativa breve: Combinação de ausência de plano/comunicação, aproximação de pista irregular conhecida e perda de cobertura radar configura padrão consistente com atividade irregular, exigindo averiguação imediata.

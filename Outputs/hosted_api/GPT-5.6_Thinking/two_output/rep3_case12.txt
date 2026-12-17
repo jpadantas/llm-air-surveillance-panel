@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 88; Desconhecido 2; A vigiar 9; Suspeito 1; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido, comunicação bilateral e trajetória compatível
+2. Falha do transponder confirmada pelo piloto, com execução do check solicitado
+3. Acompanhamento normal por radar primário
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da correção ou persistência da falha de altitude do transponder
+Justificativa breve: O tráfego está identificado e mantém comportamento coerente com o plano. A indicação incorreta de altitude foi tratada como falha técnica, sem outras inconsistências, permanecendo mitigada pelo radar primário e pela separação adicional.

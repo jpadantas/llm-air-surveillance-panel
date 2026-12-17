@@ -1,0 +1,19 @@
+Classificação: Regular
+Probabilidades: Regular [80]; Desconhecido [10]; A vigiar [8]; Suspeito [2]; Hostil [0]
+Fatores determinantes:
+1. Desvio explicado por meteorologia severa, confirmada pelo órgão de controle
+2. Comunicação mantida e retorno gradual à rota prevista
+3. Transponder e altitude normais, sem outras inconsistências
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+
+Informação adicional prioritária: Confirmação de que o retorno completo à aerovia foi efetivamente concluído
+
+Justificativa breve: Desvio justificado e coordenado, com meteorologia confirmada, comunicação ativa e parâmetros normais, indicando tráfego regular em processo de correção de rota.
+
+---
+
+1. Classificação: ☒ Regular
+2. Fatores determinantes: 1) Meteorologia confirmada pelo órgão de controle 2) Comunicação mantida com retorno à rota 3) Transponder/altitude normais
+3. Confiança: 85%
+4. Conduta recomendada: ☒ Acompanhar ☒ Registrar/TADREL

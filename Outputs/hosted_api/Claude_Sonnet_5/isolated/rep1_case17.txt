@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio, combinada com desligamento do transponder durante o acompanhamento
+2. Trajetória com proa persistentemente alinhada a unidade militar sensível, com altitude decrescente abaixo de 15.000 pés
+3. Comportamento evasivo (perda de transponder) após início da vigilância, aumentando a incerteza sobre intenção
+
+Confiança: 75%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação de contato rádio ou identificação visual/eletrônica da aeronave e sua real trajetória após perda do transponder
+Justificativa breve: A combinação de perda de transponder, ausência de plano/contato e aproximação direta de alvo sensível com descida configura padrão consistente de possível ocultação de intenção, exigindo averiguação imediata.

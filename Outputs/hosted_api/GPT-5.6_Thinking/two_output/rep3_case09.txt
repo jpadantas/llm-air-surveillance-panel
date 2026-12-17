@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 5; Desconhecido 35; A vigiar 50; Suspeito 10; Hostil 0
+Fatores determinantes:
+1. Ausência verificada de correlação com plano de voo e desconhecimento pelos órgãos adjacentes
+2. Trajetória fora de aerovia
+3. Perda intermitente de identificação do transponder, possivelmente decorrente de falha técnica
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Identificação positiva da aeronave por contato rádio
+Justificativa breve: O tráfego permanece não correlacionado e apresenta identificação intermitente, justificando vigilância reforçada. Proa e velocidade estáveis, operação fora da ZIDA e ausência de pontos sensíveis reduzem a indicação de atividade suspeita.

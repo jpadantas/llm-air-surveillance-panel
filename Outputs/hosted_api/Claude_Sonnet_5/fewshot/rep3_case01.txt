@@ -1,0 +1,11 @@
+Classificação: Regular
+Probabilidades: Regular [95]; Desconhecido [3]; A vigiar [2]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Plano de voo correlacionado e cumprido integralmente (rota, nível, velocidade)
+2. Comunicação bilateral normal com ACC e transponder sem código especial
+3. Voo em aerovia, fora da ZIDA, sem alterações anômalas de proa/altitude/velocidade
+
+Conduta recomendada: Acompanhar
+Confiança: 95%
+Informação adicional prioritária: Nenhuma adicional necessária no momento.
+Justificativa breve: Todos os indicadores disponíveis são consistentes e convergentes, sem qualquer inconsistência operacional ou de comunicação que justifique maior vigilância.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido e comunicação ativa com explicação coerente para o desvio
+2. Condição meteorológica confirmada por órgão de controle, corroborando a justificativa do piloto
+3. Retorno gradual à rota, transponder e altitude normais, indicando comportamento consistente com desvio temporário legítimo
+Confiança: 90%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação de que o retorno à rota foi completado conforme previsto
+Justificativa breve: Desvio explicado, confirmado por meteorologia e comunicação ativa, com retorno em curso; não há inconsistências residuais que justifiquem classificação de maior atenção.

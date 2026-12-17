@@ -45,7 +45,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MODELS = {  # name used in the paper -> provider and API model id
     "Claude Sonnet 5": {"provider": "anthropic", "id": "claude-sonnet-5"},
     "GPT-5.6 Thinking": {"provider": "openai", "id": "gpt-5.6-sol"},
-    "Gemini 3.5 Flash": {"provider": "gemini", "id": "gemini-3.5-flash"},
+    "Gemini 3.6 Flash": {"provider": "gemini", "id": "gemini-3.6-flash"},
 }
 SYSTEM = {
     "isolated": "prompt_local_pt.txt",

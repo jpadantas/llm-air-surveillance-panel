@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 65; A vigiar 25; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo e desconhecimento do tráfego por órgãos adjacentes.
+2. Localização fora da ZIDA e distante de pontos sensíveis.
+3. Manutenção de proa e velocidade estáveis.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Contato rádio bilateral para identificação do voo
+Justificativa breve: Tráfego não identificado e sem plano de voo, porém mantendo trajetória estável fora da ZIDA e longe de pontos sensíveis. A perda intermitente do transponder possui hipótese de falha técnica, sem haver elementos suficientes que caracterizem o tráfego como suspeito no momento.

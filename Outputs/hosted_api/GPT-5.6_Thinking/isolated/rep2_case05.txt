@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Proa incompatível com a rota autorizada
+2. Ausência de justificativa coerente para o desvio
+3. Aproximação de ponto sensível dentro da ZIDA
+Confiança: 88%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Intenção imediata de rota confirmada pelo piloto
+Justificativa breve: A combinação de desvio persistente e injustificado com aproximação de ponto sensível na ZIDA indica possível descumprimento. Comunicação e transponder ativos reduzem a incerteza, mas não eliminam as inconsistências observadas.

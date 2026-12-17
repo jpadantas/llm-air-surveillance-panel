@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Desvio de 35 graus sem confirmação meteorológica relevante
+2. Não retorno à aerovia
+3. Aproximação de região com pistas irregulares, acompanhada de redução de altitude e velocidade
+Confiança: 88%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Evolução da trajetória, especialmente eventual alinhamento para uma pista irregular
+Justificativa breve: O plano válido e a comunicação bilateral reduzem a incerteza, mas a combinação entre desvio persistente, meteorologia não confirmada, aproximação de pistas irregulares e início de descida exige acompanhamento reforçado.

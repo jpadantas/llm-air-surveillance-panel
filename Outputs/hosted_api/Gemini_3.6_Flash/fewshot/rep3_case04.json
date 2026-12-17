@@ -1,0 +1,13 @@
+{
+  "model_api": "gemini-3.6-flash",
+  "stop": "FinishReason.STOP",
+  "tokens_in": 1594,
+  "tokens_out": 2089,
+  "fewshot_examples": [
+    18,
+    11,
+    10
+  ],
+  "seconds": 8.4,
+  "date_utc": "2026-12-17T18:10:13+00:00"
+}

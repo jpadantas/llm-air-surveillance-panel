@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e falta de contato rádio
+2. Localização dentro da Zona de Identificação de Defesa Aérea (ZIDA)
+3. Trajetória estável com altitude e velocidade constantes, afastando-se de pontos sensíveis
+Confiança: 80%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave
+Justificativa breve: A ausência de plano de voo e de contato rádio dentro da ZIDA exige monitoramento reforçado. Contudo, a manutenção de altitude e velocidade constantes, aliada à trajetória paralela à fronteira e ao afastamento de pontos sensíveis, afasta por ora a caracterização imediata como suspeito.

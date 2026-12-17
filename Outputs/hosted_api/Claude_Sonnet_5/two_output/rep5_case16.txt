@@ -1,0 +1,10 @@
+Classificação: Regular
+Probabilidades: Regular [95]; Desconhecido [3]; A vigiar [2]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia confirmadas
+2. Comunicação bilateral normal e contínua com o controle
+3. Alterações de proa/altitude compatíveis com missão autorizada; transponder coerente
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Não há necessidade adicional relevante no momento; manter monitoramento de rotina.
+Justificativa breve: Identificação positiva, coordenação prévia, comunicação normal e comportamento compatível com missão autorizada tornam o tráfego regular, apesar de estar dentro da ZIDA.

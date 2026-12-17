@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Probabilidades: Regular 3; Desconhecido 12; A vigiar 30; Suspeito 48; Hostil 7
+
+Fatores determinantes:
+1. Descumprimento de altitude e proa previstas em plano correlacionado, sem comunicação bilateral apesar de tentativas repetidas.
+2. Trajetória dirigida a região de garimpos e pistas irregulares, com redução progressiva de velocidade compatível com aproximação.
+3. Transponder ativo sem código especial, o que não explica as demais inconsistências de rota e comunicação.
+
+Condutas recomendadas: Continuar acompanhamento; Encaminhar à DIVOC; Recomendar medida de averiguação
+
+Informação adicional prioritária: Confirmação visual ou por outro meio da posição/altitude real da aeronave e tentativa adicional de contato via frequências de emergência.
+
+Justificativa breve: Combinação de desvio de plano, ausência de comunicação, aproximação de área sensível e queda de velocidade configura padrão consistente com atividade irregular, exigindo verificação prioritária antes de classificação mais severa.

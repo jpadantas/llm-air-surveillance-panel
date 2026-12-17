@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 35; Desconhecido 0; A vigiar 60; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Acionamento do código transponder 7600 (falha de comunicação rádio)
+2. Plano de voo válido com parâmetros de voo e trajetória compatíveis
+3. Resposta positiva à solicitação de identificação (IDENT) do ATC
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Restabelecimento da comunicação rádio ou confirmação visual do cumprimento das regras de falha de comunicação
+Justificativa breve: O tráfego possui plano de voo válido, trajetória compatível e responde ao IDENT, mas acionou código 7600. A ausência de contato rádio bilateral exige acompanhamento reforçado ao longo da rota prevista, embora não haja evidência de atividade suspeita ou hostil.

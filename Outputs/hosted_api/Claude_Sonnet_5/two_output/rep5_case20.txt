@@ -1,0 +1,12 @@
+Classificação: Hostil
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 0; Suspeito 10; Hostil 90
+Fatores determinantes:
+1. Aeronave ignora sinais e determinações da defesa aérea após interceptação visual
+2. Alteração de proa em direção a ponto sensível com manobras evasivas
+3. Ausência total de identificação (sem matrícula, bandeira, plano de voo ou comunicação)
+
+Condutas recomendadas: Encaminhar à DIVOC; Recomendar medida de averiguação
+
+Informação adicional prioritária: Confirmação de que o ponto sensível permanece na trajetória projetada e se há reiteração dos sinais de interceptação sem resposta.
+
+Justificativa breve: A combinação de não identificação, desobediência a sinais de interceptação e manobra ativa em direção a ponto sensível constitui evidência explícita de ação hostil, conforme critérios estabelecidos.

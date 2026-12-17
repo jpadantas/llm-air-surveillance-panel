@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 15; Desconhecido 5; A vigiar 55; Suspeito 24; Hostil 1
+Fatores determinantes:
+1. Desvio persistente de aproximadamente 35 graus, sem confirmação meteorológica que o explique
+2. Aproximação de região com pistas irregulares sem retorno à aerovia
+3. Redução simultânea de altitude e velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação objetiva das condições meteorológicas na região do desvio
+Justificativa breve: Plano válido e comunicação bilateral reduzem a incerteza, mas o desvio mantido, sem confirmação meteorológica, combinado com aproximação de pistas irregulares e redução de altitude e velocidade, exige vigilância reforçada e averiguação.

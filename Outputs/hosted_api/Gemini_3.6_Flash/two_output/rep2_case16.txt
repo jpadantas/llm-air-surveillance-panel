@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 100; Desconhecido 0; A vigiar 0; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Aeronave militar amiga previamente coordenada e positivamente identificada.
+2. Comunicação bilateral normal com o controle e transponder compatível.
+3. Alterações de trajetória conforme missão autorizada e acompanhada desde a decolagem.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Status de conclusão da missão autorizada.
+Justificativa breve: Tráfego militar amigo previamente coordenado, com plano de voo, identificação positiva, comunicação normal e transponder compatível. Suas alterações de proa e altitude obedecem à missão autorizada, estando o voo totalmente conhecido e acompanhado desde a decolagem dentro da ZIDA.

@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 60; A vigiar 25; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e de comunicação rádio com o controle.
+2. Trajetória estável com proa, altitude e velocidade constantes fora da ZIDA e de áreas sensíveis.
+3. Transponder operando normalmente sem emissão de código especial.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego, Encaminhar à DIVOC
+Informação adicional prioritária: Estabelecimento de contato rádio ou confirmação de plano de voo pelas posições adjacentes.
+Justificativa breve: Tráfego sem identificação positiva ou comunicação, porém mantendo parâmetros de voo estáveis, transponder normal e operando fora da ZIDA e de pontos sensíveis. A ausência de dados suficientes para correlação justifica a classificação como Desconhecido, necessitando acompanhamento e registro operacional.

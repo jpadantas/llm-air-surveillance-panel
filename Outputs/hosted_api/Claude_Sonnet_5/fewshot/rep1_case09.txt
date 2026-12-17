@@ -1,0 +1,19 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 55; A vigiar 30; Suspeito 8; Hostil 2
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento por órgãos adjacentes
+2. Transponder com perda intermitente, atribuível a possível falha técnica
+3. Trajetória estável, fora da ZIDA e sem proximidade a pontos sensíveis
+
+Condutas recomendadas: Registrar o tráfego; Continuar acompanhamento; Encaminhar à DIVOC
+
+Informação adicional prioritária: Confirmação técnica se a perda de transponder é falha de equipamento ou ação deliberada
+
+Justificativa breve: Falta de correlação impede identificação positiva, mas estabilidade de proa/velocidade e ausência de área sensível não sustentam suspeita; falha técnica é explicação plausível a confirmar.
+
+---
+
+1. Classificação: ☐ Regular ☐ Desconhecido (X) ☐ A vigiar ☐ Suspeito ☐ Hostil
+2. Fatores: 1) Sem correlação com plano de voo 2) Falha intermitente de transponder (possível técnica) 3) Fora da ZIDA, sem pontos sensíveis
+3. Confiança: 55%
+4. Conduta: ☐ Acompanhar ☐ Registrar/TADREL (X) ☐ Encaminhar à DIVOC (X) ☐ Recomendar averiguação ☐ Outra

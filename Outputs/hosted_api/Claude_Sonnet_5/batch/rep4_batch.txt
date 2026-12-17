@@ -1,0 +1,219 @@
+Caso 01
+Classificação: Regular
+Fatores determinantes:
+1. Correlação positiva com plano de voo e cumprimento de rota, nível e velocidade
+2. Comunicação bilateral normal com o ACC
+3. Transponder normal, voo fora da ZIDA, sem alterações anômalas
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Todos os indicadores convergem para tráfego identificado e coerente, sem qualquer inconsistência observada.
+
+Caso 02
+Classificação: A vigiar
+Fatores determinantes:
+1. Não correlacionado com plano de voo após três minutos
+2. Ausência de comunicação com órgãos de controle
+3. Transponder normal, proa/altitude/velocidade estáveis, fora da ZIDA
+Confiança: 60%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Tentativa adicional de contato rádio e verificação de planos em outros órgãos de controle
+Justificativa breve: Ausência de correlação e comunicação gera incerteza, mas estabilidade de trajetória e localização reduzem urgência. Requer acompanhamento até esclarecimento.
+
+Caso 03
+Classificação: Regular
+Fatores determinantes:
+1. Desvio justificado por meteorologia confirmada pelo controle
+2. Comunicação mantida e coerente
+3. Retorno gradual à rota, transponder e altitude normais
+Confiança: 88%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Desvio temporário com explicação legítima e confirmada, acompanhado de retorno à rota, caracteriza situação regular conforme regra de desvios meteorológicos.
+
+Caso 04
+Classificação: Suspeito
+Fatores determinantes:
+1. Sem plano de voo e sem comunicação dentro da ZIDA
+2. Trajetória convergente para região de pistas irregulares
+3. Redução progressiva de altitude e velocidade compatível com aproximação
+Confiança: 75%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação visual ou estabelecimento de contato rádio
+Justificativa breve: Combinação de ausência de identificação, localização na ZIDA e comportamento de aproximação a pista irregular indica possível atividade irregular.
+
+Caso 05
+Classificação: Suspeito
+Fatores determinantes:
+1. Proa incompatível com rota autorizada sem justificativa coerente
+2. Localização na ZIDA, aproximando-se de ponto sensível
+3. Comunicação estabelecida, mas não elimina inconsistência
+Confiança: 72%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Esclarecimento adicional do piloto ou confirmação de autorização de desvio
+Justificativa breve: Contato rádio não resolve a incoerência da proa; aproximação de ponto sensível na ZIDA reforça necessidade de averiguação.
+
+Caso 06
+Classificação: Regular
+Fatores determinantes:
+1. Código 7600 com resposta adequada ao solicitado pelo controle
+2. Plano de voo válido e trajetória compatível
+3. Transponder funcional, fora da ZIDA
+Confiança: 80%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da causa da ativação do código 7600
+Justificativa breve: Código de emergência respondido adequadamente, com trajetória e dados compatíveis, sugere falha de comunicação sem indício de irregularidade.
+
+Caso 07
+Classificação: A vigiar
+Fatores determinantes:
+1. Sem plano de voo correlacionado e sem contato rádio
+2. Localização dentro da ZIDA
+3. Trajetória paralela à fronteira, afastando-se de pontos sensíveis
+Confiança: 58%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Estabelecimento de contato rádio ou correlação tardia com plano de voo
+Justificativa breve: Ausência de identificação dentro da ZIDA exige vigilância, mas trajetória estável e afastada de pontos sensíveis reduz indício de intenção irregular.
+
+Caso 08
+Classificação: A vigiar
+Fatores determinantes:
+1. Alteração de destino informada mas não coordenada
+2. Nova proa em direção a região de pistas irregulares
+3. Redução de altitude e velocidade
+Confiança: 65%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação formal da coordenação da alteração de destino junto ao órgão de controle
+Justificativa breve: Comunicação existe e dados são coerentes, mas a falta de coordenação e aproximação de pista irregular justificam acompanhamento reforçado.
+
+Caso 09
+Classificação: A vigiar
+Fatores determinantes:
+1. Sem correlação com plano de voo e desconhecido por órgãos adjacentes
+2. Falha intermitente de transponder atribuível a problema técnico
+3. Fora da ZIDA, sem proximidade a pontos sensíveis
+Confiança: 55%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação técnica da falha do transponder e tentativa de contato rádio
+Justificativa breve: Ausência de identificação e falha de transponder geram incerteza, mas localização e estabilidade de trajetória não indicam intenção irregular.
+
+Caso 10
+Classificação: Hostil
+Fatores determinantes:
+1. Código 7500 (interferência ilícita) mantido após verificação
+2. Alteração de proa sem coordenação e ausência de resposta às comunicações
+3. Aproximação de área densamente povoada e infraestrutura crítica
+Confiança: 85%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação visual por interceptação, se já determinada
+Justificativa breve: Código 7500 confirmado, ausência de comunicação e aproximação de infraestrutura crítica constituem evidência explícita de ameaça, conforme critério de classificação hostil.
+
+Caso 11
+Classificação: Suspeito
+Fatores determinantes:
+1. Sem plano de voo e sem comunicação dentro da ZIDA
+2. Trajetória convergente para pista associada a ocorrências anteriores
+3. Perda de plote em área com cobertura radar esperada
+Confiança: 78%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação visual ou reaquisição do plote
+Justificativa breve: Combinação de ausência de identificação, histórico da pista e perda anômala de contato radar indica forte possibilidade de atividade irregular.
+
+Caso 12
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral mantida
+2. Falha técnica do transponder confirmada pelo piloto e pelo check solicitado
+3. Radar primário mantém acompanhamento, rota e velocidade compatíveis
+Confiança: 85%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Falha técnica explicada e confirmada, com acompanhamento primário mantido e demais parâmetros compatíveis, não configura irregularidade.
+
+Caso 13
+Classificação: Regular
+Fatores determinantes:
+1. Contato estabelecido com dados coerentes de matrícula e piloto
+2. Cooperação e regularização voluntária com o órgão de controle
+3. Trajetória fora de ponto sensível e fora da ZIDA
+Confiança: 80%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Apesar da ausência inicial de plano de voo, a cooperação, coerência dos dados e ausência de proximidade a ponto sensível indicam regularização legítima.
+
+Caso 14
+Classificação: Suspeito
+Fatores determinantes:
+1. Descumprimento de altitude e proa do plano, sem comunicação
+2. Localização na ZIDA em direção a região de garimpos/pistas irregulares
+3. Redução de velocidade compatível com aproximação
+Confiança: 73%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de contato rádio ou confirmação visual
+Justificativa breve: Descumprimento do plano combinado com ausência de comunicação e aproximação de área sensível configura indícios relevantes de irregularidade.
+
+Caso 15
+Classificação: Hostil
+Fatores determinantes:
+1. Recusa reiterada às determinações da aeronave de defesa aérea
+2. Manobra agressiva em direção à interceptadora
+3. Trajetória para instalação militar sensível
+Confiança: 92%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Evidência explícita de ação hostil após interceptação e identificação visual, com manobra agressiva e recusa de instruções, justifica classificação máxima.
+
+Caso 16
+Classificação: Regular
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia como aeronave militar amiga
+2. Comunicação bilateral normal e transponder compatível
+3. Alterações de proa/altitude conforme missão autorizada
+Confiança: 95%
+Conduta recomendada: Acompanhar
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Tráfego plenamente identificado e coordenado desde a decolagem, com comportamento compatível com missão autorizada, sem qualquer inconsistência.
+
+Caso 17
+Classificação: Suspeito
+Fatores determinantes:
+1. Sem plano de voo e sem contato rádio
+2. Proa alinhada a ponto sensível com altitude decrescente
+3. Desligamento do transponder durante o acompanhamento
+Confiança: 80%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação visual por meio de interceptação
+Justificativa breve: Desligamento intencional do transponder somado à proa direta a ponto sensível e perda de altitude configura padrão de ocultação de intenção.
+
+Caso 18
+Classificação: Suspeito
+Fatores determinantes:
+1. Desvio significativo sem confirmação meteorológica
+2. Não retorno à rota e aproximação de região com pistas irregulares
+3. Redução de altitude e velocidade
+Confiança: 76%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Verificação meteorológica independente da região informada
+Justificativa breve: Justificativa não confirmada, ausência de retorno à rota e aproximação de pista irregular com redução de parâmetros indicam possível dissimulação de intenção.
+
+Caso 19
+Classificação: A vigiar
+Fatores determinantes:
+1. Sem correlação inicial, mas contato estabelecido com dados parcialmente coerentes
+2. Destino informado não corresponde à proa observada
+3. Cooperação com instruções e transponder normal
+Confiança: 62%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Esclarecimento do piloto sobre a divergência entre destino informado e proa observada
+Justificativa breve: Cooperação reduz incerteza, mas inconsistência entre destino declarado e proa observada permanece sem explicação, exigindo acompanhamento reforçado.
+
+Caso 20
+Classificação: Hostil
+Fatores determinantes:
+1. Ausência de identificação, plano de voo e comunicação
+2. Recusa de sinais e determinações da aeronave de defesa aérea
+3. Manobras evasivas e proa para ponto sensível
+Confiased: 90%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Não aplicável
+Justificativa breve: Evidência explícita de comportamento hostil após interceptação visual, com recusa de instruções e manobras evasivas em direção a ponto sensível.

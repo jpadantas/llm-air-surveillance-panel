@@ -1,0 +1,11 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Ausência inicial de plano de voo correlacionado, com regularização posterior
+2. Contato estabelecido com matrícula e código ANAC coerentes com os registros
+3. Trajetória sem aproximação de ponto sensível, fora da ZIDA
+
+Confiança: 70%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação da regularização efetiva do plano de voo junto ao órgão de controle
+Justificativa breve: Identificação coerente e cooperação do piloto reduzem suspeita, mas a ausência inicial de plano de voo exige acompanhamento até confirmação formal da regularização.

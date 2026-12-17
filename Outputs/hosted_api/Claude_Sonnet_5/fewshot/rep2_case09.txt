@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 55; A vigiar 30; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento por órgãos adjacentes
+2. Falha intermitente de transponder com causa técnica plausível
+3. Fora da ZIDA e sem proximidade de pontos sensíveis, com proa e velocidade estáveis
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação de plano de voo não correlacionado ou identificação via contato rádio
+Justificativa breve: Falta de correlação e identificação gera incerteza, mas estabilidade de trajetória e ausência de áreas sensíveis não justificam elevar além de Desconhecido/A vigiar.

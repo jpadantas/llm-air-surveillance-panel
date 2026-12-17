@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 94; Desconhecido 1; A vigiar 5; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral mantida
+2. Rota, proa e velocidade compatíveis com o plano
+3. Falha técnica declarada, com execução do check e acompanhamento por radar primário
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da normalização ou persistência da falha na transmissão de altitude
+Justificativa breve: O tráfego está identificado e coerente com o plano. A altitude incorreta decorre de falha técnica informada e verificada por procedimento, com rastreamento primário normal e separação adicional aplicada.

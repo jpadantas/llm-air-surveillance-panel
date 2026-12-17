@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 25; Desconhecido 10; A vigiar 50; Suspeito 12; Hostil 3
+Fatores determinantes:
+1. Ausência inicial de plano de voo correlacionado, fora da ZIDA
+2. Contato estabelecido com matrícula e código ANAC coerentes, piloto cooperativo
+3. Trajetória sem aproximação de ponto sensível
+Condutas recomendadas: Registrar o tráfego; Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação formal da regularização do plano de voo junto ao órgão de controle
+Justificativa breve: Identificação coerente e cooperação reduzem risco, mas a decolagem sem plano correlacionado ainda exige verificação e registro até confirmação da regularização.

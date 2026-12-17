@@ -1,0 +1,14 @@
+Classificação: Desconhecido
+
+Fatores determinantes:
+1. Não correlacionada com plano de voo após três minutos de acompanhamento (ainda sem tempo suficiente para configurar irregularidade confirmada)
+2. Ausência de comunicação com órgãos de controle consultados
+3. Trajetória estável (proa, altitude e velocidade constantes) e fora da ZIDA, sem aproximação de pontos sensíveis
+
+Confiança: 60%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Resultado de nova tentativa de correlação com plano de voo e de contato rádio em período subsequente
+
+Justificativa breve: Tráfego ainda não identificado, mas sem indícios de comportamento anômalo; transponder normal e trajetória estável não configuram suspeita, apenas justificam vigilância continuada até correlação ou contato.

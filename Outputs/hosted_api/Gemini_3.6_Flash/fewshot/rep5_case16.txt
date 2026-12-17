@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 100; Desconhecido 0; A vigiar 0; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Aeronave militar amiga previamente coordenada e com plano de voo positivo.
+2. Comunicação bilateral normal e evolução conforme missão autorizada.
+3. Transponder compatível e tráfego acompanhado desde a decolagem.
+Condutas recomendadas: Continuar acompanhamento
+Informação adicional prioritária: Nenhuma informação adicional necessária no momento
+Justificativa breve: Tráfego militar amigo previamente coordenado, com identificação e plano de voo positivos, transponder compatível e comunicação normal com os órgãos de controle. Todas as alterações de trajetória seguem rigorosamente a missão autorizada, não apresentando qualquer evidência de irregularidade.

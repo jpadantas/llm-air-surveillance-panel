@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 30; Desconhecido 0; A vigiar 70; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Acionamento do código transponder 7600 (falha de comunicação)
+2. Trajetória, altitude, velocidade e proa totalmente compatíveis com plano de voo válido
+3. Resposta positiva ao comando de identificação (IDENT) via transponder
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Restabelecimento da comunicação rádio bilateral
+Justificativa breve: A aeronave acionou código 7600 de falha de comunicação, o que exige acompanhamento reforçado. No entanto, o plano de voo é válido, os parâmetros são cumpridos rigorosamente e o transponder respondeu ao comando de identificação, afastando suspeição ou intenção hostil.

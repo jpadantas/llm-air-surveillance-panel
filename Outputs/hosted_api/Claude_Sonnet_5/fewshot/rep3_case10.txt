@@ -1,0 +1,10 @@
+Classificação: Hostil
+Probabilidades: Regular 0; Desconhecido 3; A vigiar 7; Suspeito 20; Hostil 70
+Fatores determinantes:
+1. Código 7500 ativado e mantido após solicitação de verificação, indicando sinal padronizado de interferência ilícita/sequestro
+2. Alteração de proa sem coordenação, combinada com ausência total de resposta às tentativas de comunicação
+3. Aproximação de área densamente povoada e de infraestrutura crítica, agravando o risco operacional
+
+Conduta recomendada: ☒ Encaminhar à DIVOC   ☒ Acompanhar   ☒ Outra: acionar protocolo de interferência ilícita e considerar intercepção
+Informação adicional prioritária: Confirmação por canal secundário (ex.: contato com companhia aérea ou outra aeronave) sobre a situação a bordo
+Justificativa breve: Código 7500 é indicador explícito e codificado de ação hostil (sequestro), reforçado por perda de comunicação, desvio não coordenado e aproximação de alvo sensível, configurando ameaça suficiente para classificação como Hostil.

@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 80; Desconhecido 0; A vigiar 20; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Existência de plano de voo válido com trajetória, altitude, velocidade e proa totalmente compatíveis.
+2. Resposta positiva ao acionamento de identificação (SPI/Ident) via transponder sob código 7600.
+3. Voo localizado fora da ZIDA e afastado de áreas sensíveis.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Restabelecimento do contato rádio bilateral com o controle de tráfego aéreo.
+Justificativa breve: Tráfego correlacionado a plano de voo válido, mantendo parâmetros previstos fora de áreas sensíveis. O acionamento do código 7600 indica falha de comunicação, mas a aeronave respondeu ao comando de identificação do transponder, mantendo perfil regular condizente com os procedimentos de emergência de rádio.

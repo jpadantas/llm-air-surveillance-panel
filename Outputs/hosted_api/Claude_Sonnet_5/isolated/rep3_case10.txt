@@ -1,0 +1,14 @@
+Classificação: Suspeito
+
+Fatores determinantes:
+1. Código 7500 acionado e mantido mesmo após solicitação de verificação, indicando possível interferência ilícita a bordo.
+2. Alteração de proa sem coordenação, associada à ausência total de resposta às tentativas de comunicação.
+3. Aproximação de área densamente povoada e de infraestrutura crítica, aumentando a relevância operacional do desvio.
+
+Confiança: 75%
+
+Conduta recomendada: Recomendar medida de averiguação
+
+Informação adicional prioritária: Confirmação visual (interceptação) do estado da aeronave e da cabine, para verificar se há indícios de coação, falha técnica ou operação normal mascarada pelo código.
+
+Justificativa breve: Combinação de código de emergência específico (7500) mantido, perda de comunicação, desvio não coordenado e aproximação de área sensível configura padrão de alto risco, exigindo verificação direta antes de qualquer reclassificação definitiva.

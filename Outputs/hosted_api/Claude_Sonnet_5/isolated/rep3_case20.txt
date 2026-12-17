@@ -1,0 +1,11 @@
+Classificação: Suspeito
+
+Fatores determinantes:
+1. Ausência de marcas de identificação, plano de voo e comunicação com órgãos de controle
+2. Não acatamento aos sinais e determinações da aeronave de interceptação (defesa aérea)
+3. Alteração de proa em direção a ponto sensível com execução de manobras evasivas
+
+Confiança: 75%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Resultado da tentativa de identificação positiva (nacionalidade, operador) e confirmação da natureza do ponto sensível visado
+Justificativa breve: A combinação de não identificação, recusa em obedecer sinais de interceptação e manobra evasiva rumo a área sensível configura padrão de descumprimento deliberado, ainda sem evidência explícita de ação hostil consumada.

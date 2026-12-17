@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia como aeronave militar amiga
+2. Comunicação bilateral normal e transponder/identificação compatíveis
+3. Alterações de proa e altitude coerentes com missão autorizada, voo acompanhado desde a decolagem
+Confiança: 95%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação contínua de que a missão permanece dentro dos parâmetros autorizados até o término do voo
+Justificativa breve: Todos os elementos (identificação, comunicação, coordenação prévia, transponder) convergem para tráfego plenamente identificado e coerente, sem indícios de irregularidade.

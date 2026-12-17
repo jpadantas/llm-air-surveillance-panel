@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 100; Desconhecido 0; A vigiar 0; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano, coordenação e identificação positivos
+2. Comunicação bilateral normal e transponder compatível
+3. Alterações de proa e altitude autorizadas pela missão
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Manutenção da correlação positiva com a missão autorizada
+Justificativa breve: Aeronave amiga, previamente coordenada, positivamente identificada e acompanhada desde a decolagem. As alterações observadas são compatíveis com a missão autorizada, sem irregularidade relevante.

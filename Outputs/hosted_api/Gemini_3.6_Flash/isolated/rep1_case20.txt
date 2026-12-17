@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de identificação visual, plano de voo e comunicação rádio
+2. Descumprimento das determinações da aeronave de defesa aérea
+3. Execução de manobras evasivas e alteração de proa em direção a ponto sensível
+Confiança: 90%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação de potencial hostil ou capacidade ofensiva contra o ponto sensível
+Justificativa breve: O tráfego não identificado e sem plano de voo ignora ordens da defesa aérea, executa manobras evasivas e ruma a um ponto sensível. A combinação de não conformidade, ocultação e comportamento evasivo justifica a classificação como suspeito.

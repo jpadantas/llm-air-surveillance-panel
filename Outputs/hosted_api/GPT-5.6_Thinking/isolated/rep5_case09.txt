@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento pelos órgãos adjacentes
+2. Perda intermitente de identificação do transponder, possivelmente técnica
+3. Trajetória estável, fora da ZIDA e sem pontos sensíveis próximos
+Confiança: 82%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Identificação positiva da aeronave por contato rádio
+Justificativa breve: O tráfego permanece não identificado e apresenta falhas intermitentes de identificação, justificando vigilância reforçada. A trajetória estável e a ausência de aproximação a áreas relevantes não sustentam, no momento, classificação como suspeito.

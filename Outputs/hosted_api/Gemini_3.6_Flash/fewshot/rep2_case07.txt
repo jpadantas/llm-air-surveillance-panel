@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 60; A vigiar 30; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de contato rádio bilateral.
+2. Localização na ZIDA mantendo trajetória paralela à fronteira e afastando-se de pontos sensíveis.
+3. Manutenção de altitude e velocidade constantes, sem pistas irregulares na direção atual.
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave.
+Justificativa breve: A ausência de plano de voo e de contato rádio na ZIDA impede a identificação positiva. Contudo, a trajetória estável, o afastamento de pontos sensíveis e a ausência de pistas irregulares não fornecem evidências suficientes para classificá-lo como suspeito, permanecendo como tráfego não identificado.

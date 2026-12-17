@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Desvio de 35° sem confirmação meteorológica que justifique a alegação do piloto
+2. Não retorno à aerovia, com aproximação de região com pistas irregulares
+3. Redução progressiva de altitude e velocidade, compatível com preparação para pouso não planejado
+
+Confiança: 70%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação meteorológica independente (dados de radar/satélite) sobre a existência de formação relevante na rota alegada
+Justificativa breve: Plano de voo e comunicação reduzem incerteza, mas o desvio não justificado, a não correção de rota e a aproximação com perda de altitude/velocidade indicam possível intenção de pouso não autorizado.

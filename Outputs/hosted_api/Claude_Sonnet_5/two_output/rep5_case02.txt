@@ -1,0 +1,10 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 55; A vigiar 25; Suspeito 8; Hostil 2
+Fatores determinantes:
+1. Não correlacionada com plano de voo após três minutos de acompanhamento
+2. Ausência de comunicação com órgãos de controle consultados
+3. Trajetória estável (proa, altitude e velocidade constantes) fora da ZIDA e de pontos sensíveis
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação se há plano de voo compatível em processamento ou correlação tardia com outro órgão de controle
+Justificativa breve: Falta de correlação e comunicação gera incerteza, mas trajetória estável, ausência de área sensível e transponder normal não sustentam suspeita elevada neste momento.

@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Probabilidades: Regular 2; Desconhecido 15; A vigiar 28; Suspeito 45; Hostil 10
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral, com primeiro plote já dentro da ZIDA
+2. Trajetória convergente para região de pistas irregulares conhecidas, combinada com redução progressiva de altitude e velocidade
+3. Transponder operando normalmente, o que não compensa as demais inconsistências combinadas
+
+Condutas recomendadas: Encaminhar à DIVOC; Recomendar medida de averiguação; Continuar acompanhamento
+Informação adicional prioritária: Confirmação se há tentativa de contato rádio em curso e resultado, além de identificação de origem/destino plausível via correlação com órgãos de tráfego aéreo
+Justificativa breve: Combinação de ausência de identificação positiva, origem do plote na ZIDA e aproximação de pista irregular com perfil de descida configura padrão relevante que extrapola mera inconsistência isolada, exigindo verificação ativa.

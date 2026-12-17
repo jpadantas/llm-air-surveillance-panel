@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 2; A vigiar 33; Suspeito 60; Hostil 0
+Fatores determinantes:
+1. Desvio persistente de 35 graus sem confirmação meteorológica que sustente a justificativa
+2. Aproximação de região com pistas irregulares sem retorno à aerovia
+3. Redução simultânea de altitude e velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Evolução da trajetória para verificar se proa, altitude e velocidade se tornam compatíveis com aproximação a uma pista irregular
+Justificativa breve: Plano válido e comunicação reduzem a incerteza, mas a combinação de desvio persistente, justificativa ainda não confirmada, aproximação de pistas irregulares e perfil descendente indica possível atividade irregular e requer averiguação.

@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 2; A vigiar 8; Suspeito 70; Hostil 20
+Fatores determinantes:
+1. Ausência verificada de plano de voo, comunicação, matrícula aparente e bandeira
+2. Desobediência aos sinais e determinações da aeronave de defesa aérea
+3. Manobras evasivas e alteração de proa em direção a ponto sensível
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Identificação positiva da aeronave e do piloto
+Justificativa breve: A combinação de ocultação de identificação, ausência verificada de coordenação, desobediência à interceptação, manobras evasivas e aproximação de ponto sensível indica possível atividade irregular. Não há evidência explícita suficiente de ataque ou ameaça concreta para classificá-la como hostil.

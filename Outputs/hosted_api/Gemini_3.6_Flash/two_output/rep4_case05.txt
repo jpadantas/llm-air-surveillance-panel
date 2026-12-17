@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 5; A vigiar 25; Suspeito 65; Hostil 0
+Fatores determinantes:
+1. Manutenção de proa incompatível com a rota autorizada sem justificativa coerente.
+2. Voando dentro da ZIDA com aproximação de ponto sensível.
+3. Transponder operacional e aeronave previamente correlacionada com plano de voo.
+Condutas recomendadas: Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Esclarecimento da real intenção da tripulação ou confirmação de falha dos equipamentos de navegação.
+Justificativa breve: A aeronave mantém desvio da rota autorizada sem justificativa coerente, aproximando-se de ponto sensível dentro da ZIDA. Apesar do transponder ativo e da comunicação estabelecida, o descumprimento injustificado da trajetória configurada gera forte evidência de irregularidade, justificando a classificação de suspeito.

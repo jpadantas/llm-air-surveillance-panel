@@ -1,0 +1,14 @@
+Classificação: Regular
+
+Probabilidades: Regular 70; Desconhecido 20; A vigiar 8; Suspeito 2; Hostil 0
+
+Fatores determinantes:
+1. Código 7600 compatível com procedimento padrão de perda de comunicação, sem outras anomalias
+2. Trajetória, altitude, velocidade e proa mantêm-se conforme plano de voo válido
+3. Voo fora da ZIDA e afastado de pontos sensíveis, reduzindo relevância operacional
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+
+Informação adicional prioritária: Confirmação de tentativa de reestabelecimento de comunicação (rádio-guarda, luzes, ou outro meio) e evolução da aeronave até pouso ou saída da área.
+
+Justificativa breve: Código 7600 indica falha de comunicação, não irregularidade; plano válido e trajetória consistente sustentam classificação Regular, com acompanhamento até confirmação do pouso ou normalização.

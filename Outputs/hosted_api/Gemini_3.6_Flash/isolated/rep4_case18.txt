@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Desvio de proa alegando meteorologia não confirmada na região
+2. Não retorno à aerovia e aproximação de área com pistas irregulares
+3. Redução contínua de altitude e velocidade
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação da intenção e local pretendido para o pouso pelo piloto
+Justificativa breve: A combinação de justificativa meteorológica não confirmada, não retorno à rota, aproximação de área de pistas irregulares e redução de altitude e velocidade indica possível ocultação de intenção e potencial atividade ilícita ou descumprimento de regras de tráfego aéreo.

@@ -1,0 +1,10 @@
+Classificação: A vigiar
+Probabilidades: Regular 10; Desconhecido 20; A vigiar 50; Suspeito 18; Hostil 2
+Fatores determinantes:
+1. Não correlação inicial com plano de voo, posteriormente parcialmente esclarecida por contato rádio
+2. Inconsistência entre destino informado e proa observada, sem explicação meteorológica ou operacional
+3. Cooperação com instruções e transponder normal, reduzindo indícios de intenção hostil
+
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego; Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação do plano de voo correlato ou justificativa para a divergência entre proa e destino informado
+Justificativa breve: Inconsistência entre proa e destino não explicada mantém incerteza, mas cooperação e transponder normal afastam indícios de hostilidade imediata.

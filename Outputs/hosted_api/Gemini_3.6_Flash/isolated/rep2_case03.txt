@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano de voo válido com transponder e altitude normais.
+2. Comunicação mantida com desvio por meteorologia confirmado pelo órgão de controle.
+3. Início do retorno gradual da aeronave à rota prevista.
+Confiança: 95%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação do reingresso completo na aerovia prevista.
+Justificativa breve: A aeronave possui plano de voo válido e justificou o desvio temporário devido a condições meteorológicas severas confirmadas pelo controle. Como o transponder opera normalmente e a aeronave já está retornando à rota, o tráfego é considerado coerente e regular.

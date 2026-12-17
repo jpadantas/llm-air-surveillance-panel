@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Acionamento do código transponder 7600 (falha de comunicação)
+2. Existência de plano de voo válido e trajetória totalmente compatível
+3. Resposta positiva ao acionamento de identificação (IDENT) solicitado pelo controle
+Confiança: 90%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Restabelecimento da comunicação bilateral via rádio
+Justificativa breve: Tráfego com plano de voo válido e parâmetros cumpridos, mas operando sob falha de comunicação (código 7600). Embora responda aos comandos de transponder (IDENT), a perda de contato rádio exige acompanhamento reforçado até o encerramento do voo ou normalização da comunicação.

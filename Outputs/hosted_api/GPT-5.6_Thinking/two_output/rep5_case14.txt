@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 2; Desconhecido 5; A vigiar 28; Suspeito 65; Hostil 0
+Fatores determinantes:
+1. Descumprimento simultâneo da altitude e da proa previstas no plano de voo
+2. Ausência de comunicação bilateral após repetidas tentativas
+3. Trajetória na ZIDA em direção a região com garimpos e pistas irregulares, acompanhada de redução de velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Explicação do piloto, obtida por comunicação bilateral, para os desvios de altitude e proa
+Justificativa breve: A correlação com plano e o transponder ativo reduzem a incerteza, mas não explicam os desvios. A combinação de trajetória divergente, ausência persistente de comunicação, localização relevante e desaceleração indica possível atividade irregular, sem evidência explícita de hostilidade.

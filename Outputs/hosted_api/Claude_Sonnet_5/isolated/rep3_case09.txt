@@ -1,0 +1,11 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Ausência de correlação com plano de voo e desconhecimento por órgãos adjacentes
+2. Perda intermitente de transponder, atribuível a possível falha técnica
+3. Trajetória estável (proa/velocidade constantes) e fora da ZIDA, sem pontos sensíveis próximos
+
+Confiança: 60%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação junto a órgãos de tráfego aéreo sobre eventual plano de voo não correlacionado ou identificação da aeronave por outros meios
+Justificativa breve: Inconsistências de identificação e falha de transponder justificam acompanhamento reforçado, mas estabilidade de trajetória e ausência de proximidade a áreas sensíveis afastam classificação mais grave.

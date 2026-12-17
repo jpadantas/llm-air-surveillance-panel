@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Proa incompatível com a rota autorizada sem justificativa coerente do piloto.
+2. Voo dentro da ZIDA com aproximação de ponto sensível.
+3. Manutenção do desvio de trajetória apesar da comunicação estabelecida.
+Confiança: 85%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Esclarecimento conclusivo do controle sobre a intenção do piloto ou ordem de readequação de rota.
+Justificativa breve: A aeronave descumpre a rota autorizada dentro da ZIDA e aproxima-se de ponto sensível. A presença de rádio e transponder não elide a irregularidade, pois o piloto não apresenta justificativa coerente para a alteração de trajetória, indicando possível intenção oculta ou descumprimento das regras.

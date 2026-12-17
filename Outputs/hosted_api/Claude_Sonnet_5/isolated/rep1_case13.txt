@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado no momento da detecção, ainda pendente de regularização.
+2. Contato rádio estabelecido com matrícula e código ANAC coerentes, reduzindo incerteza.
+3. Trajetória sem aproximação de ponto sensível e piloto cooperativo com as instruções recebidas.
+
+Confiança: 72%
+
+Conduta recomendada: ☐ Acompanhar (Continuar acompanhamento até confirmação da regularização)
+
+Informação adicional prioritária: Confirmação formal da regularização do plano de voo junto ao órgão de controle.
+
+Justificativa breve: Identificação coerente e cooperação reduzem risco, mas a ausência inicial de plano de voo e a origem em propriedade particular ainda exigem confirmação antes de classificar como regular.

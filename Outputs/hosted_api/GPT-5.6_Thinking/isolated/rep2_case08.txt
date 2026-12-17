@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Alteração de destino informada, porém ainda não coordenada com o órgão de controle
+2. Nova proa conduz a região com pistas irregulares conhecidas
+3. Redução de altitude e velocidade
+Confiança: 88%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da coordenação do novo destino com o órgão de controle
+Justificativa breve: A comunicação bilateral e os dados coerentes reduzem a incerteza, mas a alteração ainda não coordenada, combinada à trajetória e ao perfil descendente próximo a pistas irregulares, exige acompanhamento reforçado.

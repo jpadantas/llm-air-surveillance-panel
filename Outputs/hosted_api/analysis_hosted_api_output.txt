@@ -1,0 +1,26 @@
+Panel Unknown cases: [2, 4, 7, 9, 11, 17]. Class-share Brier: 0.685
+
+model              condition   reps   acc     range        up U kept =July unread  Brier   ECE
+Claude Sonnet 5    isolated       5  0.42 0.35-0.45  1.00/58    0.30  0.87      0
+Claude Sonnet 5    batch          5  0.44 0.40-0.50  1.00/56    0.20  0.81      0
+Claude Sonnet 5    two_output     5  0.34 0.30-0.40  1.00/66    0.27  0.84      0  0.750  0.28
+Claude Sonnet 5    fewshot        5  0.52 0.50-0.55  1.00/48    0.50  0.78      0  0.601  0.13
+GPT-5.6 Thinking   isolated       5  0.41 0.40-0.45  1.00/59    0.20  0.73      0
+GPT-5.6 Thinking   batch          5  0.44 0.40-0.50  1.00/56    0.37  0.78      0
+GPT-5.6 Thinking   two_output     5  0.47 0.40-0.55  1.00/53    0.30  0.82      0  0.653  0.25
+GPT-5.6 Thinking   fewshot        5  0.59 0.50-0.65  0.93/41    0.60  0.85      0  0.524  0.16
+Gemini 3.6 Flash   isolated       5  0.38 0.35-0.40  1.00/62    0.17  0.87      0
+Gemini 3.6 Flash   batch          5  0.50 0.50-0.50  1.00/50    0.33  0.99      0
+Gemini 3.6 Flash   two_output     5  0.50 0.40-0.55  1.00/50    0.27  0.90      0  0.647  0.24
+Gemini 3.6 Flash   fewshot        5  0.54 0.45-0.60  0.96/46    0.47  0.86      0  0.616  0.20
+
+Pooled over models
+  isolated    acc 0.403, up 1.00 of 179, U kept 0.22
+  batch       acc 0.460, up 1.00 of 162, U kept 0.30
+  two_output  acc 0.437, up 1.00 of 169, U kept 0.28, DIVOC or investigation on Unknown cases 0.77, Brier 0.683, ECE 0.253
+  fewshot     acc 0.550, up 0.96 of 135, U kept 0.52, DIVOC or investigation on Unknown cases 0.69, Brier 0.580, ECE 0.158
+  batch vs isolated: +0.057 (uncorrected case bootstrap 95% CI -0.013 to +0.133)
+  two_output vs isolated: +0.033 (uncorrected case bootstrap 95% CI -0.020 to +0.097)
+  fewshot vs two_output: +0.113 (uncorrected case bootstrap 95% CI +0.020 to +0.220)
+
+Model ids returned by the APIs: Claude Sonnet 5: claude-sonnet-5; GPT-5.6 Thinking: gpt-5.6-sol; Gemini 3.6 Flash: gemini-3.6-flash

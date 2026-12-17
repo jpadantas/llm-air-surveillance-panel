@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Identificação da aeronave e dados ANAC validados
+2. Colaboração do piloto na regularização do voo com o controle
+3. Trajetória fora da ZIDA e distante de pontos sensíveis
+Confiança: 90%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação da regularização do voo junto ao órgão de controle
+Justificativa breve: Tráfego identificado positivamente via rádio, com matrícula e registro ANAC validados. O piloto demonstrou postura colaborativa ao aceitar instruções para regularização do voo, e a trajetória não apresenta aproximação de áreas sensíveis nem ameaças.

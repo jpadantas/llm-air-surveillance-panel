@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Código 7500 mantido após solicitação de verificação
+2. Alteração de proa sem coordenação e ausência de resposta às comunicações
+3. Aproximação de área densamente povoada e infraestrutura crítica
+Confiança: 95%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Confirmação independente de interferência ilícita a bordo
+Justificativa breve: A combinação do código 7500 persistente, desvio não coordenado, silêncio rádio e aproximação de áreas sensíveis indica possível interferência ilícita, exigindo pronta avaliação operacional, sem evidência explícita suficiente para classificação como hostil.

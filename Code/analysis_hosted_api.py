@@ -65,10 +65,12 @@ def main():
         w.writeheader()
         w.writerows(rows)
 
-    lab, prob = defaultdict(lambda: [None] * N), {}
+    lab, prob, act = defaultdict(lambda: [None] * N), {}, defaultdict(list)
     for r in rows:
         k = (r["model"], r["condition"], r["rep"])
         lab[k][r["case"] - 1] = r["label"] or None
+        if r.get("actions") and r["case"] - 1 in UNK:     # DIVOC (D) or investigation (V) on panel-Unknown cases
+            act[r["condition"]].append("D" in r["actions"] or "V" in r["actions"])
         if "p_R" in r:
             p = [float(r[f"p_{x}"]) if r[f"p_{x}"] != "" else np.nan for x in CL]
             ok = not np.isnan(p).any() and np.nansum(p) > 0
@@ -115,6 +117,8 @@ def main():
         up, n_err = up_share(pooled[cond])
         keep = np.mean([l[c] == "U" for l in pooled[cond] for c in UNK])
         line = f"  {cond:11s} acc {np.mean(per_case[cond]):.3f}, up {up:.2f} of {n_err}, U kept {keep:.2f}"
+        if act[cond]:
+            line += f", DIVOC or investigation on Unknown cases {np.mean(act[cond]):.2f}"
         P = pooled.get(cond + "_P")
         if P:
             line += (f", Brier {np.mean([((p - onehot[c]) ** 2).sum() for p, c in P]):.3f}"

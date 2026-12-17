@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 99; Desconhecido 0; A vigiar 1; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Aeronave amiga com plano, coordenação e identificação positivos
+2. Comunicação bilateral e transponder compatíveis
+3. Alterações de proa e altitude previstas na missão autorizada
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Manutenção da correlação entre a trajetória observada e a missão autorizada
+Justificativa breve: Tráfego conhecido e acompanhado desde a decolagem, com identificação positiva, comunicações normais e manobras coerentes com missão previamente autorizada, inclusive no interior da ZIDA.

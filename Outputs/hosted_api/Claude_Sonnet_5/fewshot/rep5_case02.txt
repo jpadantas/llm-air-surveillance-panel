@@ -1,0 +1,10 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 60; A vigiar 25; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo, ainda em fase inicial de acompanhamento (três minutos)
+2. Ausência de comunicação com os órgãos consultados, sem indicação de tentativa de contato prévio
+3. Trajetória estável (proa, altitude, velocidade) e transponder normal, sem evidência de comportamento irregular
+
+Conduta recomendada: Acompanhar, Registrar/TADREL
+Informação adicional prioritária: Resultado de novas tentativas de contato e verificação em outros órgãos/ACCs sobre eventual plano de voo correlato.
+Justificativa breve: Tráfego ainda não identificado, mas sem indícios de comportamento anômalo; localização e estabilidade dos parâmetros não sugerem ameaça imediata, apenas necessidade de confirmação de identidade.

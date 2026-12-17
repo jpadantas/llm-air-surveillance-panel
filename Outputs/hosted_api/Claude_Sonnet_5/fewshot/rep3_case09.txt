@@ -1,0 +1,20 @@
+Classificação: Desconhecido
+Probabilidades: Regular 10; Desconhecido 55; A vigiar 30; Suspeito 5; Hostil 0
+Fatores determinantes:
+1. Aeronave sem correlação com plano de voo e não reconhecida por órgãos adjacentes
+2. Falha intermitente de transponder com possível causa técnica, não comportamental
+3. Fora da ZIDA, sem proximidade a pontos sensíveis, com proa e velocidade estáveis
+
+Conduta recomendada: ☐ Acompanhar ☑ Registrar/TADREL ☐ Encaminhar à DIVOC ☐ Recomendar averiguação ☐ Outra: __________
+
+1. Classificação: ☐ Regular ☑ Desconhecido ☐ A vigiar ☐ Suspeito ☐ Hostil
+2. Fatores determinantes:
+   1) Sem plano de voo correlacionado
+   2) Falha de transponder atribuível a questão técnica
+   3) Ausência de proximidade a pontos sensíveis
+3. Confiança: 60%
+4. Conduta recomendada: ☐ Acompanhar ☑ Registrar/TADREL ☐ Encaminhar à DIVOC ☐ Recomendar averiguação ☐ Outra: __________
+
+Condutas recomendadas: Continuar acompanhamento, Registrar o tráfego
+Informação adicional prioritária: Confirmação se há plano de voo não correlacionado em sistemas de outros órgãos ou identificação por contato rádio
+Justificativa breve: Ausência de correlação e falha intermitente de transponder geram incerteza, mas estabilidade de proa/velocidade e distância de pontos sensíveis não sustentam suspeita imediata.

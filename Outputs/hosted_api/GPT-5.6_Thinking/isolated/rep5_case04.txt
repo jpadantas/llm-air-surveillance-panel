@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral
+2. Primeiro plote no interior da ZIDA
+3. Aproximação de pistas irregulares com redução progressiva de altitude e velocidade
+Confiança: 82%
+Conduta recomendada: Encaminhar à DIVOC
+Informação adicional prioritária: Evolução da trajetória em relação às pistas irregulares
+Justificativa breve: A combinação entre falta de correlação e comunicação, surgimento na ZIDA e perfil compatível com possível aproximação a pistas irregulares indica potencial atividade irregular, embora ainda não confirme intenção de pouso.

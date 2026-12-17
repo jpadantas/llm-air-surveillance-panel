@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Código 7600 indica falha de comunicação rádio, reduzindo a capacidade de confirmar intenções via voz
+2. Plano de voo válido, trajetória, altitude, velocidade e proa compatíveis com o previsto, incluindo resposta correta ao pedido de identificação
+3. Voo fora da ZIDA e distante de pontos sensíveis
+
+Confiança: 70%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Confirmação de tentativas adicionais de contato (luz, rádio backup, relay por outra aeronave) e evolução da trajetória nos próximos minutos
+
+Justificativa breve: Falha de comunicação é causa conhecida e procedimentada para o código 7600; demais parâmetros consistentes com o plano reduzem risco, mas a ausência de voz justifica vigilância até resolução ou pouso seguro.

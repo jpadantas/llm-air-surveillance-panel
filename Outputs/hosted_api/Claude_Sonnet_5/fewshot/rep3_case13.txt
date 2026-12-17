@@ -1,0 +1,10 @@
+Classificação: Regular
+Probabilidades: Regular [65]; Desconhecido [20]; A vigiar [12]; Suspeito [3]; Hostil [0]
+Fatores determinantes:
+1. Matrícula e código ANAC coerentes com registros
+2. Piloto estabeleceu contato, cooperou e iniciou regularização
+3. Trajetória fora da ZIDA e sem aproximação de ponto sensível
+
+Condutas recomendadas: Registrar o tráfego; Encaminhar à DIVOC (para regularização do plano de voo)
+Informação adicional prioritária: Confirmação da regularização do plano de voo junto ao órgão de controle
+Justificativa breve: Identificação coerente, cooperação do piloto e ausência de aproximação sensível indicam tráfego regular, pendente apenas de regularização administrativa do plano de voo.

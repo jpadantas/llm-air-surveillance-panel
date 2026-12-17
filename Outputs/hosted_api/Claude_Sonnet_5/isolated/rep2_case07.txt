@@ -1,0 +1,14 @@
+Classificação: A vigiar
+
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e falta de contato rádio após três minutos
+2. Trajetória estável, paralela à fronteira e afastando-se de pontos sensíveis, sem indícios de intenção irregular
+3. Altitude e velocidade constantes, sem evidência de manobra evasiva ou aproximação de pista irregular
+
+Confiança: 60%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Estabelecimento de contato rádio ou correlação tardia de plano de voo
+
+Justificativa breve: A ausência de identificação positiva e de comunicação justifica vigilância reforçada, mas a trajetória estável e o afastamento de áreas sensíveis não configuram indícios suficientes de ameaça ou irregularidade.

@@ -1,0 +1,11 @@
+Classificação: Desconhecido
+
+Fatores determinantes:
+1. Aeronave sem correlação com plano de voo e não reconhecida por órgãos adjacentes
+2. Fora da ZIDA e sem proximidade a pontos sensíveis, reduzindo relevância operacional
+3. Perda intermitente de transponder atribuível a falha técnica, com proa e velocidade estáveis
+
+Confiança: 60%
+Conduta recomendada: Registrar o tráfego
+Informação adicional prioritária: Confirmação de identificação via contato rádio ou correlação posterior com plano de voo
+Justificativa breve: Ausência de correlação e desconhecimento por órgãos adjacentes impedem identificação positiva, mas estabilidade de trajetória e localização fora de área sensível não sustentam suspeita imediata.

@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Fatores determinantes:
+1. Ausência verificada de correlação com plano de voo
+2. Tráfego desconhecido pelos órgãos adjacentes
+3. Trajetória estável, fora da ZIDA e sem pontos sensíveis próximos
+Confiança: 88%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Identificação positiva da aeronave por contato rádio
+Justificativa breve: O tráfego permanece não identificado, mas não apresenta comportamento ou localização que indiquem atividade irregular. A perda intermitente de identificação pode decorrer de falha técnica, exigindo acompanhamento até correlação positiva.

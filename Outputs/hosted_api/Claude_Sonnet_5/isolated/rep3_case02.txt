@@ -1,0 +1,14 @@
+Classificação: Desconhecido
+
+Fatores determinantes:
+1. Aeronave ainda não correlacionada com plano de voo (apenas três minutos de acompanhamento, prazo curto para conclusão definitiva)
+2. Ausência de comunicação com órgãos de controle consultados
+3. Trajetória estável (proa, altitude e velocidade constantes), fora da ZIDA e sem proximidade a pontos sensíveis
+
+Confiança: 65%
+
+Conduta recomendada: Continuar acompanhamento
+
+Informação adicional prioritária: Resultado da tentativa de correlação do plano de voo após período adicional de observação e tentativa de contato rádio.
+
+Justificativa breve: Não há evidências de irregularidade comportamental; a não correlação ainda é recente e pode decorrer de atraso processual, não de intenção de ocultação. Acompanhamento adicional é necessário antes de qualquer classificação mais severa.

@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 2; Desconhecido 5; A vigiar 30; Suspeito 62; Hostil 1
+Fatores determinantes:
+1. Descumprimento simultâneo de altitude e proa previstas
+2. Ausência de comunicação bilateral após repetidas tentativas
+3. Trajetória na ZIDA em direção a região com pistas irregulares, acompanhada de redução de velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Motivo confirmado para os desvios de altitude e proa
+Justificativa breve: A correlação com plano e o transponder ativo não compensam a combinação de desvios, silêncio rádio verificado e trajetória operacionalmente relevante. A redução de velocidade reforça a necessidade de vigilância e averiguação, sem evidência suficiente de hostilidade.

@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 10; A vigiar 25; Suspeito 50; Hostil 10
+Fatores determinantes:
+1. Desvio de 35° sem confirmação meteorológica que justifique a alegação
+2. Não retorno à aerovia e aproximação de região com pistas irregulares
+3. Redução progressiva de altitude e velocidade, sugerindo possível intenção de pouso
+Condutas recomendadas: Registrar o tráfego; Encaminhar à DIVOC; Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação meteorológica independente (radar meteorológico/relatos) da região do desvio
+Justificativa breve: Combinação de desvio não justificado, ausência de retorno à rota, proximidade de pista irregular e redução de altitude/velocidade indica possível intenção de pouso não autorizado, exigindo averiguação imediata.

@@ -1,0 +1,12 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 10; A vigiar 25; Suspeito 50; Hostil 10
+Fatores determinantes:
+1. Proa incompatível com rota autorizada, sem justificativa coerente mesmo após comunicação estabelecida
+2. Aproximação de ponto sensível dentro da ZIDA
+3. Manutenção estável de altitude e velocidade, afastando hipótese de emergência ou desvio técnico
+
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+
+Informação adicional prioritária: Confirmação se há coordenação tardia do desvio ou motivo operacional registrado junto ao órgão ATC.
+
+Justificativa breve: Comunicação não elimina a inconsistência da proa não justificada próximo a ponto sensível na ZIDA, exigindo verificação adicional antes de classificação mais grave.

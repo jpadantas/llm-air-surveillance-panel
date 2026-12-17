@@ -1,0 +1,10 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 10; A vigiar 25; Suspeito 50; Hostil 10
+Fatores determinantes:
+1. Desvio de rota autorizada sem justificativa coerente, apesar de contato rádio estabelecido
+2. Aproximação de ponto sensível dentro da ZIDA
+3. Manutenção estável de altitude/velocidade, sugerindo deslocamento deliberado e não emergência técnica
+
+Condutas recomendadas: Continuar acompanhamento; Encaminhar à DIVOC; Recomendar medida de averiguação
+Informação adicional prioritária: Conteúdo exato da justificativa do piloto e confronto com o plano de voo original
+Justificativa breve: Comunicação existe, mas a incoerência da explicação, o desvio mantido e a aproximação de ponto sensível na ZIDA configuram indícios combinados de possível atividade irregular, exigindo verificação imediata.

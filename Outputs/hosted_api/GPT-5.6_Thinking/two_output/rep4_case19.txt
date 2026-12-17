@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Probabilidades: Regular 8; Desconhecido 22; A vigiar 55; Suspeito 14; Hostil 1
+Fatores determinantes:
+1. Tráfego não correlacionado com plano de voo dentro da ZIDA
+2. Destino informado incompatível com a proa observada
+3. Cooperação, contato rádio e transponder normal, sem redução de altitude ou velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC
+Informação adicional prioritária: Explicação do piloto para a divergência entre o destino informado e a proa observada
+Justificativa breve: A identificação declarada e a cooperação reduzem a incerteza, mas não resolvem a falta de correlação nem a incompatibilidade de proa dentro da ZIDA. O quadro exige vigilância reforçada, sem evidência suficiente de atividade suspeita ou hostil.

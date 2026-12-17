@@ -1,0 +1,11 @@
+Classificação: Suspeito
+
+Fatores determinantes:
+1. Ausência de matrícula, bandeira, plano de voo e comunicação com órgãos de controle
+2. Não acatamento aos sinais e determinações da aeronave de defesa aérea
+3. Alteração de proa em direção a ponto sensível com execução de manobras evasivas
+
+Confiança: 75%
+Conduta recomendada: Recomendar medida de averiguação
+Informação adicional prioritária: Resultado de nova tentativa de contato/sinalização e confirmação se há indício de intenção hostil explícita (ex.: ameaça de arma, aproximação deliberada de instalação crítica)
+Justificativa breve: Combinação de não identificação, recusa de sinais de interceptação e manobra em direção a ponto sensível configura forte indício de irregularidade, mas sem evidência explícita de ação hostil consumada.

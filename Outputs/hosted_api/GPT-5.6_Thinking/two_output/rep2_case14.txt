@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 2; Desconhecido 5; A vigiar 28; Suspeito 64; Hostil 1
+Fatores determinantes:
+1. Descumprimento simultâneo da altitude e da proa previstas no plano de voo
+2. Ausência verificada de comunicação bilateral após repetidas tentativas
+3. Voo na ZIDA, em direção a região com garimpos e pistas irregulares, com redução de velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Motivo confirmado pelo piloto para os desvios de altitude e proa
+Justificativa breve: A combinação de desvios do plano, falta persistente de comunicação e evolução do voo em área operacionalmente relevante sustenta suspeição preliminar. O transponder ativo reduz a hipótese de ocultação completa, mas não esclarece as inconsistências nem confirma regularidade.

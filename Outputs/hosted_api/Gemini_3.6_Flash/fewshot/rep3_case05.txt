@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 5; Desconhecido 5; A vigiar 25; Suspeito 65; Hostil 0
+Fatores determinantes:
+1. Desvio da rota autorizada sem justificativa coerente prestada pelo piloto.
+2. Trajetória em aproximação a ponto sensível dentro da ZIDA.
+3. Manutenção da proa divergente mesmo após o contato rádio.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Confirmação da intenção do piloto ou correção da trajetória após instrução objetiva do controle.
+Justificativa breve: O tráfego mantém proa incompatível com o plano de voo em direção a ponto sensível na ZIDA. Embora contatado e com transponder ativo, a ausência de justificativa coerente para o desvio caracteriza potencial descumprimento de regras e ocultação de intenção, justificando a classificação como suspeito.

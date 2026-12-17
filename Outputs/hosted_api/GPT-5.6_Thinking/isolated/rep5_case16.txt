@@ -1,0 +1,9 @@
+Classificação: Regular
+Fatores determinantes:
+1. Plano, coordenação prévia e identificação positivos
+2. Comunicação bilateral normal e transponder compatível
+3. Alterações de trajetória conforme missão autorizada
+Confiança: 99%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação contínua da correlação com a missão autorizada
+Justificativa breve: Aeronave amiga positivamente identificada, coordenada e acompanhada desde a decolagem. A trajetória é compatível com a missão autorizada, sem irregularidades relevantes.

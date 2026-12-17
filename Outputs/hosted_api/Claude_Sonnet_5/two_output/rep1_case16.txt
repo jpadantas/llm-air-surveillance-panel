@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular [95]; Desconhecido [3]; A vigiar [2]; Suspeito [0]; Hostil [0]
+Fatores determinantes:
+1. Identificação positiva e coordenação prévia com plano de voo confirmado
+2. Comunicação bilateral normal e contínua com órgão de controle
+3. Transponder e manobras compatíveis com missão autorizada, acompanhado desde a decolagem
+Condutas recomendadas: Continuar acompanhamento; Registrar o tráfego
+Informação adicional prioritária: Não há informação adicional crítica pendente; manter monitoramento de rotina.
+Justificativa breve: Tráfego plenamente identificado, coordenado e coerente em todos os parâmetros (plano, comunicação, transponder e trajetória), sem qualquer inconsistência relevante apesar de operar dentro da ZIDA.

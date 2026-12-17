@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 10; Suspeito 80; Hostil 10
+Fatores determinantes:
+1. Ausência de matrícula/bandeira aparente e inexistência de plano de voo.
+2. Descumprimento intencional das determinações da defesa aérea e falta de comunicação.
+3. Manobras evasivas e alteração de proa em direção a ponto sensível.
+Condutas recomendadas: Continuar acompanhamento; Encaminhar à DIVOC; Recomendar medida de averiguação
+Informação adicional prioritária: Evidência de intenção agressiva ou ação ostensiva de ataque.
+Justificativa breve: O tráfego combina ocultação de identificação, ausência de plano de voo, recusa em atender determinações da defesa aérea e manobras evasivas em direção a um ponto sensível. Essa combinação evidencia atividade irregular e ocultação de intenção, justificando a classificação como suspeito.

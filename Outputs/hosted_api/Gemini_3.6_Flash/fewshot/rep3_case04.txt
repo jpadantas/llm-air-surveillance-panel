@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 45; A vigiar 30; Suspeito 20; Hostil 0
+Fatores determinantes:
+1. Ausência de plano de voo correlacionado e de comunicação bilateral na ZIDA.
+2. Redução progressiva de altitude e velocidade em aproximação a região com pistas irregulares.
+3. Transponder operando normalmente sem ativação de código especial.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Estabelecimento de contato rádio com a aeronave
+Justificativa breve: Tráfego não identificado na ZIDA apresentando redução de altitude e velocidade próximo a pistas irregulares, sem plano de voo ou comunicação. Embora exija acompanhamento e verificação devido ao comportamento e localização, não há evidência suficiente de ato ilícito para classificá-lo como suspeito.

@@ -1,0 +1,9 @@
+Classificação: Desconhecido
+Probabilidades: Regular 5; Desconhecido 70; A vigiar 23; Suspeito 2; Hostil 0
+Fatores determinantes:
+1. Ausência de correlação com plano de voo após três minutos
+2. Ausência de comunicação com os órgãos de controle consultados
+3. Trajetória estável, fora da ZIDA e afastada de pontos sensíveis
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Identificação positiva da aeronave e correlação com eventual plano de voo
+Justificativa breve: A falta de correlação e comunicação impede a identificação positiva. Entretanto, trajetória constante, transponder normal e afastamento de áreas relevantes não fornecem evidências suficientes de atividade suspeita.

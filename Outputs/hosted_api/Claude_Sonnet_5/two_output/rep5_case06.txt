@@ -1,0 +1,13 @@
+Classificação: Regular
+Probabilidades: Regular 60; Desconhecido 10; A vigiar 25; Suspeito 5; Hostil 0
+
+Fatores determinantes:
+1. Plano de voo válido e trajetória, altitude, velocidade e proa compatíveis com o previsto
+2. Transponder respondeu normalmente ao acionamento de identificação, confirmando funcionamento do equipamento
+3. Voo fora da ZIDA e distante de pontos sensíveis, reduzindo relevância operacional
+
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC
+
+Informação adicional prioritária: Confirmação da causa da perda de comunicação (falha técnica declarada) e eventual restabelecimento do contato rádio.
+
+Justificativa breve: Código 7600 indica falha de comunicação, procedimento previsto; demais parâmetros (plano, trajetória, transponder, localização) permanecem coerentes, sustentando classificação regular com acompanhamento e notificação padrão à DIVOC.

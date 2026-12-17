@@ -1,0 +1,9 @@
+Classificação: A vigiar
+Fatores determinantes:
+1. Alteração de destino informada via rádio, mas ainda não coordenada com o controle de tráfego aéreo.
+2. Trajetória com proa para região de pistas irregulares conhecidas.
+3. Perfil de voo em redução de altitude e velocidade.
+Confiança: 85%
+Conduta recomendada: Continuar acompanhamento
+Informação adicional prioritária: Confirmação da autorização ou justificativa da alteração de destino junto ao órgão de controle.
+Justificativa breve: O tráfego está identificado e mantém contato rádio, mas apresenta alteração de rota não coordenada associada à descida em direção a área com pistas irregulares, configurando inconsistência operacional que demanda acompanhamento reforçado.

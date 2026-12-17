@@ -1,0 +1,9 @@
+Classificação: Regular
+Probabilidades: Regular 75; Desconhecido 5; A vigiar 20; Suspeito 0; Hostil 0
+Fatores determinantes:
+1. Plano de voo válido e comunicação bilateral ativa
+2. Trajetória, proa e velocidade totalmente compatíveis com o plano
+3. Inconsistência no transponder justificada por falha técnica confirmada pelo piloto
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego
+Informação adicional prioritária: Confirmação da altitude real da aeronave por meio de verificação altimétrica ou radar
+Justificativa breve: Tráfego identificado com rota e intenções coerentes com o plano de voo e em contato rádio. A divergência de altitude no transponder decorre de falha técnica informada pelo piloto, estando a situação mitigada pela aplicação de separação adicional pelo controle do tráfego aéreo.

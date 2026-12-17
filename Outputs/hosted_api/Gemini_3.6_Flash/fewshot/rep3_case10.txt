@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 0; Desconhecido 0; A vigiar 10; Suspeito 80; Hostil 10
+Fatores determinantes:
+1. Acionamento e manutenção do código 7500 (interferência ilícita) após verificação.
+2. Alteração de proa não coordenada em direção a áreas povoadas e infraestrutura crítica.
+3. Ausência de resposta às tentativas de comunicação rádio.
+Condutas recomendadas: Continuar acompanhamento, Encaminhar à DIVOC, Recomendar medida de averiguação
+Informação adicional prioritária: Identificação e contato visual por meio de aeronave de interceptação
+Justificativa breve: O acionamento mantido do código 7500 associado ao desvio não coordenado de rota, ausência de contato rádio e aproximação de infraestrutura crítica indica forte evidência de interferência ilícita, caracterizando tráfego suspeito que exige encaminhamento prioritário e medida de averiguação.

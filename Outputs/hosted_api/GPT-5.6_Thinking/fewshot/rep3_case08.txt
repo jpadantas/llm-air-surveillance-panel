@@ -1,0 +1,9 @@
+Classificação: Suspeito
+Probabilidades: Regular 8; Desconhecido 2; A vigiar 38; Suspeito 52; Hostil 0
+Fatores determinantes:
+1. Alteração de destino ainda não coordenada com o órgão de controle
+2. Nova proa conduz a região com pistas irregulares conhecidas
+3. Redução simultânea de altitude e velocidade
+Condutas recomendadas: Continuar acompanhamento | Registrar o tráfego | Encaminhar à DIVOC | Recomendar medida de averiguação
+Informação adicional prioritária: Local de pouso efetivamente pretendido pelo piloto
+Justificativa breve: A identidade e a comunicação estão coerentes, mas a mudança não coordenada, associada à proa para região com pistas irregulares e ao início de descida e desaceleração, forma combinação relevante de indícios de possível atividade irregular.
