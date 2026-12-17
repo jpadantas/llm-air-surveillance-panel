@@ -35,7 +35,14 @@
     "google-genai": "2.34.0"
   },
   "repo_commit": "00587307e3949004f5cfd4e48cbaaf3512659e4c",
-  "sessions": {
+  "sessions": [
+    "2026-12-17T14:38:18+00:00",
+    "2026-12-17T14:44:37+00:00",
+    "2026-12-17T17:24:07+00:00",
+    "2026-12-17T17:25:20+00:00"
+  ],
+  "note": "Claude and GPT ran in one results folder on 2026-12-17. An earlier Gemini attempt in that folder stopped when the account ran out of credit and is not used. Gemini then ran in a fresh folder with the id gemini-3.6-flash, under the name 'Gemini 3.5 Flash' (folder renamed here). Both folders were run from commit 0058730. The Gemini id gemini-3.6-flash was set in the notebook's MODELS cell, which the current code now uses by default.",
+  "sessions_by_model": {
     "Claude Sonnet 5 and GPT-5.6 Thinking": [
       "2026-12-17T14:38:18+00:00",
       "2026-12-17T14:44:37+00:00"
@@ -44,6 +51,5 @@
       "2026-12-17T17:24:07+00:00",
       "2026-12-17T17:25:20+00:00"
     ]
-  },
-  "note": "Claude and GPT ran in one results folder on 2026-12-17. An earlier Gemini attempt in that folder stopped when the account ran out of credit and is not used. Gemini then ran in a fresh folder with the id gemini-3.6-flash, under the name 'Gemini 3.5 Flash' (folder renamed here)."
+  }
 }
