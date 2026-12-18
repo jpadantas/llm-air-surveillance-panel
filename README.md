@@ -1,6 +1,6 @@
 # LLMs for air-surveillance interpretation
 
-Data and code for the paper *Large Language Models for Air-Surveillance Interpretation: An Evaluation Against an Expert Panel* (G. Dietzsch, J. P. A. Dantas, E. H. Shiguemori), submitted to IGARSS 2027.
+Data and code for the paper *Evaluating Large Language Models on Simulated Sensor Data: An Air-Surveillance Case Study* (G. Dietzsch, J. P. A. Dantas, E. H. Shiguemori), submitted to IGARSS 2027.
 
 Seven large language models (three hosted, four run locally with Ollama) and five Brazilian Air Force air-surveillance controllers classified the same 20 surveillance scenarios into five classes: Regular, Unknown, Watch, Suspicious, and Hostile. This repository holds the scenarios, the prompts, every label, and the code that reproduces all numbers, tables, and figures in the paper.
 
